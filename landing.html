@@ -1,0 +1,651 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#F8FAFC">
+<title>SATPath — Your SAT prep, finally connected</title>
+<meta name="description" content="Digital SAT preparation with a personalized daily plan, question bank, adaptive practice tests and step-by-step explanations.">
+<link rel="icon" type="image/png" href="/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com/3.4.17"></script>
+<script>
+tailwind.config = {
+  theme: { extend: {
+    fontFamily: { sans: ['Inter', 'system-ui', 'sans-serif'], mono: ['"JetBrains Mono"', 'ui-monospace', 'monospace'] },
+    colors: { canvas: '#F8FAFC', line: '#E2E8F0', ink: '#0F172A', brand: { DEFAULT: '#1D4ED8', light: '#2563EB' } }
+  } }
+};
+</script>
+<style>
+  html { scroll-behavior: smooth; }
+  body { margin: 0; background: #F8FAFC; color: #0F172A; font-family: Inter, system-ui, sans-serif; -webkit-font-smoothing: antialiased; }
+  section[id] { scroll-margin-top: 80px; }
+  @keyframes rise { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }
+  .rise { animation: rise .45s cubic-bezier(.2,.7,.2,1) both; }
+  @keyframes float { 50% { transform: translateY(-6px); } }
+  .float { animation: float 6s ease-in-out infinite; }
+  :focus-visible { outline: 2px solid #2563EB; outline-offset: 2px; }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } * { animation: none !important; transition: none !important; } }
+</style>
+<script src="https://unpkg.com/react@18.3.1/umd/react.production.min.js" crossorigin></script>
+<script src="https://unpkg.com/react-dom@18.3.1/umd/react-dom.production.min.js" crossorigin></script>
+<script src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
+<script src="https://unpkg.com/@babel/standalone@7.26.4/babel.min.js"></script>
+</head>
+<body>
+<div id="root"><p style="padding:24px;color:#64748B">Loading SATPath…</p></div>
+
+<script type="text/babel" data-presets="react">
+const { useState, useEffect } = React;
+
+/* ================= НАСТРОЙКИ (меняйте здесь) ================= */
+const APP_URL = 'app-new.html';          // куда вести после входа и по кнопке "Open app"
+const SAT_DATE_LABEL = 'Tuesday, January 12'; // заглушка для мокапа
+const DAYS_LEFT = 39;                    // заглушка для мокапа
+const STATS = [                          // ПРОВЕРЬТЕ цифры перед публикацией
+  ['9,000+', 'Practice questions'],
+  ['80+', 'Full-length adaptive tests'],
+  ['+140 pts', 'Average score lift']
+];
+
+/* Те же ключи проекта, что в firebaseAdapter.js */
+const FB_CONFIG = {
+  apiKey: 'AIzaSyApS0OklFNhdr5LMyqnq3Qt0dIoGiQIaTU',
+  authDomain: 'satpath.online',
+  projectId: 'satpath-3ec98',
+  storageBucket: 'satpath-3ec98.firebasestorage.app',
+  messagingSenderId: '766311395755',
+  appId: '1:766311395755:web:b0c6314a631ee92da462ee'
+};
+const SDK = 'https://www.gstatic.com/firebasejs/10.12.2/';
+
+/* ================= FIREBASE AUTH ================= */
+let fbPromise = null;
+function getFirebase() {
+  if (!fbPromise) {
+    fbPromise = Promise.all([import(SDK + 'firebase-app.js'), import(SDK + 'firebase-auth.js')])
+      .then(([app, au]) => ({ au, auth: au.getAuth(app.initializeApp(FB_CONFIG)) }))
+      .catch((e) => { fbPromise = null; throw e; });
+  }
+  return fbPromise;
+}
+function authMessage(e) {
+  const map = {
+    'auth/invalid-credential': 'Incorrect email or password.',
+    'auth/wrong-password': 'Incorrect email or password.',
+    'auth/user-not-found': 'No account found with this email.',
+    'auth/invalid-email': 'Please enter a valid email address.',
+    'auth/email-already-in-use': 'This email is already registered. Try signing in.',
+    'auth/weak-password': 'Password should be at least 6 characters.',
+    'auth/too-many-requests': 'Too many attempts. Please wait a few minutes.',
+    'auth/popup-closed-by-user': 'The Google window was closed before sign-in finished.',
+    'auth/popup-blocked': 'Your browser blocked the Google window. Allow pop-ups and try again.',
+    'auth/unauthorized-domain': 'This domain is not authorized in Firebase yet.',
+    'auth/network-request-failed': 'Network error. Check your connection.'
+  };
+  return map[e && e.code] || 'Something went wrong. Please try again.';
+}
+
+/* ================= ОБЩИЕ КОМПОНЕНТЫ ================= */
+function Icon({ name, className = 'h-4 w-4', strokeWidth = 2 }) {
+  const lib = window.lucide && window.lucide.icons;
+  const node = lib && lib[name];
+  if (!node) return <span className={className} aria-hidden="true" />;
+  const children = typeof node[0] === 'string' ? node[2] : node;
+  return (
+    <svg className={'shrink-0 ' + className} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={strokeWidth} strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+      {children.map(([Tag, attrs], i) => <Tag key={i} {...attrs} />)}
+    </svg>
+  );
+}
+
+function Logo({ white, small }) {
+  const box = small ? 'h-6 w-6' : 'h-8 w-8';
+  return (
+    <span className={'inline-flex items-center gap-2 font-extrabold tracking-tight ' + (small ? 'text-sm ' : 'text-lg ') + (white ? 'text-white' : 'text-ink')}>
+      <svg className={box} viewBox="0 0 32 32" aria-hidden="true">
+        <rect width="32" height="32" rx="9" fill={white ? '#fff' : '#1D4ED8'} />
+        <path d="M8 22.5 14 16l4 3.5 6-9" fill="none" stroke={white ? '#1D4ED8' : '#fff'} strokeWidth="2.8" strokeLinecap="round" strokeLinejoin="round" />
+        <circle cx="24" cy="10.5" r="2.6" fill={white ? '#1D4ED8' : '#fff'} />
+      </svg>
+      SATPath
+    </span>
+  );
+}
+
+const go = (route) => { window.location.hash = route; };
+const openApp = () => { window.location.href = APP_URL; };
+const scrollTo = (id) => { const el = document.getElementById(id); if (el) el.scrollIntoView(); };
+
+const NAV = [['how', 'How it works'], ['features', 'Features'], ['calculator', 'Score Calculator'], ['pricing', 'Pricing']];
+
+function Navbar() {
+  const [open, setOpen] = useState(false);
+  return (
+    <header className="sticky top-0 z-50 border-b border-line bg-canvas/85 backdrop-blur-md">
+      <div className="mx-auto flex h-16 max-w-6xl items-center justify-between px-4 sm:px-6">
+        <button onClick={() => window.scrollTo({ top: 0 })} aria-label="SATPath home"><Logo /></button>
+        <nav className="hidden items-center gap-8 md:flex">
+          {NAV.map(([id, label]) => (
+            <button key={id} onClick={() => scrollTo(id)} className="text-sm font-medium text-slate-600 transition-colors hover:text-ink">{label}</button>
+          ))}
+        </nav>
+        <div className="flex items-center gap-2 sm:gap-4">
+          <button onClick={() => go('/signin')} className="hidden h-11 text-sm font-medium text-slate-600 hover:text-ink sm:block">Sign in</button>
+          <button onClick={openApp} className="group inline-flex h-11 items-center gap-2 rounded-full bg-brand px-5 text-sm font-semibold text-white transition hover:bg-brand-light hover:shadow-lg hover:shadow-blue-600/25">
+            Open app <Icon name="ArrowRight" className="h-4 w-4 transition-transform group-hover:translate-x-0.5" />
+          </button>
+          <button onClick={() => setOpen(!open)} className="grid h-11 w-11 place-items-center rounded-lg border border-line bg-white md:hidden" aria-label="Menu" aria-expanded={open}>
+            <Icon name={open ? 'X' : 'Menu'} className="h-5 w-5" />
+          </button>
+        </div>
+      </div>
+      {open && (
+        <div className="border-t border-line bg-white px-4 py-2 md:hidden">
+          {NAV.map(([id, label]) => (
+            <button key={id} onClick={() => { setOpen(false); scrollTo(id); }} className="block h-11 w-full text-left text-sm font-medium">{label}</button>
+          ))}
+          <button onClick={() => go('/signin')} className="block h-11 w-full text-left text-sm font-medium text-brand">Sign in</button>
+        </div>
+      )}
+    </header>
+  );
+}
+
+/* ================= МОКАП DASHBOARD ================= */
+const SIDE = [['LayoutDashboard', 'Dashboard'], ['Library', 'Question Bank'], ['ClipboardList', 'Practice Tests'], ['BookA', 'Vocabulary'], ['Sparkles', 'AI Study Plan'], ['ChartColumn', 'Analytics']];
+const PLAN = [['Practice: Algebra', 0, 15], ['Words in Context', 5, 20], ['Review mistakes', 0, 8]];
+const WEAK = [['Statistical Claims', 50], ['Words in Context', 59], ['Boundaries', 64]];
+const HEAT = Array.from({ length: 70 }, (_, i) => [0, 2, 3, 1, 0, 3, 4, 2, 1, 4, 3, 0, 2][(i * 7 + 3) % 13]);
+const HEAT_CLS = ['bg-slate-100', 'bg-blue-200', 'bg-blue-400', 'bg-blue-600', 'bg-blue-800'];
+
+function Card({ children, className = '' }) {
+  return <div className={'rounded-xl border border-line bg-white ' + className}>{children}</div>;
+}
+
+function DashboardMock() {
+  const [tab, setTab] = useState('Dashboard');
+  const [done, setDone] = useState({});
+  const doneCount = Object.values(done).filter(Boolean).length;
+  return (
+    <div className="mx-auto mt-14 max-w-6xl rounded-3xl border border-line bg-white/60 p-2 text-left shadow-2xl shadow-slate-900/10 backdrop-blur sm:p-3">
+      <div className="flex overflow-hidden rounded-2xl border border-line bg-canvas">
+        <aside className="hidden w-48 shrink-0 border-r border-line bg-white p-3 md:block">
+          <div className="px-2 pb-4 pt-1"><Logo small /></div>
+          {SIDE.map(([icon, label]) => (
+            <button key={label} onClick={() => setTab(label)} className={'mb-0.5 flex w-full items-center gap-2.5 rounded-lg px-2 py-2 text-[13px] font-medium transition-colors ' + (tab === label ? 'bg-blue-50 text-brand' : 'text-slate-500 hover:bg-slate-50 hover:text-ink')}>
+              <Icon name={icon} /> {label}
+            </button>
+          ))}
+        </aside>
+        <div className="min-w-0 flex-1 p-4 sm:p-6">
+          <div className="flex items-center justify-between gap-3">
+            <div>
+              <h3 className="text-lg font-bold tracking-tight sm:text-xl">Welcome back, Alex</h3>
+              <p className="text-xs text-slate-500">{tab === 'Dashboard' ? "Here is where you stand today." : tab + ' — preview. Open the app to explore it.'}</p>
+            </div>
+            <button onClick={openApp} className="hidden rounded-full bg-brand px-4 py-2 text-xs font-semibold text-white hover:bg-brand-light sm:block">Solve questions →</button>
+          </div>
+
+          <div className="mt-4 grid grid-cols-2 gap-3 lg:grid-cols-4">
+            <Card className="p-4">
+              <p className="text-xs text-slate-500">Days to SAT</p>
+              <p className="mt-1 font-mono text-3xl font-semibold">{DAYS_LEFT}</p>
+              <p className="mt-1 text-[11px] text-slate-400">{SAT_DATE_LABEL}</p>
+            </Card>
+            <Card className="p-4">
+              <p className="text-xs text-slate-500">Current vs. Goal</p>
+              <p className="mt-1 flex flex-wrap items-center gap-1 font-mono text-xl font-semibold">1320 <Icon name="ArrowRight" className="h-3.5 w-3.5 text-slate-400" /> <span className="text-brand">1500</span></p>
+              <div className="mt-3 h-1.5 rounded-full bg-blue-100"><div className="h-full w-[52%] rounded-full bg-brand" /></div>
+            </Card>
+            <Card className="p-4">
+              <p className="text-xs text-slate-500">Study Streak</p>
+              <p className="mt-1 font-mono text-3xl font-semibold">4 <span className="font-sans text-xs font-normal text-slate-400">days</span></p>
+              <div className="mt-2 flex gap-1">{[0, 1, 2, 3, 4].map((i) => <span key={i} className={'h-2 flex-1 rounded-full ' + (i < 4 ? 'bg-brand' : 'bg-slate-200')} />)}</div>
+            </Card>
+            <Card className="p-4">
+              <p className="text-xs text-slate-500">Accuracy</p>
+              <p className="mt-1 font-mono text-3xl font-semibold">82%</p>
+              <p className="mt-1 text-[11px] text-slate-400">730 attempted</p>
+            </Card>
+          </div>
+
+          <div className="mt-3 grid gap-3 lg:grid-cols-3">
+            <Card className="p-4">
+              <div className="flex justify-between text-sm font-semibold">Today's Plan <span className="font-mono text-xs font-medium text-slate-400">{doneCount}/{PLAN.length}</span></div>
+              {PLAN.map(([name, n, total]) => (
+                <button key={name} onClick={() => setDone({ ...done, [name]: !done[name] })} aria-pressed={!!done[name]} className="flex w-full items-center gap-2.5 border-b border-line py-2.5 text-left last:border-0">
+                  <Icon name={done[name] ? 'CircleCheck' : 'Circle'} className={'h-4 w-4 ' + (done[name] ? 'text-emerald-500' : 'text-slate-300')} />
+                  <span className={'flex-1 text-[13px] ' + (done[name] ? 'text-slate-400 line-through' : '')}>{name}</span>
+                  <span className="font-mono text-xs text-slate-400">{done[name] ? total : n}/{total}</span>
+                </button>
+              ))}
+            </Card>
+            <Card className="p-4">
+              <p className="text-sm font-semibold">Weak Areas</p>
+              {WEAK.map(([name, p]) => (
+                <div key={name} className="mt-3">
+                  <div className="flex justify-between text-[13px]"><span>{name}</span><span className="font-mono text-xs">{p}%</span></div>
+                  <div className="mt-1.5 h-1.5 rounded-full bg-slate-100"><div className="h-full rounded-full bg-orange-500" style={{ width: p + '%' }} /></div>
+                </div>
+              ))}
+            </Card>
+            <Card className="p-4">
+              <p className="text-sm font-semibold">Practice Activity</p>
+              <div className="mt-3 grid grid-flow-col grid-rows-7 gap-1">
+                {HEAT.map((v, i) => <span key={i} title={v * 8 + ' questions'} className={'aspect-square rounded-[3px] transition-transform hover:scale-125 ' + HEAT_CLS[v]} />)}
+              </div>
+              <p className="mt-2 text-[11px] text-slate-400">Last 10 weeks</p>
+            </Card>
+          </div>
+        </div>
+      </div>
+    </div>
+  );
+}
+
+/* ================= HOW IT WORKS ================= */
+const STEPS = [
+  ['Set your goal', 'Pick your test date & target score'],
+  ['Show us where you are', 'Take a quick diagnostic or enter past scores'],
+  ['Get your adaptive plan', 'Daily bite-sized tasks tailored to your timeline'],
+  ['Practice what matters', 'Built-in Desmos calculator & AI step-by-step hints'],
+  ['Learn and adjust', 'Track domain mastery and eliminate weak spots']
+];
+
+function Range({ label, value, onChange, min, max, step = 10 }) {
+  return (
+    <label className="block">
+      <span className="flex justify-between text-xs font-medium text-slate-500">{label}<span className="font-mono text-ink">{value}</span></span>
+      <input type="range" min={min} max={max} step={step} value={value} onChange={(e) => onChange(+e.target.value)} className="h-8 w-full cursor-pointer accent-blue-700" />
+    </label>
+  );
+}
+
+function StepPreview({ step, goal }) {
+  const { current, target, setCurrent, setTarget, days, setDays } = goal;
+  const gap = Math.max(0, target - current);
+  const [rw, setRw] = useState(650);
+  const [math, setMath] = useState(670);
+  const [pick, setPick] = useState(null);
+  const [hint, setHint] = useState(false);
+  const perDay = Math.min(60, Math.max(10, Math.round((gap * 8) / days / 5) * 5 + 10));
+
+  if (step === 0) return (
+    <div className="space-y-4">
+      <Card className="p-6">
+        <p className="text-sm text-slate-500">Days to your SAT</p>
+        <p className="my-2 font-mono text-6xl font-semibold tracking-tight">{days}</p>
+        <Range label="Adjust timeline (days)" value={days} onChange={setDays} min={7} max={180} step={1} />
+      </Card>
+      <Card className="p-6">
+        <div className="mb-4 grid grid-cols-2 gap-4">
+          <div><p className="text-xs text-slate-500">Current</p><p className="font-mono text-4xl font-semibold">{current}</p></div>
+          <div><p className="text-xs text-slate-500">Goal</p><p className="font-mono text-4xl font-semibold text-brand">{target}</p></div>
+        </div>
+        <Range label="Current score" value={current} onChange={(v) => { setCurrent(v); if (v > target) setTarget(v); }} min={400} max={1600} />
+        <Range label="Target score" value={target} onChange={(v) => setTarget(Math.max(v, current))} min={400} max={1600} />
+        <p className="mt-2 text-sm font-medium text-brand">{gap ? '+' + gap + ' points to close' : 'You are at your target'}</p>
+      </Card>
+    </div>
+  );
+  if (step === 1) return (
+    <Card className="p-6">
+      <p className="text-sm font-semibold">Enter your latest scores</p>
+      <div className="mt-4 space-y-3">
+        <Range label="Reading & Writing" value={rw} onChange={(v) => { setRw(v); setCurrent(v + math); }} min={200} max={800} />
+        <Range label="Math" value={math} onChange={(v) => { setMath(v); setCurrent(rw + v); }} min={200} max={800} />
+      </div>
+      <div className="mt-5 rounded-xl bg-blue-50 p-4">
+        <p className="text-xs text-slate-500">Your starting point</p>
+        <p className="font-mono text-4xl font-semibold text-brand">{rw + math}</p>
+      </div>
+    </Card>
+  );
+  if (step === 2) return (
+    <Card className="p-6">
+      <p className="text-sm font-semibold">Today · about {perDay} questions</p>
+      <p className="text-xs text-slate-500">{gap} points to gain in {days} days</p>
+      {[['Algebra drill', .4], ['Words in Context', .35], ['Mistake review', .25]].map(([n, w]) => (
+        <div key={n} className="mt-3 flex items-center gap-3 rounded-xl border border-line p-3">
+          <Icon name="Target" className="h-5 w-5 text-brand" />
+          <span className="flex-1 text-sm font-medium">{n}</span>
+          <span className="font-mono text-xs text-slate-500">{Math.max(1, Math.round(perDay * w))} q</span>
+        </div>
+      ))}
+    </Card>
+  );
+  if (step === 3) return (
+    <Card className="p-6">
+      <p className="text-xs text-slate-500">Math · Algebra</p>
+      <p className="mt-2 text-lg font-medium">If 3x + 7 = 22, what is the value of 6x?</p>
+      {['15', '30', '45', '90'].map((c, i) => {
+        const state = pick === null ? 'border-line hover:border-brand' : c === '30' ? 'border-emerald-500 bg-emerald-50' : pick === c ? 'border-red-500 bg-red-50' : 'border-line opacity-60';
+        return (
+          <button key={c} onClick={() => setPick(c)} className={'mt-2 flex h-11 w-full items-center gap-3 rounded-xl border px-3 text-sm transition ' + state}>
+            <span className="grid h-6 w-6 place-items-center rounded-full border border-line bg-white text-xs font-semibold">{'ABCD'[i]}</span>{c}
+          </button>
+        );
+      })}
+      <div className="mt-4 flex gap-2">
+        <button onClick={() => setHint(!hint)} className="inline-flex h-10 items-center gap-2 rounded-lg bg-brand px-4 text-xs font-semibold text-white"><Icon name="Sparkles" /> {hint ? 'Hide hint' : 'Show hint'}</button>
+        <span className="inline-flex h-10 items-center gap-2 rounded-lg border border-line px-4 text-xs font-semibold"><Icon name="Calculator" /> Desmos</span>
+      </div>
+      {hint && <p className="mt-3 rounded-lg bg-blue-50 p-3 text-sm">Solve 3x = 15 first. Then notice that 6x is twice 3x.</p>}
+    </Card>
+  );
+  return (
+    <Card className="p-6">
+      <p className="text-sm font-semibold">Domain mastery</p>
+      {[['Algebra', 86], ['Advanced Math', 72], ['Information and Ideas', 79], ['Craft and Structure', 58]].map(([n, p]) => (
+        <div key={n} className="mt-4">
+          <div className="flex justify-between text-sm"><span>{n}</span><span className="font-mono">{p}%</span></div>
+          <div className="mt-1.5 h-2 rounded-full bg-slate-100"><div className={'h-full rounded-full ' + (p < 65 ? 'bg-orange-500' : 'bg-brand')} style={{ width: p + '%' }} /></div>
+        </div>
+      ))}
+      <p className="mt-4 text-sm text-slate-500">Next focus: <b className="text-ink">Craft and Structure</b></p>
+    </Card>
+  );
+}
+
+function HowItWorks({ goal }) {
+  const [step, setStep] = useState(0);
+  return (
+    <section id="how" className="mx-auto max-w-6xl px-4 py-20 sm:px-6">
+      <h2 className="text-center text-3xl font-bold tracking-tight sm:text-4xl">How SATPath works</h2>
+      <div className="mt-12 grid items-center gap-8 lg:grid-cols-[5fr_6fr] lg:gap-14">
+        <ol>
+          {STEPS.map(([title, sub], i) => (
+            <li key={title}>
+              <button onClick={() => setStep(i)} aria-current={step === i ? 'step' : undefined} className="group flex w-full gap-4 py-3 text-left">
+                <span className={'font-mono text-2xl font-semibold sm:text-3xl ' + (step === i ? 'text-brand' : 'text-blue-200')}>{i + 1}</span>
+                <span>
+                  <span className={'block text-2xl font-semibold tracking-tight transition-colors sm:text-3xl ' + (step === i ? 'text-ink' : 'text-slate-300 group-hover:text-slate-500')}>{title}</span>
+                  {step === i && <span className="rise mt-1 block text-sm text-slate-500">{sub}</span>}
+                </span>
+              </button>
+            </li>
+          ))}
+        </ol>
+        <div className="flex min-h-[500px] flex-col justify-center rounded-3xl border border-line bg-slate-100/70 p-4 sm:p-8">
+          <div key={step} className="rise"><StepPreview step={step} goal={goal} /></div>
+        </div>
+      </div>
+    </section>
+  );
+}
+
+/* ================= FEATURES / CALCULATOR / PRICING ================= */
+const FEATURES = [
+  ['Library', 'Question Bank', 'Filter by domain, skill and difficulty, then drill exactly what you need.'],
+  ['ClipboardList', 'Practice Tests', 'Timed modules in a Bluebook-style exam interface.'],
+  ['Calculator', 'Desmos built in', 'Graphing and scientific calculator right beside the question.'],
+  ['NotebookPen', 'Error Notebook', 'Every miss is saved so you can solve it again.'],
+  ['BookA', 'Vocabulary', 'Flashcards, context practice and spaced review.'],
+  ['Zap', 'Blitz', 'Ten fast questions when you only have a few minutes.']
+];
+
+function Features() {
+  return (
+    <section id="features" className="mx-auto max-w-6xl px-4 py-20 sm:px-6">
+      <h2 className="text-center text-3xl font-bold tracking-tight sm:text-4xl">Everything in one place</h2>
+      <div className="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+        {FEATURES.map(([icon, title, text]) => (
+          <Card key={title} className="!rounded-2xl p-6 transition hover:-translate-y-1 hover:border-blue-300 hover:shadow-lg hover:shadow-slate-900/5">
+            <span className="grid h-10 w-10 place-items-center rounded-xl bg-blue-50 text-brand"><Icon name={icon} className="h-5 w-5" /></span>
+            <h3 className="mt-4 font-semibold">{title}</h3>
+            <p className="mt-1.5 text-sm leading-relaxed text-slate-500">{text}</p>
+          </Card>
+        ))}
+      </div>
+    </section>
+  );
+}
+
+function ScoreCalculator() {
+  const [rw, setRw] = useState(40);
+  const [m, setM] = useState(32);
+  // Упрощённая линейная оценка: у настоящего Digital SAT шкала адаптивная
+  const scale = (raw, max) => Math.round((200 + (raw / max) * 600) / 10) * 10;
+  const a = scale(rw, 54), b = scale(m, 44);
+  return (
+    <section id="calculator" className="mx-auto max-w-4xl px-4 py-20 sm:px-6">
+      <h2 className="text-center text-3xl font-bold tracking-tight sm:text-4xl">Score Calculator</h2>
+      <Card className="mt-10 grid gap-8 !rounded-2xl p-6 sm:p-8 md:grid-cols-2">
+        <div className="space-y-5">
+          <Range label="Reading & Writing correct (of 54)" value={rw} onChange={setRw} min={0} max={54} step={1} />
+          <Range label="Math correct (of 44)" value={m} onChange={setM} min={0} max={44} step={1} />
+        </div>
+        <div className="rounded-2xl bg-blue-50 p-6 text-center">
+          <p className="text-sm text-slate-500">Estimated total</p>
+          <p className="font-mono text-6xl font-semibold text-brand">{a + b}</p>
+          <p className="mt-2 text-sm">R&W <b className="font-mono">{a}</b> · Math <b className="font-mono">{b}</b></p>
+          <p className="mt-3 text-xs text-slate-500">A rough linear estimate. Official scoring is adaptive and will differ.</p>
+        </div>
+      </Card>
+    </section>
+  );
+}
+
+function Pricing() {
+  const plans = [
+    ['Free', '$0', ['Question Bank', 'Practice tests', 'Vocabulary and Blitz', 'Progress tracking'], 'Start practicing free', true],
+    ['Pro', 'Coming soon', ['Deeper AI explanations', 'Advanced analytics', 'Extended study plan'], 'Not yet available', false]
+  ];
+  return (
+    <section id="pricing" className="mx-auto max-w-4xl px-4 py-20 sm:px-6">
+      <h2 className="text-center text-3xl font-bold tracking-tight sm:text-4xl">Pricing</h2>
+      <div className="mt-10 grid gap-4 md:grid-cols-2">
+        {plans.map(([name, price, items, cta, on]) => (
+          <Card key={name} className={'flex flex-col !rounded-2xl p-7 ' + (on ? '!border-brand shadow-xl shadow-blue-600/10' : '')}>
+            <p className="font-semibold">{name}</p>
+            <p className="mt-2 text-3xl font-bold tracking-tight">{price}</p>
+            <ul className="my-6 flex-1 space-y-2.5 text-sm">
+              {items.map((t) => <li key={t} className="flex gap-2.5"><Icon name="Check" className="h-5 w-5 text-brand" />{t}</li>)}
+            </ul>
+            <button disabled={!on} onClick={() => go('/signup')} className="h-12 rounded-full bg-brand text-sm font-semibold text-white transition hover:bg-brand-light disabled:cursor-not-allowed disabled:bg-slate-100 disabled:text-slate-400">{cta}</button>
+          </Card>
+        ))}
+      </div>
+    </section>
+  );
+}
+
+/* ================= LANDING ================= */
+function Landing() {
+  const [current, setCurrent] = useState(1320);
+  const [target, setTarget] = useState(1500);
+  const [days, setDays] = useState(DAYS_LEFT);
+  const goal = { current, target, days, setCurrent, setTarget, setDays };
+  return (
+    <div>
+      <Navbar />
+      <main>
+        <section className="px-4 pt-16 text-center sm:px-6 sm:pt-24">
+          <span className="rise inline-flex rounded-full border border-line bg-white px-4 py-1.5 text-xs font-medium text-slate-600 sm:text-sm">✨ Digital SAT 2026 Ready • Adaptive Practice</span>
+          <h1 className="rise mx-auto mt-6 max-w-4xl text-4xl font-bold leading-[1.05] tracking-[-0.04em] sm:text-6xl lg:text-7xl">Your SAT prep, finally connected.</h1>
+          <p className="rise mx-auto mt-6 max-w-2xl text-base leading-relaxed text-slate-600 sm:text-lg">SATPath turns your current score, target goal, and test date into a personalized daily plan — backed by 9,000+ practice questions, 80+ full-length adaptive mocks, and AI explanations.</p>
+          <div className="mt-8 flex flex-col justify-center gap-3 sm:flex-row">
+            <button onClick={() => go('/signup')} className="h-12 rounded-full bg-brand px-7 font-semibold text-white transition hover:-translate-y-0.5 hover:bg-brand-light hover:shadow-xl hover:shadow-blue-600/25">Start practicing free</button>
+            <button onClick={() => scrollTo('how')} className="h-12 rounded-full border border-line bg-white px-7 font-semibold transition hover:-translate-y-0.5 hover:border-slate-300 hover:shadow-md">Explore the platform</button>
+          </div>
+          <DashboardMock />
+        </section>
+
+        <section className="mx-auto max-w-5xl px-4 py-20 sm:px-6">
+          <div className="grid divide-y divide-line border-y border-line sm:grid-cols-3 sm:divide-x sm:divide-y-0">
+            {STATS.map(([n, label]) => (
+              <div key={label} className="py-8 text-center">
+                <p className="text-4xl font-bold tracking-tight sm:text-5xl">{n}</p>
+                <p className="mt-2 text-sm text-slate-500">{label}</p>
+              </div>
+            ))}
+          </div>
+          <p className="mt-12 text-center text-sm text-slate-500">Prepare for the universities you're aiming for</p>
+          <div className="mt-6 flex flex-wrap items-center justify-center gap-x-10 gap-y-4 text-xl font-bold text-slate-400 sm:gap-x-14">
+            <span className="tracking-widest">MIT</span><span className="font-serif">Stanford</span><span className="font-serif">Harvard</span>
+            <span className="font-serif uppercase tracking-wide">Cambridge</span><span>UTokyo</span><span className="tracking-wider">NUS</span>
+          </div>
+        </section>
+
+        <HowItWorks goal={goal} />
+        <Features />
+        <ScoreCalculator />
+        <Pricing />
+      </main>
+      <footer className="border-t border-line bg-white">
+        <div className="mx-auto flex max-w-6xl flex-col gap-4 px-4 py-8 text-xs text-slate-500 sm:px-6 md:flex-row md:items-center md:justify-between">
+          <Logo small />
+          <p>SAT is a registered trademark of College Board, which is not affiliated with SATPath. University names do not imply endorsement.</p>
+          <a href="mailto:satpath1600@gmail.com" className="font-semibold text-brand">satpath1600@gmail.com</a>
+        </div>
+      </footer>
+    </div>
+  );
+}
+
+/* ================= AUTH ================= */
+function GoogleG() {
+  return (
+    <svg className="h-5 w-5" viewBox="0 0 48 48" aria-hidden="true">
+      <path fill="#EA4335" d="M24 9.5c3.54 0 6.71 1.22 9.21 3.6l6.85-6.85C35.9 2.38 30.47 0 24 0 14.62 0 6.51 5.38 2.56 13.22l7.98 6.19C12.43 13.72 17.74 9.5 24 9.5z" />
+      <path fill="#4285F4" d="M46.98 24.55c0-1.57-.15-3.09-.38-4.55H24v9.02h12.94c-.58 2.96-2.26 5.48-4.78 7.18l7.73 6c4.51-4.18 7.09-10.36 7.09-17.65z" />
+      <path fill="#FBBC05" d="M10.53 28.59c-.48-1.45-.76-2.99-.76-4.59s.27-3.14.76-4.59l-7.98-6.19C.92 16.46 0 20.12 0 24s.92 7.54 2.56 10.78l7.97-6.19z" />
+      <path fill="#34A853" d="M24 48c6.48 0 11.93-2.13 15.89-5.81l-7.73-6c-2.15 1.45-4.92 2.3-8.16 2.3-6.26 0-11.57-4.22-13.47-9.91l-7.98 6.19C6.51 42.62 14.62 48 24 48z" />
+    </svg>
+  );
+}
+
+function Auth({ mode }) {
+  const up = mode === 'signup';
+  const [name, setName] = useState('');
+  const [email, setEmail] = useState('');
+  const [password, setPassword] = useState('');
+  const [show, setShow] = useState(false);
+  const [remember, setRemember] = useState(true);
+  const [busy, setBusy] = useState(false);
+  const [msg, setMsg] = useState(null);
+
+  useEffect(() => { setMsg(null); window.scrollTo(0, 0); }, [mode]);
+  // Загружаем SDK заранее, чтобы браузер не заблокировал окно Google
+  useEffect(() => { getFirebase().catch(() => {}); }, []);
+
+  async function run(action) {
+    setBusy(true); setMsg(null);
+    try {
+      const fb = await getFirebase();
+      await fb.au.setPersistence(fb.auth, remember ? fb.au.indexedDBLocalPersistence : fb.au.browserSessionPersistence);
+      await action(fb);
+      openApp();
+    } catch (e) {
+      console.error(e);
+      setMsg({ text: authMessage(e) });
+    }
+    setBusy(false);
+  }
+  const google = () => run(({ au, auth }) => au.signInWithPopup(auth, new au.GoogleAuthProvider()));
+  function submit(ev) {
+    ev.preventDefault();
+    if (!/^\S+@\S+\.\S+$/.test(email.trim())) return setMsg({ text: 'Please enter a valid email address.' });
+    if (password.length < (up ? 8 : 1)) return setMsg({ text: up ? 'Use at least 8 characters.' : 'Please enter your password.' });
+    run(async ({ au, auth }) => {
+      if (!up) return au.signInWithEmailAndPassword(auth, email.trim(), password);
+      const cred = await au.createUserWithEmailAndPassword(auth, email.trim(), password);
+      if (name.trim()) await au.updateProfile(cred.user, { displayName: name.trim() });
+    });
+  }
+  async function forgot() {
+    if (!/^\S+@\S+\.\S+$/.test(email.trim())) return setMsg({ text: 'Enter your email above, then press "Forgot password?" again.' });
+    setBusy(true); setMsg(null);
+    try {
+      const { au, auth } = await getFirebase();
+      await au.sendPasswordResetEmail(auth, email.trim());
+      setMsg({ ok: true, text: 'If an account exists for this email, a reset link is on its way. Check Spam too.' });
+    } catch (e) { setMsg({ text: authMessage(e) }); }
+    setBusy(false);
+  }
+
+  const input = 'h-12 w-full rounded-xl border border-line bg-white px-4 text-base outline-none transition placeholder:text-slate-400 focus:border-brand focus:ring-4 focus:ring-blue-600/10 sm:text-sm';
+  const bars = [30, 40, 52, 63, 78, 96];
+  const pills = [['bg-yellow-400', 'Resume practice test'], ['bg-blue-500', "Today's study plan"], ['bg-emerald-500', 'Words due for review']];
+
+  return (
+    <div className="grid min-h-screen lg:grid-cols-2">
+      <div className="flex flex-col bg-white px-5 py-6 sm:px-10">
+        <div className="flex items-center justify-between">
+          <button onClick={() => go('/')} className="inline-flex h-11 items-center gap-2 text-sm font-medium text-slate-500 hover:text-ink"><Icon name="ArrowLeft" /> Home</button>
+          <span className="lg:hidden"><Logo small /></span>
+        </div>
+        <div className="mx-auto flex w-full max-w-sm flex-1 flex-col justify-center py-8">
+          <div className="relative grid grid-cols-2 rounded-full bg-slate-100 p-1">
+            <span className={'absolute inset-y-1 left-1 w-[calc(50%-4px)] rounded-full bg-brand shadow transition-transform duration-300 ' + (up ? 'translate-x-full' : '')} />
+            {[['signin', 'Sign in'], ['signup', 'Sign up']].map(([id, label]) => (
+              <button key={id} onClick={() => go('/' + id)} aria-pressed={mode === id} className={'relative h-11 text-sm font-semibold transition-colors ' + (mode === id ? 'text-white' : 'text-slate-600')}>{label}</button>
+            ))}
+          </div>
+          <h1 className="mt-7 text-3xl font-bold tracking-tight">{up ? 'Create your account' : 'Welcome back'}</h1>
+          <p className="mt-1.5 text-sm text-slate-500">{up ? 'Start your SATPath study plan' : 'Sign in to your SATPath account'}</p>
+          <button type="button" onClick={google} disabled={busy} className="mt-6 flex h-12 w-full items-center justify-center gap-3 rounded-full border border-line text-sm font-semibold transition hover:border-slate-300 hover:bg-canvas disabled:opacity-60"><GoogleG /> Continue with Google</button>
+          <div className="my-5 flex items-center gap-3 text-xs text-slate-400"><span className="h-px flex-1 bg-line" />{up ? 'or sign up with email' : 'or sign in with email'}<span className="h-px flex-1 bg-line" /></div>
+          <form onSubmit={submit} noValidate className="space-y-4">
+            {up && (
+              <div><label htmlFor="name" className="mb-1.5 block text-sm font-semibold">Name</label>
+                <input id="name" className={input} value={name} onChange={(e) => setName(e.target.value)} placeholder="Your name" autoComplete="name" /></div>
+            )}
+            <div><label htmlFor="email" className="mb-1.5 block text-sm font-semibold">Email</label>
+              <input id="email" type="email" className={input} value={email} onChange={(e) => setEmail(e.target.value)} placeholder="you@example.com" autoComplete="email" /></div>
+            <div>
+              <div className="mb-1.5 flex justify-between"><label htmlFor="password" className="text-sm font-semibold">Password</label>
+                {!up && <button type="button" onClick={forgot} disabled={busy} className="text-sm font-semibold text-brand hover:underline">Forgot password?</button>}</div>
+              <div className="relative">
+                <input id="password" type={show ? 'text' : 'password'} className={input + ' pr-12'} value={password} onChange={(e) => setPassword(e.target.value)} placeholder={up ? 'At least 8 characters' : 'Your password'} autoComplete={up ? 'new-password' : 'current-password'} />
+                <button type="button" onClick={() => setShow(!show)} aria-label={show ? 'Hide password' : 'Show password'} className="absolute right-1 top-0.5 grid h-11 w-11 place-items-center text-slate-400 hover:text-ink"><Icon name={show ? 'EyeOff' : 'Eye'} className="h-5 w-5" /></button>
+              </div>
+            </div>
+            <label className="flex min-h-[28px] cursor-pointer items-center gap-2.5 text-sm font-medium"><input type="checkbox" checked={remember} onChange={(e) => setRemember(e.target.checked)} className="h-4 w-4 accent-blue-700" /> Remember me</label>
+            <p role="status" aria-live="polite" className={'text-sm ' + (msg ? (msg.ok ? 'text-emerald-600' : 'text-red-600') : 'hidden')}>{msg && msg.text}</p>
+            <button type="submit" disabled={busy} className="h-12 w-full rounded-full bg-brand text-sm font-semibold text-white transition hover:bg-brand-light hover:shadow-lg hover:shadow-blue-600/25 disabled:opacity-60">{busy ? 'Please wait…' : up ? 'Create account' : 'Sign in'}</button>
+          </form>
+          <p className="mt-5 text-center text-sm text-slate-500">{up ? 'Already have an account?' : 'New to SATPath?'} <button onClick={() => go(up ? '/signin' : '/signup')} className="font-semibold text-brand hover:underline">{up ? 'Sign in' : 'Create an account'}</button></p>
+        </div>
+      </div>
+
+      <div className="flex flex-col items-center bg-brand px-6 py-10 text-center text-white lg:rounded-l-[40px]">
+        <Logo white />
+        <div className="flex w-full flex-1 flex-col items-center justify-center py-10">
+          <h2 className="max-w-lg text-4xl font-bold leading-tight tracking-tight xl:text-5xl">{up ? 'Start today. Your ' : 'Welcome back. Your '}<span className="underline decoration-yellow-400 decoration-4 underline-offset-8">next points</span> are waiting.</h2>
+          <p className="mt-6 max-w-md leading-relaxed text-blue-100">{up ? 'Create an account to save your study plan, streak, and every score.' : 'Your study plan, streak, and every score are saved. Sign in and pick up right where you left off.'}</p>
+          <div className="float mt-9 w-full max-w-sm rounded-2xl bg-white p-6 text-left text-ink shadow-2xl shadow-blue-950/40">
+            <div className="flex items-center justify-between"><span className="text-sm font-medium text-slate-500">{up ? 'Sample progress' : 'Your progress so far'}</span><span className="rounded-full bg-emerald-100 px-2.5 py-1 text-xs font-bold text-emerald-700">+210 pts</span></div>
+            <p className="mt-2 font-mono text-5xl font-semibold tracking-tight">1480 <span className="text-base text-slate-400">/ 1600</span></p>
+            <div className="mt-4 flex h-24 items-end gap-2.5">
+              {bars.map((h, i) => <span key={i} title={'Mock ' + (i + 1) + ': ' + [1270, 1310, 1350, 1390, 1430, 1480][i]} className={'flex-1 rounded-t-lg transition hover:opacity-70 ' + (i === 5 ? 'bg-brand' : i > 2 ? 'bg-blue-400' : 'bg-blue-200')} style={{ height: h + '%' }} />)}
+            </div>
+          </div>
+          <div className="mt-8 flex flex-wrap justify-center gap-2.5">
+            {pills.map(([dot, t]) => <span key={t} className="inline-flex items-center gap-2 rounded-full bg-white px-4 py-2 text-xs font-semibold text-ink"><span className={'h-2 w-2 rounded-full ' + dot} />{t}</span>)}
+          </div>
+        </div>
+      </div>
+    </div>
+  );
+}
+
+/* ================= РОУТИНГ ================= */
+const readRoute = () => window.location.hash.replace(/^#\/?/, '');
+function App() {
+  const [route, setRoute] = useState(readRoute);
+  useEffect(() => {
+    const on = () => { setRoute(readRoute()); window.scrollTo(0, 0); };
+    window.addEventListener('hashchange', on);
+    return () => window.removeEventListener('hashchange', on);
+  }, []);
+  return route === 'signin' || route === 'signup' ? <Auth mode={route} /> : <Landing />;
+}
+ReactDOM.createRoot(document.getElementById('root')).render(<App />);
+</script>
+</body>
+</html>
