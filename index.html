@@ -9,7 +9,7 @@
 <script defer src="https://cdn.vercel-insights.com/v1/script.js"></script>
 <title>SATPath — Your SAT prep, finally connected</title>
 <meta name="description" content="Digital SAT preparation with a personalized daily plan, question bank, adaptive practice tests and step-by-step explanations.">
-<link rel="icon" type="image/png" href="/logo.png">
+<link rel="icon" type="image/png" href="/logo.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet">
@@ -45,7 +45,7 @@ tailwind.config = {
 const { useState, useEffect } = React;
 
 /* ================= НАСТРОЙКИ (меняйте здесь) ================= */
-const LOGO_URL = 'logo.png';             // файл логотипа рядом с index.html
+const LOGO_URL = 'logo.jpg';             // файл логотипа рядом с index.html
 const APP_URL = 'app-new.html';          // куда вести после входа и по кнопке "Open app"
 const SAT_DATE_LABEL = 'Tuesday, January 12'; // заглушка для мокапа
 const DAYS_LEFT = 39;                    // заглушка для мокапа
@@ -108,7 +108,7 @@ function Icon({ name, className = 'h-4 w-4', strokeWidth = 2 }) {
 
 function Logo({ white, small }) {
   const box = small ? 'h-6 w-6' : 'h-8 w-8';
-  const [failed, setFailed] = useState(false);   // если logo.png не найден, рисуем запасной значок
+  const [failed, setFailed] = useState(false);   // если logo.jpg не найден, рисуем запасной значок
   return (
     <span className={'inline-flex items-center gap-2 font-extrabold tracking-tight ' + (small ? 'text-sm ' : 'text-lg ') + (white ? 'text-white' : 'text-ink')}>
       {!failed ? (
