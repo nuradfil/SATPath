@@ -39,7 +39,7 @@
     rwGenVariants: 3,            // то же для R&W-генераторов RGEN (если они есть)
     gridInEveryNth: 4,           // каждый N-й Math-вопрос с числовым ответом показывается как Grid-in (0 = выключить)
     solvedIncludesMissed: true,  // как на 1609sat: Unsolved + Solved = All, а Missed — часть Solved
-    dataScripts: ['theory.js', 'math-questions.js', 'rw-questions.js'],
+    dataScripts: ['theory.js', 'math-questions.js', 'rw-questions.js', 'rw-extra.js'],
     topicMap: {}                 // ручные соответствия: { 'Название вашей темы': { domain, skill } }
   };
   const userCfg = window.SP_DATA_CONFIG;
@@ -376,7 +376,7 @@
     const list = G.RQ && G.RQ[ti];
     const tuple = list && list[idx];
     if (!tuple) return null;
-    return fromTuple(id, tuple, cls('rw', G.RTOPS[ti]), G.RTOPS[ti], diffBy(idx, list.length));
+    return fromTuple(id, tuple, cls('rw', G.RTOPS[ti]), G.RTOPS[ti], (window.RW_EXTRA_DIFF && window.RW_EXTRA_DIFF[ti + ':' + idx]) || diffBy(idx, list.length));
   }
 
   function buildRG(id, ti, gi) {
@@ -535,7 +535,7 @@
         const c = cls('rw', G.RTOPS[ti]);
         for (let idx = 0; idx < list.length; idx++) {
           add({ id: 'rw:' + ti + ':' + idx, section: 'rw', domain: c.domain, skill: c.skill,
-                difficulty: diffBy(idx, list.length), kind: 'rq', q0: String(list[idx][0]).trim() }, G.RTOPS[ti]);
+                                difficulty: (window.RW_EXTRA_DIFF && window.RW_EXTRA_DIFF[ti + ':' + idx]) || diffBy(idx, list.length), kind: 'rq', q0: String(list[idx][0]).trim() }, G.RTOPS[ti]);
         }
       }
     }
