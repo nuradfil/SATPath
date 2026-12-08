@@ -9,7 +9,7 @@
 const { useState, useEffect, useRef } = React;
 
 /* ===================== НАСТРОЙКИ ===================== */
-const APP = 'app-new.html';
+const APP = 'index-old.html';
 const FACTS = [
   { value: 1500, label: 'Reading & Writing questions', note: 'Sorted by domain and skill' },
   { value: 98, label: 'Questions per full test', note: 'Four timed modules' },
