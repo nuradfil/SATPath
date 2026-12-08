@@ -91,6 +91,7 @@
   }
   function entry(t) {
     const list = catalog();
+        if (window.SPMarch && +t === window.SPMarch.T) return window.SPMarch.entry;
     for (let i = 0; i < list.length; i++) if (+list[i].t === +t) return list[i];
     return { t: +t, name: 'Practice Test ' + t, tilt: 'standard' };
   }
@@ -294,6 +295,10 @@
   // Module 2 никогда не повторяет вопросы Module 1 того же теста
   function moduleIds(t, key, level, tilt) {
     const M = MODS[key];
+        if (window.SPMarch && +t === window.SPMarch.T) {
+      const own = window.SPMarch.moduleIds(key);
+      if (own) return own;
+    }
     const ex = M.n === 2 ? buildModule(t, M.sec === 'rw' ? 'r1' : 'm1', 'std', tilt, []) : [];
     return buildModule(t, key, level, tilt, ex);
   }
@@ -657,6 +662,7 @@
             '<p class="mt-1.5 max-w-[620px] text-[14px] text-ink-soft">Full-length adaptive Digital SAT in a Bluebook-style environment. Run the whole test or just the modules you need.</p>' +
             '<div class="mt-3 flex flex-wrap gap-2">' + feat + '</div></div>' +
           '</div>' +
+                    (window.SPMarch ? window.SPMarch.cardHTML() : '') +
           '<div class="pt-rise" style="animation-delay:60ms">' + statsHTML() + '</div>' +
           '<div class="flex flex-wrap items-center justify-between gap-3">' +
             '<div class="flex flex-wrap items-center gap-1" role="group" aria-label="Filter tests">' + tabs + '</div>' +
@@ -761,6 +767,13 @@
       function openModal(t) {
         const p = Store.prefs();
         MS = { t: t, sel: { r1: 1, r2: 1, m1: 1, m2: 1 }, time: p.time, breaks: p.breaks, fs: p.fs, adaptive: p.adaptive, lvl: { rw: 'std', math: 'std' }, acc: p.time !== 1 || p.breaks === 'extra' };
+                if (window.SPMarch && t === window.SPMarch.T) {
+          history.replaceState(null, '', '#/practice-tests');
+          if (Store.sess(t)) { MS = null; ctx.navigate('exam?t=' + t); return; }
+          MS.sel = { r1: 1, m1: 1 };
+          launch();
+          return;
+        }
         paintModal();
         const go = host.querySelector('[data-m="go"]');
         if (go) go.focus();
