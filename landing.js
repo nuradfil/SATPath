@@ -265,6 +265,22 @@ function Bar({ p, auto, className = '' }) {
 
 const jump = (id) => { const el = document.getElementById(id); if (el) el.scrollIntoView({ behavior: reduced() ? 'auto' : 'smooth' }); };
 const openRoute = (route) => { window.location.href = APP + '#/' + route; };
+const MARCH_END = new Date(2027, 2, 14); // день после экзамена (2 = март)
+const marchLive = () => new Date() < MARCH_END;
+
+function MarchBar() {
+  const [show, setShow] = useState(() => { try { return localStorage.getItem('satpath_march_bar_v1') !== 'March 2027'; } catch (e) { return true; } });
+  if (!show || !marchLive()) return null;
+  const close = () => { try { localStorage.setItem('satpath_march_bar_v1', 'March 2027'); } catch (e) {} setShow(false); };
+  return (
+    <div style={{ display: 'flex', alignItems: 'center', background: 'var(--accent-bg)', borderBottom: '1px solid var(--line)', color: 'var(--accent)' }}>
+      <button onClick={() => openRoute('practice-tests?focus=march')} style={{ flex: 1, minHeight: 40, padding: '4px 8px 4px 44px', fontSize: 13, fontWeight: 600, color: 'inherit' }}>
+        March SAT Predictions are now live. Practice high-yield questions →
+      </button>
+      <button onClick={close} aria-label="Dismiss announcement" style={{ width: 44, height: 40, flex: 'none', fontSize: 18, color: 'inherit' }}>×</button>
+    </div>
+  );
+}
 
 /* ===================== NAVBAR ===================== */
 const NAV = [['sandbox', 'Try a question'], ['system', 'The system'], ['roadmap', 'Score roadmap']];
@@ -319,7 +335,7 @@ function Preview() {
     return () => clearInterval(t);
   }, [auto, seen]);
   const pick = (i) => { setAuto(false); setTab(i); };
-  const quick = [['Library', 'Question Bank', 'question-bank'], ['RotateCcw', 'Review Queue', 'errors'], ['ClipboardList', 'Practice Tests', 'practice-tests'], ['Bookmark', 'Saved', 'errors?tab=saved']];
+  const quick = [['Library', 'Question Bank', 'question-bank'], ['RotateCcw', 'Review Queue', 'errors'], ['ClipboardList', 'Practice Tests', 'practice-tests?focus=march', 'March Predictions'], ['Bookmark', 'Saved', 'errors?tab=saved']];
 
   return (
     <div ref={ref}>
@@ -352,7 +368,16 @@ function Preview() {
                   <div className="card box"><div className="row"><h3>Practice Activity</h3><span className="sub">Last 16 weeks</span></div><Heatmap play={seen} /></div>
                   <div className="card box">
                     <h3 style={{ marginBottom: 8 }}>Quick Actions</h3>
-                    {quick.map(([ic, l, r]) => <button key={l} className="qa" onClick={() => openRoute(r)}><Icon name={ic} size={16} className="ico" /><span>{l}</span><Icon name="ChevronRight" size={15} /></button>)}
+                      {quick.map(([ic, l, r, note]) => (
+                      <button key={l} className="qa" onClick={() => openRoute(r)}>
+                        <Icon name={ic} size={16} className="ico" />
+                        <span>
+                          {l}
+                          {note && marchLive() && <React.Fragment> <b className="chip">NEW</b><small style={{ display: 'block' }}>{note}</small></React.Fragment>}
+                        </span>
+                        <Icon name="ChevronRight" size={15} />
+                      </button>
+                    ))}
                   </div>
                 </div>
               </React.Fragment>
@@ -638,6 +663,7 @@ function SATLanding({ openApp, go }) {
   return (
     <div className="lp" data-theme={theme}>
       <style>{CSS}</style>
+       <MarchBar />
       <Navbar openApp={openApp} go={go} theme={theme} toggle={() => setTheme(theme === 'dark' ? 'light' : 'dark')} />
       <main>
         <section className="wrap hero">
