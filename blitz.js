@@ -214,12 +214,12 @@
   /* -------------------------------------------------------------------
      4. ОЧЕРЕДЬ ЗАДАЧ (только Math, перемешанные)
      ------------------------------------------------------------------- */
-  function makeDeck(allowGrid) {
+    function makeDeck(allowGrid, skill) {
     const queues = {};
     const seen = {};
     let lastFamily = '';
     function refill(d) {
-      queues[d] = shuffle(Data.query({ section: 'math', difficulty: d, status: 'all' }));
+            queues[d] = shuffle(Data.query({ section: 'math', skill: skill, difficulty: d, status: 'all' }));
     }
     function usable(q) {
       if (!q || q.section !== 'math' || !String(q.prompt || '').trim()) return false;
@@ -233,7 +233,7 @@
       let i = 0;
       while (i < list.length) {
         const id = list[i], fam = familyOf(id);
-        if ((!repeat && seen[fam]) || (repeat && fam === lastFamily && list.length > 1)) { i++; continue; }
+        if ((!repeat && seen[fam]) || (repeat && !skill && fam === lastFamily && list.length > 1)) { i++; continue; }
         list.splice(i, 1);
         let q = null;
         try { q = Data.getQuestion(id); } catch (e) {}
@@ -592,7 +592,7 @@
 
     function nextQuestion() {
       const want = G.cfg.diff === 'adaptive' ? HEAT_DIFF[heatLevel()] : G.cfg.diff;
-      const q = G.deck.draw(want);
+      const q = (window.SPAdaptive && G.cfg.diff === 'adaptive' && SPAdaptive.draw(G, Data, makeDeck)) || G.deck.draw(want);
       if (!q) { finish(); return; }
       G.q = q;
       G.n++;
@@ -685,6 +685,7 @@
 
       G.log.push({ n: G.n, id: q.id, q: q, given: timeout ? null : given, result: ok ? 'ok' : timeout ? 'timeout' : 'wrong', time: time, fast: fast });
       if (!timeout && !DEMO) { try { Data.progress.record(q.id, ok); } catch (e) { console.error('[blitz] progress.record', e); } }
+      if (window.SPAdaptive && !timeout && !DEMO) SPAdaptive.record(q, ok, time);
 
       G.phase = 'feedback';
       G.fbAge = 0;
