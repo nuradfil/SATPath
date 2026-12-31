@@ -322,1148 +322,1148 @@ var RQ = [
   [
     [
       "<i>Recent research highlights that trees in a forest are not solitary entities. Using an underground web of fungi known as mycorrhizal networks, trees can transfer water, carbon, and nitrogen to neighboring saplings, effectively communicating and sharing resources to ensure the forest's collective survival.</i><br><br>Which choice best states the main idea of the text?",
-      "Trees use underground fungal networks to share vital resources and support neighboring saplings.",
-      "Mycorrhizal fungi benefit mature forest trees primarily at the expense of younger neighboring saplings.",
-      "Saplings can only absorb carbon and nitrogen after they disconnect from underground fungal networks.",
-      "Underground fungal networks prevent water and nutrients from moving between different tree species."
+      "Trees use underground fungal networks to share resources with neighboring saplings.",
+      "Trees compete through underground fungal networks to drain resources from nearby saplings.",
+      "Trees can survive as solitary organisms as long as fungi supply them with water.",
+      "Trees use underground fungal networks mainly to warn one another about insect attacks."
     ],
     [
       "<i>Unlike modern concrete, which degrades over a few decades, ancient Roman concrete has survived for millennia. Scientists recently discovered that the Romans used a specific volcanic ash that, when exposed to seawater, triggers a chemical reaction that actively seals cracks and reinforces the structure over time.</i><br><br>According to the text, what makes Roman concrete exceptionally durable?",
-      "A chemical reaction between seawater and volcanic ash that repairs cracks.",
-      "The absence of modern pollutants in the ancient Mediterranean environment.",
-      "The precise geometric shapes the Romans used when casting the concrete.",
-      "A rare type of freshwater that was mixed into the volcanic ash."
+      "A reaction between seawater and volcanic ash that seals cracks.",
+      "A coating of volcanic ash that blocks seawater.",
+      "A slow drying process in seawater that prevents cracks from ever forming.",
+      "A reaction between seawater and volcanic ash that gradually dissolves weak spots."
     ],
     [
       "<i>Astronomers often hunt for exoplanets using the transit method. Rather than looking for the planet itself—which is too dim to see—they monitor a star's brightness. If a star's light dips slightly at regular intervals, it strongly indicates that a planet is passing in front of it, blocking a fraction of the light.</i><br><br>Which choice best describes the central idea of the text?",
-      "Astronomers detect exoplanets by observing regular, slight drops in a star's brightness.",
-      "Exoplanets are too small and dim to ever be studied by modern telescopes.",
-      "The transit method requires directly photographing planets as they orbit stars.",
-      "Stars periodically lose their brightness due to internal chemical changes."
+      "Astronomers can infer a planet's presence from regular dips in a star's light.",
+      "Astronomers can confirm a planet's presence from any dimming of a star.",
+      "Astronomers can photograph a dim planet as it passes its star.",
+      "Astronomers use planets' brightness dips to find hidden stars."
     ],
     [
       "<i>Tardigrades, or water bears, are microscopic animals famous for their extreme resilience. When faced with freezing temperatures, radiation, or severe dehydration, they enter a state of suspended animation called cryptobiosis, replacing the water in their cells with a protective sugar to prevent fatal damage.</i><br><br>According to the text, how do tardigrades survive severe dehydration?",
-      "By entering cryptobiosis and replacing their cellular water with a protective sugar.",
-      "By absorbing moisture from the surrounding freezing air.",
-      "By migrating to deeper, more protected aquatic environments.",
-      "By shedding their outer cellular layer to deflect harmful radiation."
+      "By replacing water in their cells with a protective sugar.",
+      "By storing extra water before dry periods.",
+      "By producing a protective sugar that draws moisture from the air.",
+      "By remaining fully active while a sugar coating shields their bodies."
     ],
     [
       "<i>In urban planning, the 'heat island' effect refers to cities experiencing much higher temperatures than surrounding rural areas. To combat this, architects are increasingly incorporating green roofs—roofs covered with vegetation—which absorb sunlight for photosynthesis rather than converting it into heat, significantly cooling the buildings below.</i><br><br>Which choice best states the main idea of the text?",
-      "Green roofs are being used in cities to mitigate the urban heat island effect.",
-      "Rural areas are cooler than cities because they have fewer buildings.",
-      "Photosynthesis is a process that relies heavily on extreme heat.",
-      "Urban planners are replacing all traditional roofs with vegetation."
+      "Green roofs can help cities counter the heat island effect.",
+      "Green roofs have ended the urban heat problem.",
+      "Green roofs cool buildings by reflecting nearly all sunlight back into the sky.",
+      "Rural areas stay cooler than cities mainly because their roofs are planted."
     ],
     [
       "<i>Graphene, a single layer of carbon atoms arranged in a hexagonal lattice, is highly prized in materials science. Despite being only one atom thick, it is roughly 200 times stronger than steel, highly flexible, and an excellent conductor of both heat and electricity.</i><br><br>According to the text, which of the following is true about graphene?",
-      "It is incredibly thin yet significantly stronger than steel.",
-      "It is a poor conductor of heat but an excellent conductor of electricity.",
-      "It is composed of multiple layers of tightly packed carbon atoms.",
-      "It is too rigid to be bent or used in flexible electronics."
+      "It is extremely thin yet far stronger than steel.",
+      "It is stronger than steel but too rigid to bend.",
+      "It conducts heat well but blocks the flow of electricity.",
+      "It gains its strength from many stacked layers of carbon atoms."
     ],
     [
       "<i>In the 1870s, a group of painters including Monet and Renoir organized their own exhibition, breaking away from the prestigious Paris Salon. They abandoned strict classical realism, choosing instead to capture fleeting moments of light and color with loose, visible brushstrokes—a radical style that became known as Impressionism.</i><br><br>Which choice best states the main idea of the text?",
-      "A group of artists rebelled against traditional standards to pioneer the Impressionist movement.",
-      "The Paris Salon eventually adopted Impressionism as its official artistic style.",
-      "Monet and Renoir were heavily criticized for painting too realistically.",
-      "Impressionist painters preferred to work exclusively in indoor studios."
+      "A group of painters broke with tradition and developed Impressionism.",
+      "A group of painters persuaded the Paris Salon to abandon classical realism.",
+      "Monet and Renoir perfected classical realism.",
+      "Impressionism arose because the Paris Salon encouraged artists to experiment."
     ],
     [
       "<i>The Pacific Ring of Fire is a horseshoe-shaped string of volcanoes and seismic activity around the edges of the Pacific Ocean. This intense geological activity is primarily caused by plate tectonics, specifically subduction zones where massive, dense oceanic plates are forced beneath lighter continental plates.</i><br><br>According to the text, what is the primary cause of the geological activity in the Ring of Fire?",
-      "The subduction of dense oceanic plates beneath lighter continental plates.",
-      "The rapid cooling of deep ocean currents along the center of the Pacific basin.",
-      "The gradual separation of continental plates moving away from one another.",
-      "The frequent eruption of isolated underwater volcanoes far from tectonic boundaries."
+      "Dense oceanic plates sinking beneath lighter continental plates.",
+      "Light continental plates sinking beneath denser oceanic plates.",
+      "Oceanic and continental plates steadily pulling away from each other.",
+      "Volcanic eruptions that force oceanic plates to sink into the mantle."
     ],
     [
       "<i>In Mary Shelley's 'Frankenstein,' the creature is initially gentle and seeks human connection. However, after facing repeated violent rejection due to his terrifying appearance, his innate benevolence is eventually overshadowed by a deep, isolating bitterness and a desire for revenge against his creator.</i><br><br>Which choice best describes the central idea of the text?",
-      "The creature's shift toward vengeance is caused by the cruel rejection he experiences.",
-      "The creature is inherently evil and seeks revenge from the moment of his creation.",
-      "Frankenstein intentionally designs the creature to be terrifying and violent.",
-      "The creature's appearance gradually improves as he interacts with humanity."
+      "Repeated rejection turns the initially gentle creature toward revenge.",
+      "The creature's violent nature leads people to reject him from the start.",
+      "The creature seeks revenge because his creator denies him any intelligence.",
+      "Repeated rejection destroys the creature's desire for connection before he ever seeks it."
     ],
     [
       "<i>Deep in the ocean's twilight zone, where sunlight cannot reach, many marine organisms have evolved bioluminescence. They use internally generated light for various critical survival functions, such as attracting mates, communicating with others of their species, or startling potential predators.</i><br><br>According to the text, why do some marine organisms use bioluminescence?",
-      "To attract mates, communicate, and defend against predators in dark environments.",
-      "To generate enough heat to survive the freezing temperatures of the deep ocean.",
-      "To illuminate the ocean floor so they can see obstacles while hunting.",
-      "To mimic the appearance of sunlight to confuse surface-dwelling fish."
+      "To attract mates, communicate, and startle predators.",
+      "To generate heat, attract mates, and digest food.",
+      "To capture sunlight, communicate, and hide from predators.",
+      "To light up the ocean surface and guide their seasonal migrations."
     ],
     [
       "<i>The Silk Road was not a single thoroughfare, but a complex network of trade routes connecting the East and West. While it is famous for the transport of silk and spices, historians argue its greatest legacy was the unprecedented exchange of philosophies, art, and scientific knowledge across continents.</i><br><br>Which choice best states the main idea of the text?",
-      "The Silk Road's most significant impact was the cultural and intellectual exchange it facilitated.",
-      "The Silk Road was a single, straight path used exclusively for trading silk.",
-      "Spices were the only highly valued commodity transported across the Silk Road.",
-      "The Silk Road failed to connect the cultural philosophies of the East and West."
+      "The Silk Road's greatest legacy may be the exchange of ideas it enabled.",
+      "The Silk Road's trade in goods had no lasting cultural effects.",
+      "The Silk Road was one route that carried ideas only eastward.",
+      "Silk was clearly the most valuable thing the Silk Road carried."
     ],
     [
       "<i>Cuttlefish possess remarkable camouflage abilities. Millions of pigment-filled sacs called chromatophores cover their skin. By expanding or contracting these sacs using tiny muscles controlled directly by their brains, cuttlefish can change their color and pattern in milliseconds to blend into their surroundings.</i><br><br>According to the text, how do cuttlefish change their color?",
-      "By using their muscles and brains to expand or contract pigment-filled sacs.",
-      "By secreting a colored liquid onto the outer layer of their skin.",
-      "By reflecting light off the water surrounding them to create optical illusions.",
-      "By shedding their outer skin to reveal different colors underneath."
+      "By using muscles to expand or contract pigment sacs.",
+      "By using muscles to pump new pigment.",
+      "By waiting for surrounding light to change the pigment in their sacs.",
+      "By contracting their brains to release color from hidden glands."
     ],
     [
       "<i>The Flynn effect describes the phenomenon of substantial and long-sustained increases in intelligence test scores across the globe throughout the 20th century. Psychologists generally attribute this not to evolutionary changes in human genetics, but to environmental improvements such as better nutrition, healthcare, and education.</i><br><br>Which choice best states the main idea of the text?",
-      "Global IQ scores rose during the 20th century likely due to improved environmental and social factors.",
-      "Humans evolved genetically in the 20th century to become inherently more intelligent.",
-      "Intelligence tests became progressively easier throughout the 20th century.",
-      "Better nutrition is the sole reason why modern humans take tests faster."
+      "Rising test scores likely reflect better living conditions, not genetic change.",
+      "Rising test scores prove that human genetics changed quickly in one century.",
+      "Test scores rose worldwide only because the exams became easier over time.",
+      "Better nutrition alone fully explains the worldwide rise in test scores."
     ],
     [
       "<i>Oobleck, a mixture of cornstarch and water, is a non-Newtonian fluid. Unlike water, its viscosity changes depending on the stress applied to it. If you move your hand through it slowly, it acts like a liquid, but if you punch it, the particles lock together, acting temporarily like a solid.</i><br><br>According to the text, how does oobleck behave when sudden force is applied to it?",
-      "Its particles lock together under sudden stress, causing it to act temporarily like a solid.",
-      "It permanently crystallizes into a rigid solid that can no longer return to a liquid state.",
-      "Its viscosity drops sharply under pressure, causing it to flow much faster than water.",
-      "It immediately separates back into dry cornstarch powder and unmixed liquid water."
+      "It temporarily acts like a solid.",
+      "It flows more freely, like plain water.",
+      "It hardens and remains solid afterward.",
+      "It separates into cornstarch and water."
     ],
     [
       "<i>The invention of the Gutenberg printing press in the 15th century drastically reduced the cost of reproducing books. By shifting from laborious hand-copying to mechanical movable type, the press made literature and scientific texts accessible to the broader public, effectively democratizing knowledge in Europe.</i><br><br>Which choice best states the main idea of the text?",
-      "The Gutenberg press revolutionized European society by making information affordable and widely accessible.",
-      "The Gutenberg press was primarily used to print scientific texts rather than literature.",
-      "Mechanical movable type was invented to increase the price of books.",
-      "Hand-copying remained the most popular way to produce books well into the 16th century."
+      "The printing press made knowledge far more accessible in Europe.",
+      "The printing press soon ended hand-copying of books.",
+      "The printing press mainly benefited scholars who could afford costly texts.",
+      "The printing press was invented chiefly to spread scientific discoveries."
     ],
     [
       "<i>Keystone species have a disproportionately large effect on their natural environment relative to their abundance. When gray wolves were reintroduced to Yellowstone National Park, they naturally managed the elk population, which allowed overgrazed willows to grow back, ultimately restoring habitats for beavers and songbirds.</i><br><br>According to the text, what was an effect of reintroducing wolves to Yellowstone?",
-      "The management of the elk population allowed vegetation to recover, helping other species.",
-      "The wolves completely eliminated the elk population from the national park.",
-      "The wolves began to rely on willows and beavers for their primary food source.",
-      "The ecosystem became imbalanced due to an overpopulation of songbirds."
+      "Controlling elk allowed willows to recover, which helped other species.",
+      "Removing all elk allowed willows to replace every other plant in the park.",
+      "Wolves began competing with beavers for willows along restored streams.",
+      "Songbirds returned first, which then allowed willows to regrow."
     ],
     [
       "<i>In 'Pride and Prejudice,' Jane Austen explores the danger of first impressions. Elizabeth Bennet quickly judges Mr. Darcy as arrogant and cruel based on his aloof demeanor at a ball. It is only through a series of unfolding events that she realizes her prejudice blinded her to his genuine moral character.</i><br><br>Which choice best describes the central idea of the text?",
-      "Elizabeth's initial negative judgment of Darcy prevents her from seeing his true, noble character.",
-      "Darcy intentionally acts arrogant at the ball so that Elizabeth will dislike him.",
-      "Elizabeth is highly skilled at accurately judging a person's character upon first meeting them.",
-      "Jane Austen believed that first impressions are almost always factually correct."
+      "Elizabeth's hasty judgment hides Darcy's true character from her.",
+      "Darcy deliberately acts arrogant so that Elizabeth will reject him.",
+      "Elizabeth's first impression of Darcy proves largely accurate as events unfold.",
+      "Darcy's pride prevents him from ever changing Elizabeth's opinion."
     ],
     [
       "<i>Dark matter remains one of astrophysics' greatest mysteries. Though it cannot be seen or interacted with directly, scientists know it exists because of its gravitational effects. Galaxies spin so fast that they should tear themselves apart; it is the immense gravitational pull of invisible dark matter that holds them together.</i><br><br>According to the text, how do scientists know dark matter exists?",
-      "By observing the gravitational pull it exerts on rapidly spinning galaxies.",
-      "By capturing and analyzing small particles of it in laboratory settings.",
-      "By observing the light it reflects from neighboring bright stars.",
-      "By measuring the speed at which it moves away from black holes."
+      "From its gravitational effects on fast-spinning galaxies.",
+      "From particles of it that have been captured in laboratories.",
+      "From the light it reflects off stars at the edges of galaxies.",
+      "From the way it causes spinning galaxies to tear themselves apart."
     ],
     [
       "<i>Medieval Gothic architecture is defined by its massive, light-filled spaces. This was achieved through the invention of flying buttresses—stone arches on the exterior of a building that redistributed the heavy weight of the roof outward, allowing the walls to be thin and filled with enormous stained-glass windows.</i><br><br>According to the text, what was the primary function of flying buttresses?",
-      "To support the roof's weight from the outside, allowing for thin walls and large windows.",
-      "To provide structural support for heavy stained-glass windows inside the cathedral.",
-      "To prevent light from entering the cathedral during religious ceremonies.",
-      "To serve as decorative stone arches that attracted wealthy patrons to the church."
+      "To carry roof weight outward so walls could be thin and windowed.",
+      "To hold the stained-glass windows in place from inside the church.",
+      "To thicken the walls so they could support a heavier roof.",
+      "To decorate the exterior with arches that carried no weight."
     ],
     [
       "<i>CRISPR-Cas9 is a revolutionary genetic engineering tool adapted from a naturally occurring defense mechanism in bacteria. It allows scientists to edit genomes with unprecedented precision by targeting a specific sequence of DNA and using the Cas9 enzyme to cut it, enabling the removal or alteration of genetic defects.</i><br><br>Which choice best states the main idea of the text?",
-      "CRISPR-Cas9 is a highly precise tool that allows scientists to cut and edit specific DNA sequences.",
-      "CRISPR-Cas9 is a type of bacteria that naturally cures genetic diseases in humans.",
-      "The Cas9 enzyme is used to permanently connect completely unrelated strands of DNA.",
-      "Genetic engineering is too imprecise to be used for removing genetic defects."
+      "CRISPR-Cas9 lets scientists edit targeted DNA sequences with precision.",
+      "CRISPR-Cas9 is a bacterium that cures genetic defects in humans.",
+      "CRISPR-Cas9 has already eliminated most inherited diseases.",
+      "CRISPR-Cas9 protects bacteria but cannot yet be used to edit other genomes."
     ],
     [
       "<i>Confirmation bias is the psychological tendency for people to embrace information that supports their existing beliefs while rejecting contradictory evidence. In the age of social media, algorithms exacerbate this by exclusively showing users content they agree with, creating an 'echo chamber' that severely limits their exposure to differing viewpoints.</i><br><br>Which choice best states the main idea of the text?",
-      "Social media algorithms worsen confirmation bias by isolating users from opposing viewpoints.",
-      "People are generally very open to changing their beliefs when presented with new evidence.",
-      "Confirmation bias was entirely created by the rise of modern social media algorithms.",
-      "Social media platforms actively force users to engage in debates with opposing groups."
+      "Social media algorithms can intensify people's tendency toward confirmation bias.",
+      "Social media algorithms are the original cause of confirmation bias.",
+      "Users of social media actively seek out evidence against their own views.",
+      "Echo chambers disappear once users are shown contradictory evidence."
     ],
     [
       "<i>Young sunflowers exhibit phototropism, meaning their flower heads track the sun from east to west across the sky during the day. However, once the sunflower matures and the flower opens to release pollen, this movement stops, and the mature flower remains permanently facing east to warm up quickly in the morning dew.</i><br><br>According to the text, what happens to a sunflower's movement once it matures?",
-      "It stops tracking the sun and remains permanently facing east.",
-      "It begins to track the sun exclusively from west to east.",
-      "It continues to track the sun, but at a much slower pace.",
-      "It droops toward the ground to protect its pollen from the sun."
+      "It stops, leaving the flower facing east.",
+      "It reverses, running from west to east.",
+      "It continues but at a much slower pace.",
+      "It stops, leaving the flower facing west."
     ],
     [
       "<i>Ludwig van Beethoven is a pivotal figure who bridged the Classical and Romantic eras of Western music. While his early works adhered strictly to the structured, elegant forms favored by Mozart, his later compositions broke these rules, incorporating raw emotion, dramatic dynamic shifts, and unprecedented structural lengths.</i><br><br>Which choice best states the main idea of the text?",
-      "Beethoven's music transitioned from strict classical structures to highly emotional and innovative forms.",
-      "Beethoven strongly disliked the structured music composed by Mozart.",
-      "Beethoven's later music was much shorter and quieter than his early compositions.",
-      "The Romantic era of music demanded strict adherence to classical elegance."
+      "Beethoven's work moved from classical structure toward bold emotional expression.",
+      "Beethoven rejected Mozart's forms from the very start of his career.",
+      "Beethoven's later works returned to the elegance of the Classical era.",
+      "Beethoven's early music was more emotional than his later compositions."
     ],
     [
       "<i>Dolphins navigate and hunt using a sophisticated biological sonar called echolocation. By emitting rapid clicking sounds and listening to the echoes that bounce back, a dolphin's brain can construct a highly detailed 3D map of its environment, identifying the exact size, shape, and speed of distant prey in murky waters.</i><br><br>According to the text, how does echolocation benefit dolphins?",
-      "It allows them to map their surroundings and locate prey precisely using sound echoes.",
-      "It enables them to communicate complex emotions to other dolphins.",
-      "It helps them increase their swimming speed in murky waters.",
-      "It emits a light pulse that temporarily blinds their potential prey."
+      "It lets them build a detailed picture of surroundings from echoes.",
+      "It lets them see clearly in murky water by producing light.",
+      "It lets them stun distant prey with rapid bursts of sound.",
+      "It lets them share their emotions with other dolphins through clicks."
     ],
     [
       "<i>In his novel 'Hard Times,' Charles Dickens presents the fictional Coketown as a grim critique of the Industrial Revolution. By describing the identical red-brick factories, the suffocating smoke, and the repetitive, joyless lives of the workers, Dickens argues that extreme industrialization strips society of its humanity and imagination.</i><br><br>Which choice best describes the central idea of the text?",
-      "Dickens uses the bleak setting of Coketown to criticize the dehumanizing effects of industrialization.",
-      "Dickens wrote the novel to praise the technological advancements of the Industrial Revolution.",
-      "The novel focuses on the joyous, creative lives of workers inside modern factories.",
-      "Coketown is meant to represent the ideal futuristic city imagined by architects."
+      "Dickens uses Coketown to criticize industrialization's dehumanizing effects.",
+      "Dickens uses Coketown to celebrate the efficiency of modern factories.",
+      "Dickens argues that workers' own lack of imagination made Coketown bleak.",
+      "Dickens presents Coketown to show that factory smoke harms workers' lungs."
     ],
     [
       "<i>For decades, scientists believed that the human brain stopped growing new neural connections after childhood. However, modern research into neuroplasticity reveals that the adult brain is highly adaptable. It can rewire itself, form new pathways, and even recover lost functions in response to learning, experience, or injury.</i><br><br>Which choice best states the main idea of the text?",
-      "Contrary to past beliefs, the adult brain is highly adaptable and can form new neural connections.",
-      "The human brain is completely incapable of recovering from physical injuries.",
-      "Neuroplasticity is a phenomenon that only occurs during early childhood development.",
-      "Modern research proves that adult brains lose neural connections when learning new things."
+      "The adult brain remains far more adaptable than once believed.",
+      "The adult brain can repair any injury, however severe it is.",
+      "New neural connections form only during early childhood.",
+      "Learning causes adults to lose old connections faster than new ones form."
     ],
     [
       "<i>Under the gold standard, a country's currency value is directly linked to a specific amount of gold. While this system provided price stability and prevented governments from printing money recklessly, it severely limited a nation's ability to expand its money supply to stimulate the economy during financial crises.</i><br><br>According to the text, what was a major limitation of the gold standard?",
-      "It restricted a government's ability to print money to help the economy recover during crises.",
-      "It caused constant, unpredictable fluctuations in the prices of everyday goods.",
-      "It allowed governments to recklessly print an unlimited amount of paper money.",
-      "It prevented countries from trading with nations that used different currencies."
+      "It limited expanding the money supply during crises.",
+      "It caused prices to swing wildly from month to month.",
+      "It let governments print money with few restraints.",
+      "It barred countries from trading with users of other currencies."
     ],
     [
       "<i>Cloud seeding is a weather modification technique used to increase rain or snow. Silver iodide particles are dispersed into clouds from airplanes. Because these particles have a crystalline structure very similar to ice, they act as a scaffold, causing supercooled water vapor to freeze around them and eventually fall as precipitation.</i><br><br>According to the text, how does silver iodide promote precipitation?",
-      "Its ice-like structure provides a scaffold for water vapor to freeze around and fall.",
-      "It heats up the cloud, causing rapid evaporation that eventually turns into heavy rain.",
-      "It acts as a magnet that actively pulls water vapor from the ground into the sky.",
-      "It changes the chemical composition of the cloud, turning oxygen directly into water."
+      "Its ice-like crystals give water vapor a surface to freeze on.",
+      "Its particles heat the cloud so that droplets fall as warm rain.",
+      "Its particles melt into water, adding moisture to the cloud.",
+      "It chemically converts the oxygen in clouds into new water."
     ],
     [
       "<i>The Hawthorne effect refers to a psychological phenomenon where individuals change their behavior simply because they know they are being observed. In workplace studies, researchers found that factory workers' productivity temporarily increased when lighting was adjusted—not because of the lighting itself, but because the workers felt management was paying attention to them.</i><br><br>Which choice best states the main idea of the text?",
-      "People may alter their behavior and improve performance when they are aware they are being observed.",
-      "Workplace productivity is permanently increased when factories are brightly lit.",
-      "Factory workers usually decrease their productivity when researchers are present.",
-      "Psychologists recommend constantly changing factory lighting to confuse workers."
+      "People may work differently when they know they are being watched.",
+      "Brighter lighting reliably produces lasting gains in productivity.",
+      "Workers become less productive whenever researchers observe them.",
+      "Management attention matters less to workers than physical conditions."
     ],
     [
       "<i>Penicillin, the first true antibiotic, was discovered entirely by accident. In 1928, Alexander Fleming returned from vacation to find that a mold called Penicillium notatum had contaminated his petri dishes. Surprisingly, he noticed that the mold actively secreted a substance that was destroying the harmful Staphylococcus bacteria around it.</i><br><br>According to the text, what surprising observation did Alexander Fleming make upon returning from vacation?",
-      "A contaminating mold in his petri dish was actively destroying surrounding bacteria.",
-      "His petri dishes had been stolen by a rival scientist studying antibiotics.",
-      "Staphylococcus bacteria had completely consumed a newly discovered mold.",
-      "Penicillin could be synthesized entirely from artificial chemicals in a lab."
+      "A mold in his dishes was destroying nearby bacteria.",
+      "The bacteria in his dishes had consumed a mold.",
+      "A mold had caused the bacteria to multiply rapidly.",
+      "His dishes had remained entirely free of contamination."
     ],
     [
       "<i>Some species of bamboo can grow up to 35 inches in a single day. This rapid growth is driven by the plant's unique rhizome-dependent system, which stores massive amounts of energy underground during the dormant season and releases it rapidly when conditions are ideal.</i><br><br>According to the text, what enables bamboo to grow so quickly?",
-      "An underground rhizome system that stores energy during dormancy and releases it rapidly.",
-      "A combination of heavy rainfall and high heat that accelerates cellular division in the leaves.",
-      "An ability to photosynthesize sunlight much faster than other tropical or temperate plants.",
-      "A network of broad leaves that convert solar radiation directly into rapid stem elongation."
+      "An underground system that stores energy and releases it rapidly.",
+      "Broad leaves that convert sunlight into growth unusually fast.",
+      "A dormant season during which the stems grow slowly but steadily.",
+      "Frequent rainfall that the plant stores in its upper leaves."
     ],
     [
       "<i>The construction of the Erie Canal in the 1820s dramatically reduced the cost and time of transporting goods between the Midwest and the East Coast. Consequently, New York City emerged as the nation's premier commercial hub, surpassing rival ports like Philadelphia and Boston.</i><br><br>Which choice best states the main idea of the text?",
-      "The Erie Canal drastically cut shipping costs and helped establish New York City as the nation's premier commercial hub.",
-      "New York City was the only Atlantic port city that attempted to connect its harbor to inland waterways in the 1820s.",
-      "Midwestern farms produced a wider variety of manufactured goods than East Coast cities did during the early nineteenth century.",
-      "Rival ports like Philadelphia and Boston experienced faster population growth than New York City despite lacking canal access."
+      "The canal cut shipping costs and helped make New York a leading hub.",
+      "The canal allowed Philadelphia and Boston to overtake New York in trade.",
+      "New York was already the dominant commercial hub before the canal was built.",
+      "The canal mainly reduced the cost of travel within New York City."
     ],
     [
       "<i>In Charlotte Brontë's 'Jane Eyre,' the protagonist frequently retreats to window seats to read. These enclosed spaces represent Jane's desire to observe the outside world while remaining physically shielded from the harsh realities and emotional abuse she suffers within her adoptive family's home.</i><br><br>According to the text, what do window seats represent for Jane?",
-      "A safe vantage point from which to observe the outside world while remaining shielded from her household.",
-      "Her growing determination to confront her adoptive family openly and demand equal treatment in the home.",
-      "A quiet place to sleep and forget about the books that her adoptive family forbade her to read.",
-      "A symbol of her family's high social standing in Victorian society, which she hopes to inherit."
+      "A place to watch the world while feeling sheltered from her household.",
+      "A place to confront her adoptive family and demand fair treatment.",
+      "A place to hide the books that she is forbidden to read.",
+      "A reminder of the wealth and status she hopes one day to inherit."
     ],
     [
       "<i>Unlike most fish that rely entirely on the surrounding water temperature to regulate their body heat, the opah generates its own heat through constant flapping of its pectoral fins. This unique adaptation allows the opah to remain active and hunt effectively in the frigid depths of the ocean.</i><br><br>Which choice best describes the central idea of the text?",
-      "The opah uses internally generated heat to hunt in cold, deep waters.",
-      "The opah is the only fish that lives entirely in the frigid depths of the ocean.",
-      "Fish cannot survive in cold water unless they constantly swim to the surface.",
-      "Pectoral fins are used exclusively for generating heat rather than for steering or swimming."
+      "Opahs generate their own heat, which helps them hunt in cold depths.",
+      "Opahs rely on surrounding water to keep their bodies warm while hunting.",
+      "Opahs are the only fish able to live in the deep ocean.",
+      "Opahs use their pectoral fins to produce heat rather than to swim."
     ],
     [
       "<i>Linguists have observed that language shift—the process by which a community transitions from speaking its native language to a dominant one—often accelerates when younger generations migrate to urban centers for economic opportunities, leaving the ancestral language primarily in the hands of aging rural populations.</i><br><br>According to the text, what often accelerates language shift?",
-      "The migration of younger speakers to urban centers in search of economic opportunities.",
-      "The deliberate refusal of older rural residents to pass their ancestral language on to grandchildren.",
-      "A lack of grammatical complexity that makes native languages harder to learn than dominant ones.",
-      "New municipal laws that prohibit rural communities from speaking ancestral languages in public markets."
+      "Young speakers moving to cities for work.",
+      "Elders refusing to teach children their language.",
+      "The greater grammatical difficulty of ancestral languages.",
+      "Laws banning rural communities from using their languages."
     ],
     [
       "<i>During the Renaissance, the advent of linear perspective in painting revolutionized European art. By using a vanishing point and mathematical proportions, artists like Brunelleschi and Masaccio were able to create the illusion of three-dimensional depth on a flat two-dimensional surface, making their works highly realistic.</i><br><br>Which choice best states the main idea of the text?",
-      "Renaissance artists transformed painting by using mathematical proportions and a vanishing point to create three-dimensional depth.",
-      "Brunelleschi and Masaccio abandoned mathematical rules in order to focus on flat, decorative medieval patterns.",
-      "Renaissance painters valued geometric perspective more highly than realistic depictions of human subjects.",
-      "European artists before the Renaissance were unaware that three-dimensional objects appear smaller at a distance."
+      "Linear perspective let Renaissance painters create convincing depth.",
+      "Linear perspective led painters to abandon mathematics for decoration.",
+      "Renaissance painters valued geometry more than lifelike human figures.",
+      "Brunelleschi and Masaccio invented painting on flat two-dimensional surfaces."
     ],
     [
       "<i>Venus is sometimes called Earth’s 'sister planet' due to its similar size and composition. However, its thick atmosphere, composed mostly of carbon dioxide, traps heat in a runaway greenhouse effect, making Venus the hottest planet in our solar system despite Mercury being closer to the Sun.</i><br><br>According to the text, why is Venus the hottest planet?",
-      "Its dense carbon dioxide atmosphere traps heat in a runaway greenhouse effect.",
-      "Its orbit brings it significantly closer to the Sun than Mercury during part of the year.",
-      "Its rocky interior generates far more volcanic friction than Earth's core does.",
-      "Its cloud cover absorbs excess solar radiation reflected directly from Mercury's surface."
+      "Its thick atmosphere traps heat through a greenhouse effect.",
+      "It orbits closer to the Sun than Mercury does.",
+      "Its interior produces far more heat than sunlight does.",
+      "Its similarity in size to Earth lets it absorb more heat."
     ],
     [
       "<i>In Herman Melville's 'Moby-Dick,' Captain Ahab's relentless pursuit of the white whale is an obsession that blinds him to reason and endangers his crew. The whale itself acts as a blank canvas onto which Ahab projects his own inner demons and philosophical frustrations.</i><br><br>Which choice best states the main idea of the text?",
-      "Ahab's obsessive quest for the white whale reflects his own destructive inner turmoil.",
-      "The white whale deliberately stalks Ahab's ship in order to drive the crew from the sea.",
-      "Ahab relies on calm, rational calculation to protect his crew from the dangers of whaling.",
-      "Ahab's crew shares his philosophical resentment toward the whale and urges him to pursue it."
+      "Ahab's obsession with the whale reflects his own inner turmoil.",
+      "The whale stalks Ahab's ship in order to punish his crew.",
+      "Ahab carefully weighs his crew's safety against his desire for revenge.",
+      "The crew's philosophical frustrations drive Ahab to hunt the whale."
     ],
     [
       "<i>The Inca Empire lacked a written alphabet, yet it effectively managed a vast administration across the Andes. To record numerical data like census figures and tax obligations, the Inca used 'quipus'—intricate systems of knotted strings where the knot's position, type, and color conveyed specific information.</i><br><br>According to the text, how did the Inca record numerical data?",
-      "By encoding numbers in the position, type, and color of knots on strings called quipus.",
-      "By carving standardized numerical symbols into stone tablets stored in regional capitals.",
-      "By developing a phonetic alphabet used exclusively by tax collectors and census officials.",
-      "By relying solely on memorized songs passed down orally among provincial governors."
+      "By using the position, type, and color of knots on strings.",
+      "By carving numerical symbols into stone tablets.",
+      "By writing figures in an alphabet reserved for officials.",
+      "By reciting memorized songs passed down among governors."
     ],
     [
       "<i>Neutrinos are subatomic particles with virtually no mass and no electrical charge. Because they interact so weakly with normal matter, trillions of neutrinos pass straight through the Earth—and our bodies—every second without causing any noticeable effect, making them incredibly difficult for physicists to detect.</i><br><br>Which choice best describes the central idea of the text?",
-      "Neutrinos interact so weakly with matter that they pass through Earth unnoticed and are extremely hard to detect.",
-      "Neutrinos carry a strong electrical charge that damages sensitive detection equipment in underground laboratories.",
-      "Neutrinos are among the heaviest subatomic particles, causing them to slow down as they pass through solid rock.",
-      "Physicists have concluded that neutrinos only exist briefly inside the cores of distant exploding stars."
+      "Neutrinos rarely interact with matter, which makes them hard to detect.",
+      "Neutrinos carry a strong charge that damages detection equipment.",
+      "Neutrinos are too heavy to pass through solid rock at high speed.",
+      "Neutrinos exist only inside stars and so cannot be detected on Earth."
     ],
     [
       "<i>When inflation rises rapidly, consumers often preemptively purchase goods, fearing prices will climb higher. Paradoxically, this sudden surge in demand can strain supply chains and cause merchants to raise prices even further, creating a self-fulfilling cycle of inflation.</i><br><br>According to the text, what can be a consequence of consumers preemptively buying goods?",
-      "It can strain supply chains and further drive up prices.",
-      "It forces the government to immediately lower the prices of essential goods.",
-      "It guarantees that inflation will immediately drop to normal levels.",
-      "It causes merchants to permanently close their businesses."
+      "Demand can strain supply and push prices higher.",
+      "Prices tend to fall as merchants compete for buyers.",
+      "Inflation slows because future demand disappears.",
+      "Merchants respond by lowering prices to clear their stock."
     ],
     [
       "<i>The African baobab tree can survive severe droughts by storing thousands of gallons of water in its massive, spongy trunk. During prolonged dry spells, the tree sheds its leaves to reduce water loss, entering a state of dormancy until the rainy season returns.</i><br><br>According to the text, how does the baobab reduce water loss during droughts?",
-      "By shedding its leaves and entering dormancy while relying on water stored in its trunk.",
-      "By growing dense new branches that shade its spongy trunk from direct desert sunlight.",
-      "By extending deep taproots that drain moisture away from surrounding savanna grasses.",
-      "By coating its leaves in a thick resin that blocks evaporation throughout the dry season."
+      "It sheds its leaves and goes dormant.",
+      "It grows more leaves to shade its trunk.",
+      "It releases water from its trunk into the soil.",
+      "It draws moisture from nearby grasses with deep roots."
     ],
     [
       "<i>During the Cold War, the Space Race was not merely about scientific exploration; it was a heavily publicized ideological battle. Both the United States and the Soviet Union utilized their achievements in space flight as propaganda to prove the superiority of their respective political and economic systems to the global community.</i><br><br>Which choice best states the main idea of the text?",
-      "The Space Race functioned as an ideological contest in which the US and the USSR used space milestones as political propaganda.",
-      "The Space Race allowed American and Soviet scientists to set aside political rivalries in pursuit of shared exploration.",
-      "The Soviet Union focused solely on uncrewed scientific probes while the United States prioritized military satellites.",
-      "Global audiences largely ignored the political messaging behind Cold War spaceflights and focused only on the technology."
+      "Both superpowers used space achievements as ideological propaganda.",
+      "Both superpowers set aside their rivalry to explore space together.",
+      "The Space Race was driven mainly by scientific curiosity rather than politics.",
+      "The global public ignored the political claims made about spaceflight."
     ],
     [
       "<i>Many traditional fairy tales were originally much darker and more violent than their modern adaptations. Authors like the Brothers Grimm collected these harsh folklore stories not for children, but to preserve the authentic, unvarnished cultural heritage of the German people.</i><br><br>Which choice best describes the central idea of the text?",
-      "The Brothers Grimm recorded dark folktales to preserve authentic cultural heritage, not to entertain children.",
-      "Modern adaptations of fairy tales are much darker and more violent than the original Grimm versions.",
-      "The Brothers Grimm invented the stories entirely from their own imaginations to scare young readers.",
-      "Traditional folklore was always intended to be lighthearted and family-friendly."
+      "The Grimms collected dark tales to preserve cultural heritage, not to amuse children.",
+      "The Grimms invented frightening tales to teach children to behave.",
+      "Modern adaptations of fairy tales are darker than the Grimm versions.",
+      "German folklore was originally lighthearted and suited to families."
     ],
     [
       "<i>Unlike normal ice, which floats because it is less dense than liquid water, 'heavy ice' (ice VII) sinks. Formed under extreme pressure, such as deep within the oceans of exoplanets, ice VII has a densely packed cubic crystalline structure that makes it heavier than liquid water.</i><br><br>According to the text, why does ice VII sink in liquid water?",
-      "Its extreme formation pressure packs water molecules into a cubic crystal denser than liquid water.",
-      "It forms only in shallow, mineral-rich seas where dissolved salts weigh down the ice crystals.",
-      "It lacks an ordered crystalline lattice, causing its molecules to collapse into a heavy liquid-like mass.",
-      "It chemically reacts with surrounding water molecules to form a dense layer of metallic hydrogen."
+      "Extreme pressure packs its molecules into a structure denser than water.",
+      "Dissolved minerals in deep oceans add weight to its crystals.",
+      "Its lack of any crystal structure makes it behave as a heavy liquid.",
+      "Extreme cold traps heavier isotopes of hydrogen inside it."
     ],
     [
       "<i>The establishment of the Pony Express in 1860 drastically cut the time it took to deliver mail between Missouri and California. However, despite its legendary status in American history, the service was a financial failure and operated for only 18 months before being rendered obsolete by the transcontinental telegraph.</i><br><br>Which choice best states the main idea of the text?",
-      "Despite its fame for fast mail delivery, the Pony Express was a brief financial failure soon replaced by the telegraph.",
-      "The Pony Express remained the primary method of transcontinental communication for several decades after 1860.",
-      "Early transcontinental telegraphs were less reliable than horseback riders for transmitting urgent news to California.",
-      "The Pony Express generated substantial profits for its founders before they invested in telegraph lines."
+      "The Pony Express, though famous, was a short-lived financial failure.",
+      "The Pony Express remained the chief link to California for decades.",
+      "The telegraph failed to match the Pony Express in speed or reliability.",
+      "The Pony Express earned large profits that funded the first telegraph lines."
     ],
     [
       "<i>A recent sociological study found that people who commute long distances by car report higher levels of daily stress and lower life satisfaction. In contrast, those who commute similar distances by train often view the travel time positively, using it to read, sleep, or relax before work.</i><br><br>Which choice best states the main idea of the text?",
-      "Train commuters tend to experience less stress and view their travel more positively than car commuters do.",
-      "Commuting long distances by car is the only reliable way to travel to work in modern cities.",
-      "Reading on a train is the most stressful activity a person can engage in before starting work.",
-      "All forms of long-distance commuting guarantee extremely low levels of life satisfaction."
+      "Train commuters tend to view long trips more positively than drivers do.",
+      "Long commutes lower life satisfaction equally for drivers and train riders.",
+      "Driving is the most practical way to commute over long distances.",
+      "Reading before work is the main cause of stress among commuters."
     ],
     [
       "<i>Magnetic resonance imaging (MRI) machines use powerful magnets to align the protons in the human body's water molecules. When radio waves are pulsed through the body, these protons emit signals that a computer translates into highly detailed, cross-sectional images of internal organs and tissues without using harmful radiation.</i><br><br>According to the text, what do the powerful magnets in an MRI machine do?",
-      "They align protons in the body's water molecules so radio pulses can generate detailed tissue Signals.",
-      "They emit high-frequency X-ray radiation that illuminates dense bone structures inside the patient.",
-      "They permanently alter the chemical bonds of water molecules circulating through damaged organs.",
-      "They heat internal tissues slightly so infrared cameras can map blood flow across the body."
+      "They align protons in the body's water molecules.",
+      "They emit radiation that penetrates dense bone.",
+      "They permanently alter water molecules in tissues.",
+      "They heat tissues so that blood flow becomes visible."
     ],
     [
       "<i>In modernist poetry, traditional rhyme and steady meter are often discarded in favor of free verse. Poets like T.S. Eliot utilized fragmented sentences, disjointed imagery, and shifting perspectives to mirror the psychological disillusionment and societal chaos experienced in the aftermath of World War I.</i><br><br>Which choice best states the main idea of the text?",
-      "Modernist poets like T.S. Eliot abandoned traditional meter for fragmented free verse to mirror post-World War I disillusionment.",
-      "T.S. Eliot argued that strict rhyme and meter were the only forms capable of expressing the chaos of modern warfare.",
-      "World War I inspired modernist poets to return to classical pastoral themes that offered comfort to grieving readers.",
-      "Modernist free verse was initially rejected by twentieth-century readers because it ignored historical and social events."
+      "Modernist poets used fragmented free verse to reflect postwar disillusionment.",
+      "Modernist poets relied on strict meter to impose order on postwar chaos.",
+      "World War I led poets to revive comforting pastoral traditions.",
+      "T.S. Eliot rejected free verse as unable to convey social chaos."
     ],
     [
       "<i>The introduction of the potato to Europe in the 16th century initially met with suspicion, as it was widely believed to be poisonous. Over time, however, its ability to produce abundant calories on small plots of poor soil made it a staple crop, effectively ending seasonal famines in many European countries.</i><br><br>According to the text, why did the potato become a staple crop in Europe?",
-      "It provided abundant calories even when grown on small, poor plots of land.",
-      "It was immediately recognized by 16th-century scientists as a highly nutritious and completely safe food source.",
-      "It was the only crop that European farmers were legally allowed to plant.",
-      "It required massive plots of highly fertile soil to grow successfully."
+      "It yielded many calories even on small, poor plots.",
+      "It was recognized at once as a safe and healthy food.",
+      "It was the only crop that farmers were permitted to plant.",
+      "It grew well only on large plots of highly fertile soil."
     ],
     [
       "<i>Sloths are famous for their incredibly slow movements, which is an evolutionary strategy to avoid detection by predators like eagles and jaguars. Because they move so little, sloths have a remarkably slow metabolism, allowing them to survive on a low-calorie diet of tough, difficult-to-digest leaves.</i><br><br>According to the text, why do sloths move so slowly?",
-      "To avoid detection by keen-sighted predators while conserving energy on a low-calorie leaf diet.",
-      "To burn off excess calories absorbed from the nutrient-dense fruits found in the tropical canopy.",
-      "To lure predatory eagles and jaguars away from the tree branches where their young are hidden.",
-      "To prevent their rapid metabolism from raising their body temperature in the humid rainforest."
+      "To avoid notice by predators.",
+      "To burn off excess calories.",
+      "To lure predators away from their young.",
+      "To keep a fast metabolism from overheating them."
     ],
     [
       "<i>The decipherment of the Mayan script in the mid-20th century shattered the long-held assumption that the Maya were a uniquely peaceful society focused solely on astronomy. Translated stelae revealed that Mayan city-states engaged in brutal warfare, political conquests, and complex dynastic struggles, much like other ancient civilizations.</i><br><br>Which choice best states the main idea of the text?",
-      "Deciphering the Mayan script revealed that the Maya engaged in warfare and dynastic politics rather than astronomy alone.",
-      "Translated Mayan stelae confirmed the long-held view that Mayan city-states avoided military conflict with neighbors.",
-      "Mayan inscriptions recorded only astronomical tables and religious calendars, leaving political history unrecorded.",
-      "Historians remain unable to read most Mayan stelae because the script lacks phonetic and grammatical structure."
+      "Translations of Mayan texts overturned the image of the Maya as peaceful stargazers.",
+      "Translations of Mayan texts confirmed that Maya city-states rarely fought.",
+      "Mayan stelae record astronomical observations but no political events.",
+      "The Maya were unusual among ancient civilizations for their lack of dynastic conflict."
     ],
     [
       "<i>The 'sunk cost fallacy' occurs when individuals continue investing money, time, or effort into a failing endeavor simply because they have already invested heavily in it. Economists advise that rational decisions should be based entirely on future potential, ignoring past costs that cannot be recovered.</i><br><br>According to the text, how do economists advise people to make decisions?",
-      "By focusing on future potential and ignoring past, unrecoverable costs.",
-      "By immediately abandoning any project the moment it requires any financial investment.",
-      "By continuing to invest heavily in failing endeavors to eventually force them to succeed.",
-      "By ensuring that all past investments are fully recovered before making any new decisions."
+      "Based on future potential, not unrecoverable costs.",
+      "Based on the total amount that has already been spent.",
+      "By abandoning any project that requires further investment.",
+      "By waiting until all past costs have been fully recovered."
     ],
     [
       "<i>Pumice is a unique igneous rock formed during explosive volcanic eruptions. When highly pressurized, gas-rich magma is ejected into the air, it cools so rapidly that the gas bubbles are trapped inside the rock's structure. As a result, pumice is incredibly lightweight and is the only known rock that can float on water.</i><br><br>According to the text, what causes pumice to be lightweight?",
-      "Rapid cooling traps pressurized gas bubbles inside the solidifying magma, creating a porous, buoyant rock.",
-      "Slow cooling allows heavy iron minerals to settle out of the magma before the rock reaches the surface.",
-      "Exposure to seawater dissolves the dense mineral core of the rock shortly after a volcanic eruption.",
-      "The rock is composed entirely of compressed volcanic ash rather than solidified molten magma."
+      "Gas bubbles become trapped as the magma cools rapidly.",
+      "Slow cooling lets heavy minerals settle out of the magma.",
+      "Seawater dissolves its dense core after an eruption.",
+      "It is made of loose ash rather than cooled magma."
     ],
     [
       "<i>In science fiction, the 'cyberpunk' subgenre typically juxtaposes advanced technological achievements, such as artificial intelligence and cybernetics, with a severe breakdown in social order. The protagonists are often marginalized anti-heroes navigating a dystopian society dominated by corrupt megacorporations rather than traditional governments.</i><br><br>Which choice best describes the central idea of the text?",
-      "Cyberpunk contrasts advanced technologies like AI and cybernetics with dystopian social decay under corporate rule.",
-      "Cyberpunk envisions harmonious future cities where artificial intelligence has eliminated poverty and corruption.",
-      "Protagonists in cyberpunk fiction are typically high-ranking corporate executives defending the social order.",
-      "Cyberpunk stories focus on how traditional democratic governments successfully regulate cybernetic technology."
+      "Cyberpunk pairs advanced technology with severe social breakdown.",
+      "Cyberpunk shows technology solving the problems of crowded cities.",
+      "Cyberpunk heroes are usually executives defending powerful corporations.",
+      "Cyberpunk depicts governments successfully limiting corporate control of technology."
     ],
     [
       "<i>In classical development economics, rapid industrialization was long viewed as the sole engine of sustained national wealth. However, recent empirical analyses of service-led economies demonstrate that high-value digital exports, financial intermediation, and specialized logistics can generate comparable productivity gains without first passing through a heavy manufacturing phase, provided that domestic human capital and broadband infrastructure are sufficiently developed.</i><br><br>Which choice best states the main idea of the text?",
-      "Skilled service sectors can drive economic growth without prior heavy industrialization.",
-      "Heavy manufacturing remains the only reliable foundation for long-term national wealth and export stability in developing nations.",
-      "Broadband infrastructure is far more expensive for developing countries to build than traditional factory and rail networks.",
-      "Classical economists accurately predicted that digital exports would eventually replace agricultural production in all global markets."
+      "Skilled service sectors can drive growth without prior heavy industry.",
+      "Heavy manufacturing remains the only reliable route to lasting national wealth.",
+      "Digital exports raise productivity even where infrastructure and skills are lacking.",
+      "Service economies must industrialize first before they can grow."
     ],
     [
       "<i>Paleoclimatologists reconstructing Pleistocene ocean temperatures have traditionally relied on the magnesium-to-calcium ratios preserved in planktonic foraminifera shells. Yet controlled laboratory culturing by Dr. Sonia Verma's team reveals that ambient seawater carbonate ion concentrations and salinity fluctuations independently alter magnesium uptake by up to 18 percent, suggesting that uncorrected shell-chemistry records may systematically overestimate glacial-interglacial thermal swings.</i><br><br>Which choice best states the main idea of the text?",
-      "Non-thermal seawater chemistry can skew foraminifera-based ancient temperature estimates.",
-      "Planktonic foraminifera shells dissolve too rapidly on the ocean floor to preserve any chemically useful record of Pleistocene climates.",
-      "Ocean temperatures during the Pleistocene epoch fluctuated much more dramatically than modern computer climate models have previously indicated.",
-      "Dr. Sonia Verma's team invented a new method for measuring ocean salinity using deep-sea sediment cores rather than fossilized shells."
+      "Seawater chemistry can distort shell-based estimates of ancient temperatures.",
+      "Foraminifera shells are useless as records of Pleistocene climate.",
+      "Pleistocene temperature swings were larger than earlier records had suggested.",
+      "Salinity has no measurable effect on how shells take up magnesium."
     ],
     [
       "<i>While twentieth-century urban planners frequently designed wider arterial highways to alleviate metropolitan traffic congestion, transportation economist Gilles Duranton and Matthew Turner established that vehicle-kilometers traveled increase in nearly one-to-one proportion to newly added lane capacity—a phenomenon termed the 'fundamental law of road congestion,' driven by latent commuter demand, commercial rerouting, and dispersed suburban land use.</i><br><br>According to the text, why does expanding highway lane capacity generally fail to relieve long-term traffic congestion?",
-      "Added road capacity induces proportional increases in driving and commercial traffic.",
-      "Construction zones temporarily block existing lanes for years, permanently discouraging commuters from using major metropolitan highways.",
-      "Suburban municipalities routinely lower speed limits on newly widened arterial roads in order to collect additional municipal traffic revenue.",
-      "Public transit systems inevitably reduce their daily train schedules whenever parallel highway corridors are expanded by state agencies."
+      "New capacity induces a matching rise in driving.",
+      "Lengthy construction permanently discourages commuters.",
+      "Wider roads lead cities to reduce speed limits.",
+      "Added lanes mainly draw riders away from dispersed suburbs."
     ],
     [
       "<i>Unlike standard crystalline silicon photovoltaics, which require energy-intensive refining at temperatures exceeding 1,400°C, metal-halide perovskite solar cells can be solution-processed from liquid inks at near-ambient temperatures. Despite achieving laboratory power-conversion efficiencies above 25 percent, however, perovskites remain vulnerable to rapid crystal degradation when exposed to atmospheric moisture and ultraviolet radiation, a hurdle engineers are now addressing through hydrophobic encapsulation.</i><br><br>Which choice best states the main idea of the text?",
-      "Perovskite solar cells are cheap and efficient to make but require protection from environmental decay.",
-      "Crystalline silicon solar panels are no longer manufactured because their refining temperatures exceed 1,400°C in industrial furnaces.",
-      "Hydrophobic encapsulation has completely eliminated the cost advantage of liquid-ink perovskite solar cells over traditional silicon panels.",
-      "Ultraviolet radiation increases the power-conversion efficiency of metal-halide perovskites to well over 25 percent in outdoor testing."
+      "Perovskite cells are promising and easy to make but degrade readily.",
+      "Perovskite cells have already replaced silicon panels in most uses.",
+      "Perovskite cells are efficient but require refining at extreme temperatures.",
+      "Encapsulation has erased the cost advantage of perovskite cells."
     ],
     [
       "<i>In her reevaluation of thirteenth-century Andean textile production, art historian Elena Morales challenges the colonial assumption that geometric tocapu motifs served merely as decorative borders on elite tunics. By cross-referencing warp-faced weave symmetries with administrative khipu cord registries from the same provincial storehouses, Morales demonstrates that specific chromatic permutations encoded standardized fiscal obligations and regional ethnic affiliations.</i><br><br>Which choice best describes the main finding of Morales's research?",
-      "Andean tocapu patterns functioned as structured records of tribute and regional identity.",
-      "Colonial chroniclers accurately documented the purely ornamental purpose of geometric motifs woven into thirteenth-century Andean tunics.",
-      "Administrative khipu cords were gradually abandoned in the thirteenth century because woven tunics were easier to transport across mountains.",
-      "Provincial storehouses in the Andes stored only undecorated textiles intended for trade with neighboring coastal fishing communities."
+      "The motifs encoded information about tribute and regional identity.",
+      "The motifs were purely ornamental borders on elite clothing.",
+      "The motifs replaced khipu cords as the only means of record keeping.",
+      "The motifs identified which coastal communities received plain textiles."
     ],
     [
       "<i>When predatory wolves were reintroduced to Yellowstone National Park in 1995, ecologists anticipated a direct reduction in elk populations. What proved equally consequential, however, was a behavioral shift: elk began avoiding exposed valley bottoms and riparian gorges where ambush risk was highest, allowing browsed willow and aspen stands along riverbanks to regenerate and stabilizing channel erosion.</i><br><br>Which choice best states the main idea of the text?",
-      "Predator-induced changes in elk foraging behavior helped restore Yellowstone's riverbank ecosystems.",
-      "The 1995 reintroduction of wolves failed to reduce the overall size of Yellowstone National Park's elk herds over the following decade.",
-      "Willow and aspen trees in Yellowstone grew faster after 1995 primarily because regional winter temperatures became significantly milder.",
-      "Channel erosion in Yellowstone's valley bottoms was caused by seasonal flooding rather than by the grazing habits of native ungulates."
+      "Changes in elk behavior helped Yellowstone's riverbanks recover.",
+      "Wolves failed to affect either the number or behavior of elk.",
+      "Milder winters, rather than wolves, explain the regrowth of willows.",
+      "Wolves restored riverbanks chiefly by preying on browsing beavers."
     ],
     [
       "<i>Philosopher Miranda Fricker coined the term 'hermeneutical injustice' to describe situations in which a society's shared conceptual vocabulary lacks the terms needed for marginalized individuals to make sense of and communicate their own distinct social experiences—as existed, for instance, before the legal and cultural formulation of the concept of 'workplace sexual harassment' in the 1970s.</i><br><br>According to the text, what characterizes hermeneutical injustice?",
-      "A gap in collective language prevents people from articulating a shared social harm.",
-      "Courts deliberately refuse to hear testimony from witnesses who do not use formal legal terminology during civil trials.",
-      "Marginalized groups invent private dialects in order to conceal their political organizing from dominant social institutions.",
-      "Linguists fail to record regional idioms before they disappear from everyday spoken conversation in modern industrial cities."
+      "Shared language lacks the concepts needed to express an experience.",
+      "Courts refuse testimony that does not use formal legal terms.",
+      "Marginalized groups invent private codes to hide their experiences.",
+      "A society's words for harm change too quickly to be understood."
     ],
     [
       "<i>Although deep-sea hydrothermal vents lie thousands of meters below the photic zone where sunlight can penetrate, they support dense biological communities whose biomass rivals that of tropical coral reefs. Rather than relying on photosynthetic primary producers, these ecosystems are anchored by chemoautotrophic bacteria that oxidize dissolved hydrogen sulfide emerging from superheated crustal fissures to synthesize organic carbon.</i><br><br>Which choice best states the main idea of the text?",
-      "Deep-sea vent ecosystems thrive without sunlight by relying on chemical-oxidizing bacteria.",
-      "Hydrothermal vents contain fewer species than tropical coral reefs because superheated water destroys most complex marine organisms.",
-      "Photosynthetic algae have adapted to survive thousands of meters below the ocean surface by absorbing faint geothermal radiation.",
-      "Dissolved hydrogen sulfide is toxic to all marine life and prevents bacteria from colonizing newly formed volcanic ocean ridges."
+      "Chemosynthetic bacteria let vent ecosystems flourish without sunlight.",
+      "Vent ecosystems depend on organic matter produced by photosynthesis.",
+      "Vent communities are sparse because hydrogen sulfide harms most life.",
+      "Coral reefs and vent ecosystems rely on the same kind of producers."
     ],
     [
       "<i>Literary critics long treated Mary Shelley's 1826 novel The Last Man as a biographical roman à clef mourning the deaths of Percy Bysshe Shelley and Lord Byron. Recent scholarship by Paley and Lokke, however, foregrounds the novel's engagement with early nineteenth-century epidemiology, British imperial trade routes, and the failure of republican political institutions to contain a global pandemic.</i><br><br>Which choice best states the main idea of the text?",
-      "Recent scholars read Shelley's The Last Man as a critique of politics and empire rather than just personal grief.",
-      "Mary Shelley wrote The Last Man primarily to celebrate the triumphs of British parliamentary democracy during the nineteenth century.",
-      "Early nineteenth-century readers rejected The Last Man because it contained overly technical descriptions of medical quarantine laws.",
-      "Biographical interpretations of Mary Shelley's novels have completely replaced political and historical criticism in modern universities."
+      "Recent scholars see the novel as engaging with politics and empire, not only grief.",
+      "Recent scholars read the novel mainly as a portrait of Shelley's lost friends.",
+      "Shelley wrote the novel to celebrate the strength of British institutions.",
+      "Early critics ignored the novel's connection to Shelley's own life."
     ],
     [
       "<i>In quantum computing, superconducting qubits must be isolated inside dilution refrigerators cooled to millikelvin temperatures so that ambient thermal noise does not destroy their delicate quantum superposition—a loss of phase information known as decoherence. Yet complete isolation is impossible in practice, because the control wires required to manipulate and read out qubit states inevitably introduce microscopic electromagnetic coupling with the external environment.</i><br><br>According to the text, why is qubit decoherence difficult to eliminate completely?",
-      "The lines needed to control and measure qubits also allow environmental interference.",
-      "Dilution refrigerators cannot cool superconducting circuits below the freezing point of liquid nitrogen in laboratory settings.",
-      "Superconducting materials lose all electrical conductivity when they are exposed to magnetic fields inside a quantum processor.",
-      "Quantum superposition can only be maintained for several hours when qubits are kept at room temperature without external wiring."
+      "Control wiring inevitably links qubits to their environment.",
+      "Refrigerators cannot reach temperatures low enough for superconductivity.",
+      "Measuring a qubit requires warming it to room temperature.",
+      "Superconductors stop conducting when they are cooled too far."
     ]
   ],
   [
     [
       "<div style=\"background:#f8fafc;border:1px solid #cbd5e1;border-radius:8px;padding:12px;margin:8px 0;font-family:sans-serif\">\n        <div style=\"font-weight:700;font-size:13px;color:#1e293b;margin-bottom:6px;text-align:center\">Soil Nitrogen Content and Mycorrhizal Colonization by Fertilizer Level</div>\n        <svg viewBox=\"0 0 420 165\" style=\"width:100%;max-width:440px;display:block;margin:0 auto\">\n          <line x1=\"50\" y1=\"20\" x2=\"50\" y2=\"125\" stroke=\"#64748b\" stroke-width=\"1.5\"/>\n          <line x1=\"50\" y1=\"125\" x2=\"390\" y2=\"125\" stroke=\"#64748b\" stroke-width=\"1.5\"/>\n          <text x=\"42\" y=\"128\" font-size=\"10\" fill=\"#475569\" text-anchor=\"end\">0%</text>\n          <text x=\"42\" y=\"75\" font-size=\"10\" fill=\"#475569\" text-anchor=\"end\">40%</text>\n          <text x=\"42\" y=\"23\" font-size=\"10\" fill=\"#475569\" text-anchor=\"end\">80%</text>\n          <line x1=\"50\" y1=\"75\" x2=\"390\" y2=\"75\" stroke=\"#e2e8f0\" stroke-dasharray=\"3,3\"/>\n          <rect x=\"80\" y=\"31\" width=\"42\" height=\"94\" fill=\"#0d9488\" rx=\"2\"/><text x=\"101\" y=\"26\" font-size=\"9\" fill=\"#0f172a\" text-anchor=\"middle\" font-weight=\"bold\">72%</text>\n          <text x=\"101\" y=\"140\" font-size=\"10\" fill=\"#334155\" text-anchor=\"middle\">0 kg/ha N (Unfertilized)</text>\n          <rect x=\"195\" y=\"66\" width=\"42\" height=\"59\" fill=\"#0d9488\" rx=\"2\"/><text x=\"216\" y=\"61\" font-size=\"9\" fill=\"#0f172a\" text-anchor=\"middle\" font-weight=\"bold\">45%</text>\n          <text x=\"216\" y=\"140\" font-size=\"10\" fill=\"#334155\" text-anchor=\"middle\">60 kg/ha N (Moderate)</text>\n          <rect x=\"310\" y=\"107\" width=\"42\" height=\"18\" fill=\"#0d9488\" rx=\"2\"/><text x=\"331\" y=\"102\" font-size=\"9\" fill=\"#0f172a\" text-anchor=\"middle\" font-weight=\"bold\">14%</text>\n          <text x=\"331\" y=\"140\" font-size=\"10\" fill=\"#334155\" text-anchor=\"middle\">180 kg/ha N (Heavy)</text>\n          <rect x=\"135\" y=\"150\" width=\"10\" height=\"10\" fill=\"#0d9488\"/><text x=\"149\" y=\"159\" font-size=\"10\" fill=\"#334155\">Root Length Colonized by Symbiotic Fungi (%)</text>\n        </svg>\n      </div><i>Maize plants supply up to 20 percent of their photosynthetically fixed carbon to root-dwelling arbuscular mycorrhizal fungi in exchange for soil nitrogen and phosphorus. Agronomists measured the percentage of maize root length colonized by mycorrhizal fungi across plots treated with three levels of synthetic nitrogen fertilizer (0, 60, and 180 kg/ha). Because colonizing fungi drops from 72% in unfertilized soil to just 14% under heavy fertilization, the agronomists infer that maize plants ______</i><br><br>Which choice most logically completes the text?",
-      "curtail their carbon investment in fungal partners when roots can absorb abundant nitrogen directly from the soil.",
-      "require synthetic nitrogen fertilizer in order to initiate symbiotic signaling with soil-dwelling fungi.",
-      "transfer more photosynthetic carbon to mycorrhizal fungi when soil nitrogen levels exceed 180 kg/ha.",
-      "cannot absorb synthetic nitrogen fertilizer unless at least 45% of their root length is colonized by fungi."
+      "reduce the carbon they supply to fungi when nitrogen is readily available in soil.",
+      "depend on synthetic nitrogen to begin forming partnerships with fungi.",
+      "supply more carbon to fungi as the amount of nitrogen in soil increases.",
+      "cannot absorb nitrogen at all unless fungi have colonized most of their roots."
     ],
     [
       "<div style=\"background:#f8fafc;border:1px solid #cbd5e1;border-radius:8px;padding:12px;margin:8px 0;font-family:sans-serif\">\n        <div style=\"font-weight:700;font-size:13px;color:#1e293b;margin-bottom:6px;text-align:center\">Medieval Manuscript Production and Price in England (1350–1500)</div>\n        <svg viewBox=\"0 0 420 165\" style=\"width:100%;max-width:440px;display:block;margin:0 auto\">\n          <line x1=\"50\" y1=\"20\" x2=\"50\" y2=\"125\" stroke=\"#64748b\" stroke-width=\"1.5\"/>\n          <line x1=\"50\" y1=\"125\" x2=\"390\" y2=\"125\" stroke=\"#64748b\" stroke-width=\"1.5\"/>\n          <text x=\"42\" y=\"128\" font-size=\"10\" fill=\"#475569\" text-anchor=\"end\">0</text>\n          <text x=\"42\" y=\"75\" font-size=\"10\" fill=\"#475569\" text-anchor=\"end\">50</text>\n          <text x=\"42\" y=\"23\" font-size=\"10\" fill=\"#475569\" text-anchor=\"end\">100</text>\n          <line x1=\"50\" y1=\"75\" x2=\"390\" y2=\"75\" stroke=\"#e2e8f0\" stroke-dasharray=\"3,3\"/>\n          <polyline fill=\"none\" stroke=\"#7c3aed\" stroke-width=\"2.5\" points=\"85,25 175,32 265,68 355,106\"/>\n          <circle cx=\"85\" cy=\"25\" r=\"4\" fill=\"#7c3aed\"/><text x=\"85\" y=\"19\" font-size=\"9\" fill=\"#5b21b6\" text-anchor=\"middle\">100</text>\n          <circle cx=\"175\" cy=\"32\" r=\"4\" fill=\"#7c3aed\"/><text x=\"175\" y=\"25\" font-size=\"9\" fill=\"#5b21b6\" text-anchor=\"middle\">92</text>\n          <circle cx=\"265\" cy=\"68\" r=\"4\" fill=\"#7c3aed\"/><text x=\"265\" y=\"60\" font-size=\"9\" fill=\"#5b21b6\" text-anchor=\"middle\">54</text>\n          <circle cx=\"355\" cy=\"106\" r=\"4\" fill=\"#7c3aed\"/><text x=\"355\" y=\"99\" font-size=\"9\" fill=\"#5b21b6\" text-anchor=\"middle\">18</text>\n          <text x=\"85\" y=\"140\" font-size=\"10\" fill=\"#334155\" text-anchor=\"middle\">1350 (Parchment)</text>\n          <text x=\"175\" y=\"140\" font-size=\"10\" fill=\"#334155\" text-anchor=\"middle\">1400 (Rag Paper)</text>\n          <text x=\"265\" y=\"140\" font-size=\"10\" fill=\"#334155\" text-anchor=\"middle\">1450 (Paper Mills)</text>\n          <text x=\"355\" y=\"140\" font-size=\"10\" fill=\"#334155\" text-anchor=\"middle\">1490 (Print + Paper)</text>\n          <line x1=\"120\" y1=\"154\" x2=\"140\" y2=\"154\" stroke=\"#7c3aed\" stroke-width=\"2.5\"/><text x=\"145\" y=\"157\" font-size=\"10\" fill=\"#334155\">Real Book Price Index (1350 = 100)</text>\n        </svg>\n      </div><i>Book historians often attribute the late fifteenth-century drop in European book prices entirely to William Caxton's introduction of the movable-type printing press to England in 1476. However, economic records compiled in the graph show that the real price index of books in England had already fallen from 100 in 1350 to 54 by 1450—more than two decades before the first printing press arrived—as imported linen rag paper replaced costly calfskin parchment. These data indicate that ______</i><br><br>Which choice most logically completes the text?",
-      "cheaper writing materials had already substantially lowered book costs before mechanical printing began in England.",
-      "the introduction of the printing press in 1476 caused the price of linen rag paper to rise back toward 1350 levels.",
-      "English scribes refused to copy texts onto linen rag paper until after William Caxton established his press in 1476.",
-      "calfskin parchment remained less expensive than linen rag paper in England throughout the entire fifteenth century."
+      "cheaper materials had already cut book costs well before printing arrived.",
+      "the printing press caused paper prices to climb back to earlier levels.",
+      "the arrival of printing was the sole cause of the drop in book prices.",
+      "parchment stayed cheaper than rag paper throughout the fifteenth century."
     ],
     [
       "<div style=\"background:#f8fafc;border:1px solid #cbd5e1;border-radius:8px;padding:12px;margin:8px 0;font-family:sans-serif\">\n        <div style=\"font-weight:700;font-size:13px;color:#1e293b;margin-bottom:6px;text-align:center\">Urban Heat Island Intensity by Tree Canopy and Impervious Surface</div>\n        <svg viewBox=\"0 0 420 165\" style=\"width:100%;max-width:440px;display:block;margin:0 auto\">\n          <line x1=\"50\" y1=\"20\" x2=\"50\" y2=\"125\" stroke=\"#64748b\" stroke-width=\"1.5\"/>\n          <line x1=\"50\" y1=\"125\" x2=\"395\" y2=\"125\" stroke=\"#64748b\" stroke-width=\"1.5\"/>\n          <text x=\"42\" y=\"128\" font-size=\"10\" fill=\"#475569\" text-anchor=\"end\">0°C</text>\n          <text x=\"42\" y=\"75\" font-size=\"10\" fill=\"#475569\" text-anchor=\"end\">+3°C</text>\n          <text x=\"42\" y=\"23\" font-size=\"10\" fill=\"#475569\" text-anchor=\"end\">+6°C</text>\n          <line x1=\"50\" y1=\"75\" x2=\"395\" y2=\"75\" stroke=\"#e2e8f0\" stroke-dasharray=\"3,3\"/>\n          <rect x=\"75\" y=\"34\" width=\"28\" height=\"91\" fill=\"#ef4444\" rx=\"2\"/><text x=\"89\" y=\"29\" font-size=\"9\" fill=\"#1e293b\" text-anchor=\"middle\" font-weight=\"bold\">+5.2°</text>\n          <rect x=\"108\" y=\"45\" width=\"28\" height=\"80\" fill=\"#f97316\" rx=\"2\"/><text x=\"122\" y=\"40\" font-size=\"9\" fill=\"#1e293b\" text-anchor=\"middle\">+4.6°</text>\n          <text x=\"105\" y=\"140\" font-size=\"10\" fill=\"#334155\" text-anchor=\"middle\" font-weight=\"600\">10% Tree Canopy</text>\n          <rect x=\"195\" y=\"55\" width=\"28\" height=\"70\" fill=\"#ef4444\" rx=\"2\"/><text x=\"209\" y=\"50\" font-size=\"9\" fill=\"#1e293b\" text-anchor=\"middle\" font-weight=\"bold\">+4.0°</text>\n          <rect x=\"228\" y=\"69\" width=\"28\" height=\"56\" fill=\"#f97316\" rx=\"2\"/><text x=\"242\" y=\"64\" font-size=\"9\" fill=\"#1e293b\" text-anchor=\"middle\">+3.2°</text>\n          <text x=\"225\" y=\"140\" font-size=\"10\" fill=\"#334155\" text-anchor=\"middle\" font-weight=\"600\">25% Tree Canopy</text>\n          <rect x=\"315\" y=\"99\" width=\"28\" height=\"26\" fill=\"#ef4444\" rx=\"2\"/><text x=\"329\" y=\"94\" font-size=\"9\" fill=\"#1e293b\" text-anchor=\"middle\" font-weight=\"bold\">+1.5°</text>\n          <rect x=\"348\" y=\"102\" width=\"28\" height=\"23\" fill=\"#f97316\" rx=\"2\"/><text x=\"362\" y=\"97\" font-size=\"9\" fill=\"#1e293b\" text-anchor=\"middle\">+1.3°</text>\n          <text x=\"345\" y=\"140\" font-size=\"10\" fill=\"#334155\" text-anchor=\"middle\" font-weight=\"600\">45% Tree Canopy</text>\n          <rect x=\"95\" y=\"150\" width=\"10\" height=\"10\" fill=\"#ef4444\"/><text x=\"109\" y=\"159\" font-size=\"10\" fill=\"#334155\">Dark Asphalt Streets</text>\n          <rect x=\"245\" y=\"150\" width=\"10\" height=\"10\" fill=\"#f97316\"/><text x=\"259\" y=\"159\" font-size=\"10\" fill=\"#334155\">Reflective Grey Concrete</text>\n        </svg>\n      </div><i>Urban planners measured summer afternoon air temperature anomalies across city blocks with varying tree canopy coverage (10%, 25%, and 45%) and two types of street pavement (dark asphalt versus reflective grey concrete). Because the cooling benefit of reflective pavement shrinks to just 0.2°C once tree canopy reaches 45% (+1.5°C vs. +1.3°C), the planners conclude that ______</i><br><br>Which choice most logically completes the text?",
-      "dense overhead tree shade intercepts most solar radiation before it can reach the street surface below.",
-      "reflective grey concrete absorbs more solar heat than dark asphalt when tree canopy is below 25%.",
-      "planting street trees has no measurable effect on air temperatures in neighborhoods with dark asphalt.",
-      "cities can eliminate the urban heat island effect entirely by repaving 10%-canopy streets with concrete."
+      "heavy shade leaves little sunlight for pavement color to reflect.",
+      "reflective concrete absorbs more heat than asphalt under dense canopy.",
+      "street trees have little effect on air temperature over dark asphalt.",
+      "repaving low-canopy streets would cool them as much as planting trees would."
     ],
     [
       "<i>Bioluminescence in deep-sea anglerfish (Melanocetus johnsonii) is produced not by the fish itself, but by symbiotic bacteria (Photobacterium) housed in a dorsal lure called the esca. Because sequencing of the bacteria's genome in 2018 revealed that they have lost the genes required to synthesize essential amino acids independently in open water, marine biologists conclude that the anglerfish ______</i><br><br>Which choice most logically completes the text?",
-      "supplies the bacteria with essential nutrients that they cannot produce on their own.",
-      "periodically expels its bacterial colony and recruits new microbes from the surrounding water.",
-      "gradually loses its ability to generate light once it reaches full physical maturity.",
-      "relies on the symbiotic bacteria primarily for digestion rather than for attracting prey."
+      "provides the bacteria with nutrients they cannot make themselves.",
+      "regularly replaces its bacteria with new ones from open water.",
+      "produces light on its own once it reaches full maturity.",
+      "relies on the bacteria mainly to help it digest captured prey."
     ],
     [
       "<i>Archaeological excavations at Pompeii have uncovered over eighty thermopolia—street-side food counters with sunken terracotta jars containing traces of duck, goat, pig, and snails. Because these counters were clustered along narrow alleys lined with single-room apartments (cenacula) that lacked hearths or chimneys, historians infer that ______</i><br><br>Which choice most logically completes the text?",
-      "working-class residents relied heavily on prepared street food.",
-      "wealthy Roman patricians strictly prohibited their household staff from purchasing meat prepared in public commercial markets.",
-      "the majority of the livestock and snails sold at Pompeii's thermopolia were imported from distant Mediterranean provinces.",
-      "municipal fire codes in the first century CE required all residential kitchens in Pompeii to be demolished."
+      "many working-class residents relied on these counters for hot meals.",
+      "wealthy Romans forbade their households to buy food from public counters.",
+      "most meat sold at the counters was imported from distant provinces.",
+      "city fire codes required every home kitchen in Pompeii to be removed."
     ],
     [
       "<i>When the emerald ash borer (Agrilus planipennis) was accidentally introduced to Michigan from East Asia in 2002, it killed tens of millions of North American ash trees within a decade. In its native range, however, the beetle attacks Manchurian ash (Fraxinus mandshurica) only when the trees are severely stressed by drought. This contrast indicates that Manchurian ash trees ______</i><br><br>Which choice most logically completes the text?",
-      "have evolved targeted defenses against the beetle.",
-      "grow in mineral-dense alluvial soils that physically prevent the beetle larvae from burrowing into the root system.",
-      "require significantly less annual summer rainfall to maintain their canopy than North American ash species do.",
-      "attract specialized predatory woodpeckers that are completely absent from the deciduous forests of North America."
+      "have evolved defenses that keep healthy trees safe.",
+      "grow in soils that block larvae from their roots.",
+      "need less rainfall than North American ash trees do.",
+      "are attacked by the beetle only in years of heavy rainfall."
     ],
     [
       "<i>In behavioral economics, the 'decoy effect' occurs when a consumer's preference between two options shifts after a third, asymmetrically dominated option is introduced. In a 1982 study by Joel Huber, adding a high-priced, low-quality product variant caused buyers to flock to a premium option they had previously ignored, demonstrating that ______</i><br><br>Which choice most logically completes the text?",
-      "value judgments depend on local comparisons rather than fixed preferences.",
-      "retailers generally lose revenue when offering more than two pricing tiers.",
-      "consumers consistently choose the cheapest item of its relative quality.",
-      "adding a third product option confuses shoppers and delays purchasing decisions."
+      "consumers' judgments can depend on the options available for comparison.",
+      "shoppers generally have fixed preferences that new options cannot change.",
+      "buyers tend to choose whatever option is cheapest for its quality.",
+      "offering a third option mainly confuses shoppers and delays their purchases."
     ],
     [
       "<i>Studies of European alpine glaciers show that when spring windstorms deposit reddish-brown Saharan mineral dust onto white snowpacks, summer glacial retreat accelerates sharply. Because dark mineral particulates have a much lower albedo (reflectivity) than fresh snow, glaciologists attribute the faster melting to ______</i><br><br>Which choice most logically completes the text?",
-      "increased absorption of incoming solar radiation.",
-      "a sudden rise in ambient air temperatures carried northward by high-altitude winds from the Sahara Desert.",
-      "an exothermic chemical reaction between iron oxides in the desert dust and frozen water molecules.",
-      "the physical compression of upper firn layers caused by the heavy weight of the accumulated sediment."
+      "the darkened snow absorbs more solar radiation.",
+      "the dust carries warm Saharan air to the glaciers.",
+      "the dust reacts chemically with ice and releases heat.",
+      "the weight of the dust compresses the snow until it melts."
     ],
     [
       "<i>During the nineteenth-century Industrial Revolution, the dark (melanic) form of the peppered moth (Biston betularia) rose to 95% frequency around Manchester as coal soot blackened birch bark. After the UK Clean Air Act of 1956 reduced soot emissions, the pale speckled form rebounded to dominance by the 2000s, proving that ______</i><br><br>Which choice most logically completes the text?",
-      "evolutionary selection pressures can rapidly reverse course when environmental conditions change.",
-      "genetic mutations induced by industrial coal smoke permanently prevent pale moths from reproducing.",
-      "insectivorous birds locate peppered moths primarily through olfactory cues rather than visual contrast.",
-      "melanic moths have a lower metabolic rate than pale moths even in unpolluted forest habitats."
+      "natural selection can shift direction when environments change.",
+      "soot caused lasting mutations that kept pale moths from reproducing.",
+      "birds find peppered moths mainly by smell rather than by sight.",
+      "once a dark form becomes common, it tends to remain dominant."
     ],
     [
       "<i>Linguists studying Silbo Gomero—a whistled register of Spanish used on the island of La Gomera—note that whistled acoustic signals carry up to five kilometers across deep volcanic ravines, whereas shouted speech becomes unintelligible beyond 200 meters. Consequently, whistled speech systems most likely emerged in regions where ______</i><br><br>Which choice most logically completes the text?",
-      "steep terrain hindered travel and ordinary vocal communication.",
-      "dense tropical forest canopies absorbed high-frequency acoustic waves more rapidly than low-frequency vocal tones.",
-      "written literacy was restricted to a small hereditary class of administrative and religious authorities.",
-      "communities needed to conceal their agricultural trade negotiations from neighboring island settlements."
+      "terrain made travel and ordinary speech over distances difficult.",
+      "dense forests absorbed whistles more quickly than spoken words.",
+      "only a small class of officials had learned to read and write.",
+      "communities needed to hide their conversations from neighboring islands."
     ],
     [
       "<i>When honeybees (Apis mellifera) detect fungal spores in their hive, foragers increase their collection of antimicrobial tree resins to coat the interior walls with propolis. In a 2009 experiment by Marla Spivak, colonies housed in boxes artificially painted with propolis extract exhibited significantly lower expression of individual immune genes, suggesting that ______</i><br><br>Which choice most logically completes the text?",
-      "collective hive sanitation reduces the physiological burden on individual bees' immune systems.",
-      "commercial propolis extract is less effective against fungi than raw resin.",
-      "worker bees permanently lose their foraging instinct in painted hive boxes.",
-      "fungal pathogens quickly evolve resistance to compounds in tree resin."
+      "resin coating eases the demand on individual bees' immune systems.",
+      "bees exposed to propolis lose the ability to mount immune responses.",
+      "painted propolis causes worker bees to stop collecting resin and pollen.",
+      "fungal pathogens quickly adapt to the compounds found in tree resins."
     ],
     [
       "<i>For decades, planetary models predicted that Mercury's proximity to the Sun would have boiled away volatile elements like sulfur and potassium during the planet's formation. However, X-ray spectrometers aboard NASA's MESSENGER probe (2011–2015) detected abundant sulfur and potassium across Mercury's crust, forcing astrophysicists to conclude that ______</i><br><br>Which choice most logically completes the text?",
-      "early models of Mercury's thermal history were incomplete.",
-      "the solar wind continuously deposits heavy potassium ions onto Mercury's silicate surface during solar flares.",
-      "MESSENGER's X-ray spectrometers were damaged by intense thermal radiation reflected from the planet's day side.",
-      "mercury's metallic iron core has completely solidified over the past four billion years."
+      "earlier models of Mercury's formation need to be revised.",
+      "the solar wind has steadily deposited these elements on Mercury.",
+      "the probe's instruments were distorted by heat from the planet.",
+      "Mercury must have formed far from the Sun and then stayed there."
     ],
     [
       "<i>In medieval European scriptoria, vellum parchment made from calfskin was so costly that scribes routinely recycled older manuscripts. By soaking a parchment sheet in milk and scraping away the original ink with a pumice stone, a scribe created a 'palimpsest' ready for new text—a practice that explains why ______</i><br><br>Which choice most logically completes the text?",
-      "multispectral imaging of medieval books often reveals erased classical texts underneath.",
-      "medieval monastic libraries held more secular treatises than liturgical books.",
-      "calfskin vellum is much more brittle than ancient Egyptian papyrus.",
-      "scribes adopted smaller script only after paper arrived from China."
+      "erased texts can sometimes be recovered beneath later writing.",
+      "monastic libraries preserved more secular works than religious ones.",
+      "parchment made from calfskin was more fragile than papyrus.",
+      "scribes preferred fresh parchment whenever a text was important."
     ],
     [
       "<i>Whistling-thorn acacias (Vachellia drepanolobium) in Kenya produce swollen hollow thorns and sugary nectar solely to house and feed native Crematogaster ants. When ecologist Todd Palmer fenced out giraffes and other browsers for ten years, the trees stopped producing nectar and hollow thorns, which demonstrates that ______</i><br><br>Which choice most logically completes the text?",
-      "the trees invest energy in housing ants only when herbivore browsing threatens their foliage.",
-      "Crematogaster ants cannot survive without nitrogen compounds derived from giraffe saliva.",
-      "fenced acacia trees grow more slowly because large herbivores no longer fertilize the surrounding soil.",
-      "swollen hollow thorns weaken the structural integrity of acacia branches during seasonal windstorms."
+      "the trees invest in housing ants mainly when browsers threaten them.",
+      "the ants cannot survive without nutrients supplied by giraffes.",
+      "the trees grow faster once browsers stop fertilizing the soil.",
+      "the ants are the ones that prompt giraffes to browse on the trees."
     ],
     [
       "<i>Unlike traditional manufacturing, where a firm borrows millions of dollars to tool a factory before knowing if consumers want the product, reward-based crowdfunding allows creators to pitch a prototype online and collect pre-orders from thousands of backers. Beyond providing upfront capital, this mechanism benefits startups because it ______</i><br><br>Which choice most logically completes the text?",
-      "gauges real market demand before mass production begins.",
-      "exempts technology startups from international patent and copyright regulations during the prototyping phase.",
-      "eliminates the need to hire industrial engineers to oversee quality control at overseas assembly plants.",
-      "guarantees that competitors will not release a similar product within the first two years of launch."
+      "lets them test demand before committing to mass production.",
+      "exempts them from patent rules while they develop a prototype.",
+      "removes the need to check product quality during manufacturing.",
+      "guarantees that no competitor will copy the idea before it is launched."
     ],
     [
       "<i>In Aleutian kelp forests, sea otters (Enhydra lutris) prey heavily on herbivorous sea urchins. In the 1990s, ecologist James Estes observed that when killer whales (Orcinus orca) began preying on coastal sea otters, otter numbers plummeted by 90 percent within a few years. Based on this trophic cascade, Estes could reasonably predict ______</i><br><br>Which choice most logically completes the text?",
-      "an explosion in sea urchin numbers and the destruction of kelp beds.",
-      "a rapid increase in the population of coastal fish that rely on dense kelp forests for spawning.",
-      "a dietary shift among sea urchins toward consuming microscopic plankton instead of benthic kelp.",
-      "an immediate migration of killer whales back toward offshore pelagic waters."
+      "a surge in sea urchins and a decline of kelp beds.",
+      "a growth in kelp that shelters more spawning fish.",
+      "a shift by sea urchins from kelp to drifting plankton.",
+      "an immediate return of killer whales to offshore waters."
     ],
     [
       "<i>In his 1920 work 'The Economics of Welfare,' Arthur Pigou argued that industrial pollution imposes uncompensated costs—negative externalities—on society that are absent from a factory's balance sheet. By levying a tax per ton of emissions equal to the marginal social damage, a government forces the polluter to ______</i><br><br>Which choice most logically completes the text?",
-      "factor environmental costs directly into its production decisions.",
-      "pass the entire tax burden onto foreign importers through higher shipping tariffs and customs duties.",
-      "maintain its existing coal consumption while government revenues fund unrelated municipal infrastructure.",
-      "relocate its administrative headquarters to a jurisdiction with lower corporate income tax rates."
+      "account for pollution's social cost when deciding how much to produce.",
+      "pass the whole tax on to foreign buyers through higher shipping charges.",
+      "keep emitting at the same level while the government funds other projects.",
+      "move its headquarters to a region with lower corporate income taxes."
     ],
     [
       "<i>Electroencephalogram (EEG) recordings of northern fur seals (Callorhinus ursinus) collected by Oleg Lyamin show that when the seals sleep in the ocean, one brain hemisphere exhibits slow-wave sleep while the other remains fully awake and controls a paddling flipper. On land, however, both hemispheres sleep at once, implying that unihemispheric sleep in water serves to ______</i><br><br>Which choice most logically completes the text?",
-      "keep the seal's nostrils above water while watching for sharks.",
-      "accelerate the digestion of cold-water fish by maintaining elevated core muscle temperatures during rest.",
-      "conserve metabolic energy when the seals haul out on rocky islands during the summer breeding season.",
-      "prevent the seal's visual cortex from being overstimulated by bright sunlight reflecting off the waves."
+      "let the seal keep watch and stay afloat while resting.",
+      "speed digestion by keeping the seal's muscles warm.",
+      "save energy while the seals breed on rocky islands.",
+      "allow both hemispheres to rest more deeply than they would on land."
     ],
     [
       "<i>Radiocarbon dating measures the ratio of unstable carbon-14 to stable carbon-12 in organic remains. Because carbon-14 has a half-life of only 5,730 years, virtually no detectable carbon-14 remains in samples older than 50,000 years. Therefore, to determine the age of a Triceratops bone from the Late Cretaceous (68 million years ago), paleontologists must ______</i><br><br>Which choice most logically completes the text?",
-      "date long-lived radioactive isotopes like uranium or potassium in surrounding volcanic ash layers.",
-      "extract trace amounts of surviving carbon-14 from the interior of the dinosaur's dense tooth enamel.",
-      "estimate the specimen's age solely from the depth at which the sandstone layer was buried.",
-      "compare the bone's mineral density directly to that of modern living crocodilian species."
+      "measure long-lived isotopes in nearby volcanic layers.",
+      "extract surviving carbon-14 from inside the tooth enamel.",
+      "judge age only from how deeply the bone was buried.",
+      "compare the bone's density with that of a modern crocodile's."
     ],
     [
       "<i>In 1291, the Venetian Republic ordered all glassblowing furnaces demolished in central Venice and relocated to the island of Murano, citing the risk of fire to the city's wooden buildings. Yet the same decree made it a capital crime for any Murano glassmaker to emigrate or share recipes with foreigners, revealing that the senate was also motivated by a desire to ______</i><br><br>Which choice most logically completes the text?",
-      "guard Venice's lucrative monopoly on luxury glass production.",
-      "punish the glassmakers' guild for organizing a tax revolt against the Doge of Venice in 1290.",
-      "reduce coal smoke pollution in the residential districts favored by foreign ambassadors.",
-      "ensure that imported quartz pebbles from the Ticino River were unloaded at a single dock."
+      "protect its profitable monopoly on glass.",
+      "punish glassmakers for an earlier tax revolt.",
+      "reduce smoke near ambassadors' residences.",
+      "gather shipments of quartz at a single dock."
     ],
     [
       "<i>When lima bean plants (Phaseolus lunatus) are chewed by spider mites, their leaves emit a specific blend of volatile terpenoids into the air. In a 2000 study by Gen-ichiro Arimura, undamaged bean plants exposed to air blown over mite-infested leaves activated defense genes within two hours, demonstrating that ______</i><br><br>Which choice most logically completes the text?",
-      "plants can detect airborne chemical warnings from injured neighbors.",
-      "spider mites are repelled by the scent of undamaged lima bean leaves in enclosed greenhouses.",
-      "defense gene activation in legumes is controlled primarily by fluctuations in ambient carbon dioxide.",
-      "damaged bean plants release terpenoids to inhibit the root growth of competing weeds."
+      "plants can respond to airborne signals from damaged neighbors.",
+      "spider mites avoid the scent given off by healthy bean leaves.",
+      "bean defense genes are controlled mainly by carbon dioxide levels.",
+      "damaged plants release compounds to stunt the growth of nearby competitors."
     ],
     [
       "<i>In 1878, Gustavus Swift engineered a railroad boxcar with overhead ice bunkers that circulated chilled air around hanging beef carcasses. Before this invention, cattle raised in Texas and Kansas had to be shipped alive by rail to eastern cities, losing weight and dying en route. Swift's refrigerated car transformed the industry by allowing meatpackers to ______</i><br><br>Which choice most logically completes the text?",
-      "centralize slaughtering in Chicago and ship dressed beef nationwide at lower cost.",
-      "export live cattle across the Atlantic Ocean to markets in London.",
-      "eliminate the need for ice harvesting on midwestern lakes in winter.",
-      "charge eastern consumers higher prices for locally slaughtered beef."
+      "slaughter cattle centrally and ship chilled beef long distances.",
+      "transport live cattle to Europe without any weight loss.",
+      "end their dependence on ice taken from northern lakes.",
+      "sell locally slaughtered meat to eastern buyers at higher prices."
     ],
     [
       "<i>In a 2006 memory study by Henry Roediger and Jeffrey Karpicke, college students read prose passages on science topics. One group reread the passages four times, while another group read once and spent the remaining time writing down everything they could remember without looking back. Although the rereading group felt more confident, the recall group scored 50% higher a week later, showing that ______</i><br><br>Which choice most logically completes the text?",
-      "active retrieval consolidates long-term memory far better than passive rereading.",
-      "rereading a text multiple times causes students to forget the main idea.",
-      "confidence ratings are the most accurate predictor of exam performance.",
-      "practice tests improve retention only when immediate grading is given."
+      "practicing recall can strengthen memory more than rereading does.",
+      "rereading a passage repeatedly causes readers to lose its main idea.",
+      "students' confidence is the best predictor of their later scores.",
+      "recall practice helps only when students receive feedback right away."
     ],
     [
       "<i>Orbital images of Mars show dendritic valley networks and river deltas carved billions of years ago. Today, however, Mars's atmospheric pressure is just 6 millibars—below the triple point of water—causing any liquid water on the surface to boil or freeze instantly. Planetary scientists therefore deduce that during the Noachian era, Mars ______</i><br><br>Which choice most logically completes the text?",
-      "had a much thicker atmosphere capable of sustaining liquid water on its surface.",
-      "orbited significantly closer to the Sun than it does in the modern solar system.",
-      "possessed subglacial volcanoes that melted surface ice without any atmospheric warming.",
-      "was covered by deep oceans of liquid methane rather than liquid water."
+      "once had a thicker atmosphere that allowed water to remain liquid.",
+      "once orbited much closer to the Sun than it does today.",
+      "owed its river valleys entirely to melting beneath thick ice.",
+      "was covered in oceans of liquid methane rather than water."
     ],
     [
       "<i>In 1993, a small study reported in 'Nature' that college students who listened to a Mozart piano sonata for ten minutes scored higher on a paper-folding spatial task than students who sat in silence. However, when Glenn Schellenberg replicated the experiment in 1999 using a Stephen King audio story alongside Mozart, students who preferred the story showed the same spatial boost, indicating that ______</i><br><br>Which choice most logically completes the text?",
-      "the cognitive boost comes from enjoyable mental arousal, not Mozart's music specifically.",
-      "mozart's compositions actually impair spatial reasoning in listeners who prefer fiction.",
-      "Stephen King's prose follows the exact same rhythmic mathematical ratios as classical sonatas.",
-      "paper-folding tests cannot measure short-term changes in human spatial intelligence."
+      "enjoyment and alertness, not Mozart specifically, may explain the boost.",
+      "Mozart's music impairs spatial reasoning in people who prefer stories.",
+      "King's prose has the same rhythmic structure as a classical sonata.",
+      "paper-folding tasks are unable to detect short-term changes in ability."
     ],
     [
       "<i>To test whether nest-building birds follow rigid instincts or assess material mechanics, Patrick Walsh gave male zebra finches (Taeniopygia guttata) either stiff or floppy plastic strips. Birds initially preferred stiff strips for the structural base; moreover, after learning that floppy strips bent too easily to pass through a narrow cage entrance, they avoided floppy strips entirely, proving that ______</i><br><br>Which choice most logically completes the text?",
-      "finches adjust their material choices based on physical experience.",
-      "wild zebra finches prefer colorful plastic strips over natural twigs and dried savannah grasses.",
-      "the ability to weave a nest cup is inherited exclusively along the maternal genetic line.",
-      "male finches abandon their territories if they cannot find stiff twigs within forty-eight hours."
+      "finches can adjust material choices based on experience.",
+      "finches prefer plastic strips to natural building materials.",
+      "nest-building skill is inherited only from the mother.",
+      "finches follow a fixed instinct that experience cannot change."
     ],
     [
       "<i>Following the 1973 oil embargo, commercial skyscrapers in North America were constructed with hermetically sealed windows and reduced fresh-air intake to cut heating and cooling bills. Within a few years, the World Health Organization documented clusters of headaches, dry eyes, and fatigue among workers in these new buildings—a condition termed 'sick building syndrome' that was traced to ______</i><br><br>Which choice most logically completes the text?",
-      "trapped volatile chemicals off-gassing from indoor carpets, adhesives, and office equipment.",
-      "chronic eye strain caused by fluorescent lighting in offices that lacked exterior windows.",
-      "low-frequency mechanical vibrations transmitted through steel beams by high-speed elevators.",
-      "seasonal pollen allergens drawn into the building through open ground-floor lobby doors."
+      "chemicals released indoors that poor ventilation failed to remove.",
+      "eye strain from artificial light in offices without windows.",
+      "vibrations carried through steel frames by high-speed elevators.",
+      "pollen drawn in through lobby doors left open during the spring."
     ],
     [
       "<i>An octopus (Octopus vulgaris) has roughly 500 million neurons, but over 300 million of them are distributed along the axial nerve cords of its eight arms rather than inside its brain. In a 2011 experiment by Binyamin Hochner, octopuses whose visual pathways to the brain were blocked could still guide a single arm through a maze to fetch food, which confirms that ______</i><br><br>Which choice most logically completes the text?",
-      "octopus arms can process local sensory feedback independently.",
-      "the central brain of Octopus vulgaris plays no role in predatory hunting or camouflage.",
-      "octopuses navigate mazes by detecting weak magnetic fields through their suckers.",
-      "each of an octopus's eight arms possesses its own miniature optical eye."
+      "each arm can process some sensory information and act on it.",
+      "the central brain plays no part in hunting or camouflage.",
+      "octopuses navigate by sensing magnetic fields with their suckers.",
+      "each arm contains a small eye that guides it toward food."
     ],
     [
       "<i>Until 1886, aluminum was more precious than silver because isolating pure aluminum metal from bauxite ore required complex chemical reduction with sodium; Emperor Napoleon III famously reserved aluminum cutlery for his most honored guests. Once Charles Martin Hall and Paul Héroult independently invented electrolytic smelting in 1886, the price of aluminum fell by 90% in a decade, illustrating how ______</i><br><br>Which choice most logically completes the text?",
-      "a process innovation can rapidly transform a rare status symbol into an affordable everyday commodity.",
-      "nineteenth-century European monarchs valued lightweight metals primarily for their military applications.",
-      "bauxite ore deposits were almost completely exhausted in Europe before the late 1880s.",
-      "electrolytic smelting reduced the durability of aluminum compared with sodium-reduced metal."
+      "a new production method can turn a luxury into a common good.",
+      "European rulers valued light metals chiefly for military use.",
+      "Europe's bauxite deposits had nearly run out before the 1880s.",
+      "cheaper smelting produced a metal far weaker than earlier aluminum."
     ],
     [
       "<i>Arctic permafrost stores an estimated 1,500 gigatons of organic carbon—nearly twice as much carbon as is currently in Earth's atmosphere. As rising polar temperatures thaw this frozen soil, anaerobic archaea digest the ancient plant matter and release methane ($CH_4$), a greenhouse gas twenty-eight times more potent than $CO_2$ over a century. Climatologists warn that this thawing ______</i><br><br>Which choice most logically completes the text?",
-      "triggers a feedback loop that amplifies global warming.",
-      "will soon turn the Siberian tundra into a productive wheat-farming belt.",
-      "absorbs excess atmospheric nitrogen and cools the Arctic Ocean.",
-      "permanently locks methane inside newly formed underground ice lenses."
+      "could intensify warming, which would cause still more thawing.",
+      "will soon turn the tundra into productive farmland for wheat.",
+      "will draw nitrogen from the air and cool the Arctic Ocean.",
+      "will seal methane permanently inside new underground ice."
     ],
     [
       "<i>In the Red Sea, roving coral groupers (Plectropomus pessuliferus) hunt in open water, while giant moray eels (Gymnothorax javanicus) slither through tight reef crevices. In 2006, Redouan Bshary filmed groupers swimming up to resting morays and shaking their heads—a signal that prompted the eels to swim out and flush prey from crevices where the grouper was waiting. This behavior shows that ______</i><br><br>Which choice most logically completes the text?",
-      "distantly related species can coordinate hunts when their skills are complementary.",
-      "coral groupers cannot catch fish without the help of moray eels.",
-      "moray eels surrender their captured prey to larger groupers out of fear.",
-      "reef fish cannot tell the difference between groupers and moray eels."
+      "different species can coordinate hunting using complementary skills.",
+      "groupers are unable to catch any fish without help from eels.",
+      "eels give up their prey to groupers out of fear.",
+      "groupers and eels have learned to share every catch equally."
     ],
     [
       "<i>In 1747, Scottish naval surgeon James Lind selected twelve sailors suffering from scurvy aboard HMS Salisbury and divided them into six pairs, giving each pair a different daily supplement—such as cider, vinegar, seawater, or two oranges and a lemon. Within six days, only the pair given citrus fruit recovered enough to return to duty, providing the first controlled clinical evidence that ______</i><br><br>Which choice most logically completes the text?",
-      "scurvy could be cured by a dietary factor present in citrus fruit.",
-      "drinking boiled seawater accelerates tissue healing in vitamin-deficient sailors.",
-      "scurvy is a contagious bacterial infection spread through cramped ship quarters.",
-      "the British Admiralty immediately mandated lemon rations across the fleet in 1748."
+      "something in citrus fruit could cure scurvy.",
+      "seawater helps sailors recover from scurvy.",
+      "scurvy spreads between sailors in close quarters.",
+      "the navy adopted lemon rations within a year of the trial."
     ],
     [
       "<i>In 1842, Austrian physicist Christian Doppler proposed that the observed frequency of a wave depends on the relative velocity of the source and the observer. To test this in 1845, C.H.D. Buys Ballot placed trumpeters on a moving open railway flatcar in Utrecht; stationary musicians on the platform heard the trumpet pitch rise as the train approached and drop as it receded, verifying that ______</i><br><br>Which choice most logically completes the text?",
-      "motion compresses sound waves ahead of a source and stretches them behind it.",
-      "wind speed over an open railway car alters the brass resonance of trumpets.",
-      "sound travels faster through iron railway tracks than through humid air.",
-      "human ears perceive louder sounds as being higher in musical pitch."
+      "the pitch of a sound depends on relative motion.",
+      "wind over a moving car changes how trumpets resonate.",
+      "sound travels faster along iron rails than through air.",
+      "listeners perceive louder sounds as having a higher pitch."
     ],
     [
       "<i>In 1865, English economist William Stanley Jevons observed that after James Watt's more fuel-efficient steam engine was introduced, total British coal consumption soared rather than fell. Because the improved engine made steam power economical for dozens of new industries, Jevons concluded that technological gains in resource efficiency often ______</i><br><br>Which choice most logically completes the text?",
-      "increase total consumption of a resource by lowering the effective cost of using it.",
-      "cause mining companies to reduce the daily wages paid to underground coal miners.",
-      "lead national governments to ration fuel supplies during periods of rapid industrial expansion.",
-      "slow down the pace of further mechanical innovation in competing energy sectors."
+      "can raise total consumption by making the resource cheaper to use.",
+      "force mining companies to lower the wages of their workers.",
+      "lead governments to ration fuel during periods of growth.",
+      "slow further innovation among producers of competing energy sources."
     ],
     [
       "<i>The Indus script, used across the Harappan civilization (c. 2600–1900 BCE) on thousands of carved soapstone seals, remains undeciphered because no bilingual inscription like the Rosetta Stone has been found, and the average seal inscription is less than five symbols long. In 2009, Rajesh Rao calculated the conditional entropy of the symbol sequences and found it matched natural languages like Sanskrit and Sumerian rather than non-linguistic heraldic emblems, suggesting that ______</i><br><br>Which choice most logically completes the text?",
-      "the symbols represent a true writing system with grammatical rules.",
-      "Harappan merchants spoke a dialect of ancient Egyptian.",
-      "soapstone seals were used merely as decorative amulets with random designs.",
-      "the Indus script can be translated using modern Sanskrit dictionaries."
+      "the symbols likely represent language.",
+      "Harappan traders spoke an Egyptian dialect.",
+      "the seals bore only random decorative designs.",
+      "the script can now be read using Sanskrit dictionaries."
     ],
     [
       "<i>In 2000, neuroscientist Eleanor Maguire used structural MRI scans to compare the brains of licensed London taxi drivers—who must spend up to four years memorizing 25,000 streets and thousands of landmarks to pass an exam called 'The Knowledge'—with those of non-taxi-driving controls. Maguire found that the posterior hippocampus was significantly larger in taxi drivers and grew larger the longer they had been on the job, proving that ______</i><br><br>Which choice most logically completes the text?",
-      "intensive spatial navigation training physically remodels the adult human brain.",
-      "only individuals born with an enlarged posterior hippocampus can pass 'The Knowledge' exam.",
-      "london taxi drivers have smaller visual cortices than bus drivers who follow fixed routes.",
-      "hippocampal volume in humans reaches its maximum size before age twenty."
+      "intensive navigation experience can reshape the adult brain.",
+      "only people born with a large hippocampus can pass the exam.",
+      "taxi drivers have smaller visual cortices than bus drivers do.",
+      "the hippocampus stops changing in size by about age twenty."
     ],
     [
       "<i>During the silent film era of the 1910s and 1920s, film directors frequently hired live violinists and keyboardists to play on the studio set while scenes were being filmed. Because silent cameras recorded no audio whatsoever, film historians note that this on-set music was performed not for theater audiences, but to ______</i><br><br>Which choice most logically completes the text?",
-      "help actors get into the proper emotional mood while the noisy cameras rolled.",
-      "test the acoustic resonance of the studio walls before sound cinema was invented.",
-      "distract rival film producers who were spying on the production from outside.",
-      "keep the camera operators cranking the film reels at a constant speed of 60 frames per second."
+      "help actors convey emotion while cameras rolled.",
+      "test the studio's acoustics for future sound films.",
+      "keep rival producers from overhearing the directors.",
+      "help camera operators crank film at exactly sixty frames per second."
     ],
     [
       "<i>Most reef-building corals bleach and die when sea temperatures exceed 30°C, as heat damages the photosynthetic machinery of their symbiotic Symbiodiniaceae algae. In the southern Persian Gulf, however, corals thrive in summer temperatures reaching 35°C because they partner with a specialized algal species, Cladocopium thermophilum. This partnership implies that ______</i><br><br>Which choice most logically completes the text?",
-      "a coral's heat tolerance is heavily determined by the genetic identity of its algal symbiont.",
-      "Persian Gulf corals do not rely on photosynthesis for any of their carbon needs.",
-      "transplanting Caribbean corals into the Persian Gulf would immediately cure them of bleaching.",
-      "ocean acidification has no effect on corals that host Cladocopium thermophilum."
+      "a coral's heat tolerance can depend on which algae it hosts.",
+      "these corals no longer depend on algae for any of their energy.",
+      "moving Caribbean corals into the Gulf would end their bleaching.",
+      "corals hosting these algae are unaffected by ocean acidification."
     ],
     [
       "<i>In Edgar Allan Poe's 1843 short story 'The Tell-Tale Heart,' the unnamed narrator begins by insisting on his own sanity, pointing to the calm, methodical precision with which he stalked and murdered an old man solely because of the man's pale blue 'vulture eye.' By having the narrator cite his irrational obsession as proof of his rationality, Poe invites the reader to ______</i><br><br>Which choice most logically completes the text?",
-      "recognize the narrator's madness through his own self-contradictory defense.",
-      "sympathize with the narrator's fear of the old man's supernatural powers.",
-      "conclude that the murder was committed in self-defense during a burglary.",
-      "admire the narrator's forensic skill in concealing the crime."
+      "doubt the narrator's sanity because his own defense undermines it.",
+      "share the narrator's fear of the old man's supernatural power.",
+      "conclude that the narrator acted to defend himself from a burglar.",
+      "admire the narrator's skill at concealing all traces of his crime."
     ],
     [
       "<i>In the 1970s, astronomer Vera Rubin measured the Doppler shifts of gas clouds in the outer disks of the Andromeda galaxy and dozens of other spiral galaxies. According to Keplerian orbital mechanics, gas clouds far from the bright central bulge should orbit much more slowly than inner clouds; instead, Rubin found that orbital velocities remained flat all the way to the visible edge, compelling astronomers to conclude that ______</i><br><br>Which choice most logically completes the text?",
-      "spiral galaxies are surrounded by massive halos of unseen dark matter.",
-      "newton's law of universal gravitation only applies within our own solar system.",
-      "outer gas clouds are accelerated by stellar winds from young blue supergiants.",
-      "the Andromeda galaxy is rotating in the opposite direction of the Milky Way."
+      "galaxies are embedded in large halos of unseen matter.",
+      "gravity behaves according to Newton only near the Sun.",
+      "young stars' winds push outer clouds to higher speeds.",
+      "most of a galaxy's mass is concentrated in its bright central bulge."
     ],
     [
       "<i>In a 1973 study by Mark Lepper, preschool children who spent their free time drawing with felt-tip markers were divided into groups. One group was told they would earn a 'Good Player' certificate with a gold star for drawing, while another group drew without any mention of a prize. Two weeks later, when markers were placed in the classroom, the rewarded children drew half as much as before, indicating that ______</i><br><br>Which choice most logically completes the text?",
-      "expected tangible rewards can erode intrinsic enjoyment of an activity.",
-      "preschoolers quickly grow bored with felt-tip markers unless new colors are added.",
-      "gold star certificates are too abstract for young children to value as rewards.",
-      "unrewarded children drew more only because they hoped to win a certificate later."
+      "expected rewards can weaken intrinsic interest in an activity.",
+      "children quickly tire of markers unless new colors are added.",
+      "certificates are too abstract to motivate children at all.",
+      "children who were not rewarded drew in hopes of earning a prize later."
     ],
     [
       "<i>Excavations at the Bronze Age city of Mohenjo-daro in the Indus Valley (c. 2500 BCE) have revealed a grid of brick-lined street drains, hundreds of private household wells, and indoor bathing platforms, yet archaeologists have found no monumental royal tombs, grand temples, or boastful stone inscriptions of conquering kings. From this archaeological record, scholars infer that Mohenjo-daro ______</i><br><br>Which choice most logically completes the text?",
-      "prioritized civic sanitation infrastructure over glorifying individual rulers.",
-      "was conquered and ruled by Mesopotamian kings from Ur and Babylon.",
-      "lacked skilled stonemasons and bricklayers capable of building large structures.",
-      "was inhabited only seasonally by nomadic pastoralists during the monsoon."
+      "valued public sanitation more visibly than the glorification of rulers.",
+      "was governed by kings who ruled from distant Mesopotamian cities.",
+      "lacked builders capable of raising large or durable structures.",
+      "was occupied only during certain seasons by nomadic herders."
     ],
     [
       "<i>Penicillin and related beta-lactam antibiotics kill bacteria by inhibiting the enzymes that cross-link peptidoglycan molecules in bacterial cell walls, causing the cells to burst under osmotic pressure. Mycoplasma bacteria, however, naturally lack cell walls and instead stabilize their cell membranes with sterols. Consequently, treating a Mycoplasma pneumonia infection with penicillin ______</i><br><br>Which choice most logically completes the text?",
-      "will be completely ineffective because the target structure is absent.",
-      "requires double the standard dosage to penetrate the bacterial sterol membrane.",
-      "cures the patient within forty-eight hours by blocking bacterial DNA replication.",
-      "causes Mycoplasma cells to rapidly synthesize a temporary peptidoglycan wall."
+      "is unlikely to work, since its target is missing.",
+      "requires a larger dose to cross the cell membrane.",
+      "cures the infection by halting DNA replication.",
+      "prompts the bacteria to build protective walls within a few days."
     ],
     [
       "<i>Completed in 1970, Egypt's Aswan High Dam ended the annual summer flooding of the Nile River and generated half of the nation's electricity. However, the reservoir (Lake Nasser) trapped the 120 million tons of nutrient-rich Ethiopian silt that had previously fertilized downstream farmland and replenished the Nile Delta coastline. As a result, Egyptian farmers and coastal engineers have had to contend with ______</i><br><br>Which choice most logically completes the text?",
-      "rising dependence on synthetic fertilizers and severe coastal erosion along the Nile Delta.",
-      "catastrophic summer floods that periodically wash away irrigation canals near Cairo.",
-      "an accumulation of excess Ethiopian silt clogging the commercial harbors of Alexandria.",
-      "a sharp decline in the salinity of the eastern Mediterranean Sea near the river's mouth."
+      "greater reliance on fertilizer and erosion along the delta.",
+      "severe summer floods that wash out canals near Cairo.",
+      "harbors at Alexandria clogged by excess river silt.",
+      "falling salt levels in the sea near the mouth of the Nile."
     ],
     [
       "<i>Unlike other terrestrial mammals, the naked mole-rat (Heterocephalus glaber) can survive eighteen minutes in complete oxygen deprivation (anoxia) without brain damage. In 2017, Thomas Park discovered that when deprived of oxygen, naked mole-rats switch their brain metabolism from glucose—which requires oxygen to process—to fructose, a pathway used by plants. This metabolic switch allows the mole-rats to ______</i><br><br>Which choice most logically completes the text?",
-      "keep vital organs supplied with energy in crowded, oxygen-poor burrows.",
-      "subsist entirely on sweet surface fruits rather than underground roots.",
-      "maintain a body temperature of 40°C during cold desert nights.",
-      "dig tunnels through solid granite rock without resting to breathe."
+      "keep vital organs supplied with energy when oxygen is scarce.",
+      "live on sugary surface fruit instead of underground roots.",
+      "hold a steady body temperature through cold desert nights.",
+      "dig through hard rock for long periods without pausing to breathe."
     ],
     [
       "<i>In 1971, petroleum engineers E.C. Capen, R.V. Clapp, and W.M. Campbell analyzed federal sealed-bid auctions for Gulf of Mexico oil leases. They noted that although every bidding company used similar seismic surveys to estimate how much oil lay beneath a tract, the winning bid was routinely several times higher than the runner-up bid, and winning firms earned dismal returns. They coined the term 'winner's curse' to explain that in such auctions, the winner is typically the firm that ______</i><br><br>Which choice most logically completes the text?",
-      "most severely overestimated the true value of the lease.",
-      "bribed federal auction officials to reveal competitors' sealed bids.",
-      "possessed the most advanced deep-water drilling rigs in the industry.",
-      "colluded with rival oil companies to keep bidding prices artificially low."
+      "overestimated the lease's value the most.",
+      "obtained secret information about rival bids.",
+      "owned the most advanced drilling equipment.",
+      "coordinated with competitors to keep its bid low."
     ],
     [
       "<i>During the sixteenth through nineteenth centuries, European apothecaries and painters imported 'mumia'—powdered ancient Egyptian mummies—to use in medicines and in a rich asphaltic oil paint called 'mummy brown.' The Pre-Raphaelite painter Edward Burne-Jones reportedly buried his tube of mummy brown in his garden in the 1880s upon learning it contained real human remains, an anecdote that illustrates how ______</i><br><br>Which choice most logically completes the text?",
-      "artists had often used the pigment without realizing its literal origin.",
-      "mummy brown paint was too toxic to store indoors.",
-      "victorian painters preferred bright synthetic colors over brown tones.",
-      "burying oil paint in soil improved its viscosity and drying time."
+      "some users of the pigment did not know what it contained.",
+      "the paint was too toxic for artists to keep indoors.",
+      "Victorian painters had come to prefer bright synthetic colors.",
+      "burying a tube of paint was thought to improve how quickly it dried."
     ],
     [
       "<i>Traditional coffee agroforestry in Latin America grows Arabica bushes beneath a diverse canopy of nitrogen-fixing Inga and legume shade trees. In the 1990s, many plantations cut down their shade trees to plant high-density 'sun coffee.' While yields initially rose, ornithologists documented a 90% drop in migratory warbler species on sun-coffee farms, accompanied by a spike in leaf-eating insect damage, demonstrating that ______</i><br><br>Which choice most logically completes the text?",
-      "shade trees supported insectivorous birds that provided natural pest control.",
-      "sun-grown coffee beans contain toxic alkaloids that poison migratory birds.",
-      "migratory warblers feed primarily on ripe red coffee cherries.",
-      "nitrogen-fixing shade trees deplete the soil moisture needed by coffee bushes."
+      "shade trees supported birds that helped control pest insects.",
+      "coffee grown in full sun produces compounds that poison birds.",
+      "migratory warblers feed mainly on ripe coffee cherries.",
+      "shade trees take so much water that coffee bushes attract more insects."
     ],
     [
       "<i>In 1854, London physician John Snow mapped a deadly cholera outbreak in Soho and rejected the prevailing 'miasma' theory that cholera was inhaled from foul air. Snow noticed that residents who drank from the Broad Street water pump died in droves, whereas workers at the nearby Lion Brewery—who were given a daily allowance of malt liquor and never drank pump water—suffered zero fatalities. Snow inferred from this pattern that ______</i><br><br>Which choice most logically completes the text?",
-      "the cholera pathogen was being transmitted through contaminated water from the Broad Street pump.",
-      "alcohol present in malt liquor immunized the brewery workers against airborne miasmas.",
-      "boiling grain at the Lion Brewery purified the air in the surrounding Soho streets.",
-      "residents who lived closest to the Broad Street pump suffered from severe nutritional deficiencies."
+      "cholera was spreading through contaminated water from the pump.",
+      "alcohol gave brewery workers protection against foul air.",
+      "boiling at the brewery purified the air of the neighborhood.",
+      "people living near the pump were weakened by poor nutrition."
     ],
     [
       "<i>Anthropogenic ship noise in the oceans overlaps with the low-frequency acoustic band (20–200 Hz) used by baleen whales for long-distance communication. When acoustic biologists Rosalind Rolland and colleagues analyzed fecal hormone samples from North Atlantic right whales (Eubalaena glacialis) in the Bay of Fundy during the two days after September 11, 2001—when commercial ship traffic halted abruptly and underwater noise dropped by 6 decibels—they found a sharp decline in stress-related glucocorticoids, indicating that ______</i><br><br>Which choice most logically completes the text?",
-      "chronic underwater shipping noise causes measurable physiological stress in whales.",
-      "right whales stop foraging when commercial cargo ships are absent.",
-      "low-frequency ship engines attract right whales into shallow bays.",
-      "glucocorticoid hormones in whales fluctuate solely with water temperature."
+      "ship noise can cause physiological stress in whales.",
+      "whales stop feeding when ships are no longer present.",
+      "low-pitched engine noise draws whales into shallow bays.",
+      "whale stress hormones vary only with the temperature of the water."
     ],
     [
       "<i>When Johann Gutenberg printed his 42-line Bible in Mainz around 1455, he cast 290 different metal type sorts—including numerous ligatures and abbreviated letterforms with suspension bars above vowels—rather than just the 26 letters of the Latin alphabet. Book historians point out that Gutenberg went to this expense so that his printed pages would ______</i><br><br>Which choice most logically completes the text?",
-      "closely mimic the justified margins and scribal conventions of hand-copied manuscripts.",
-      "be impossible for rival German printers to read without a cipher key.",
-      "use twice as much rag paper per volume as traditional monastic Bibles.",
-      "introduce a simplified phonetic spelling reform to fifteenth-century Latin."
+      "mimic the look of hand-copied manuscripts.",
+      "reduce the amount of paper used in each volume.",
+      "simplify the spelling of Latin for ordinary readers.",
+      "make the pages harder for rival printers to copy."
     ],
     [
       "<i>Plants lose up to 97% of the water they absorb through microscopic leaf pores called stomata, which must open to let in atmospheric $CO_2$ for photosynthesis. Pineapple plants (Ananas comosus) and agaves use Crassulacean Acid Metabolism (CAM): they keep their stomata tightly sealed during the hot day and open them only at night, storing $CO_2$ as malic acid until sunrise. This temporal separation allows CAM plants to ______</i><br><br>Which choice most logically completes the text?",
-      "photosynthesize in arid climates while losing a fraction of the water lost by standard plants.",
+      "photosynthesize in dry climates while losing far less water.",
       "grow in dark caves where sunlight never reaches their leaves.",
-      "absorb liquid water directly from daytime desert air through their stomata.",
-      "complete their entire reproductive life cycle within a single rainy week."
+      "absorb liquid water directly from daytime desert air.",
+      "finish their whole reproductive cycle within a single rainy week."
     ],
     [
       "<i>During World War II, statistician Abraham Wald was asked by the US military to analyze the bullet-hole distribution on bombers returning from missions over Europe so engineers could add heavy armor plating to the most frequently hit areas—the wings and rear fuselage. Wald famously advised armoring the engines and cockpit instead, where returning planes had almost zero bullet holes, reasoning that ______</i><br><br>Which choice most logically completes the text?",
-      "planes hit in the engines or cockpit were not returning from missions to be counted.",
-      "anti-aircraft gunners intentionally aimed at the wings rather than the cockpit.",
-      "the wings and fuselage were the most fragile parts of the bomber's frame.",
-      "adding armor to the engines would make the bombers too heavy to take off."
+      "planes hit in those areas did not survive to be counted.",
+      "gunners had aimed mainly at the wings and rear fuselage.",
+      "wings could be repaired more cheaply than engines.",
+      "extra armor on the engines would make the planes too heavy to fly."
     ],
     [
       "<i>In a study of cooperative hunting among coral trout (Plectropomus leopardus) and giant moray eels, marine biologists observed that a trout will perform a rapid head-shaking display near a moray's crevice when prey has escaped into the reef matrix where the open-water trout cannot follow. When presented with two artificial moray models—one that reliably emerged to flush prey out of crevices during training trials and one that remained stationary—the trout subsequently directed 84 percent of their recruitment signals toward the responsive collaborator. Which choice most logically completes the text?</i><br><br>These findings suggest that coral trout ______",
-      "track partners' past hunting success and preferentially signal to reliable collaborators.",
-      "rely exclusively on rigid genetic reflexes that compel them to signal to any nearby eel.",
-      "prefer to hunt alone in open water whenever reef crevices are occupied by moray eels.",
-      "use head-shaking displays primarily to deter territorial rivals rather than to recruit partners."
+      "signal preferentially to reliable partners.",
+      "signal to any nearby eel through a fixed genetic reflex.",
+      "prefer hunting alone whenever eels occupy nearby crevices.",
+      "use head-shaking mainly to warn off territorial rivals."
     ],
     [
       "<i>During the Roman Republic, bronze coinage was struck to a weight standard known as the libral as, originally weighing roughly 324 grams. Numismatic hoards dated to the Second Punic War (218–201 BCE), however, show the average weight of newly minted asses dropping precipitously to 130 grams and then to under 50 grams within a single decade, while silver denarii were simultaneously debased with copper. Because military payrolls had to be met despite Carthaginian occupation of Iberian mines, historians conclude that ______</i><br><br>Which choice most logically completes the text?",
-      "wartime bullion shortages forced Rome to reduce the metal content of its coins.",
-      "Roman merchants voluntarily abandoned bronze coins in favor of Carthaginian gold currency during the Second Punic War.",
-      "the Roman Senate increased the weight of bronze asses after 201 BCE in order to reward soldiers returning from Iberian campaigns.",
-      "counterfeiters outside Italy were responsible for minting all lightweight bronze coins discovered in third-century BCE archaeological hoards."
+      "wartime metal shortages pushed Rome to cut the metal in its coins.",
+      "merchants abandoned bronze for Carthaginian gold during the war.",
+      "Rome raised bronze weights after 201 BCE to reward returning soldiers.",
+      "foreign counterfeiters minted all the lightweight bronze coins in the hoards."
     ],
     [
       "<i>Plants emit ultrasonic acoustic clicks (20–100 kilohertz) when xylem water tension rises during drought stress, caused by microscopic cavitation bubbles collapsing inside vascular conduits. When bioacousticians trained a machine-learning classifier on recordings from greenhouse tomato and tobacco plants, the model distinguished drought-stressed plants from stem-cut plants with over 70 percent accuracy—even before visible leaf wilting occurred. Consequently, agricultural engineers propose that ______</i><br><br>Which choice most logically completes the text?",
-      "acoustic sensors could detect crop dehydration before visual symptoms appear.",
-      "ultrasonic clicks are deliberately produced by tomato plants in order to attract pollinating insects during dry summer months.",
-      "xylem cavitation bubbles only form after a plant's leaves have completely wilted and lost their photosynthetic capacity.",
-      "greenhouse crops require significantly more irrigation water than field-grown crops because indoor acoustics amplify vascular stress."
+      "acoustic sensors could detect crop dehydration before wilting is visible.",
+      "tomato plants click deliberately to attract pollinators in dry months.",
+      "cavitation bubbles form only after leaves have completely wilted.",
+      "greenhouse crops need more water because indoor acoustics amplify stress."
     ],
     [
       "<i>In medieval European scriptoria, parchment made from calfskin (vellum) was prized for luxury illuminated manuscripts, whereas cheaper sheepskin parchment was mandated by royal exchequers for legal deeds and tax rolls. Protein-mass-spectrometry analysis of 600 thirteenth-century English legal membranes by Sean Doherty revealed that 96 percent were indeed sheepskin; unlike dense calfskin, sheepskin consists of delaminating fat-rich layers that visibly peel if anyone attempts to scrape away ink. This physical property implies that legal officials favored sheepskin not merely for its lower cost, but because ______</i><br><br>Which choice most logically completes the text?",
-      "it made fraudulent erasure and alteration of legal text immediately obvious.",
-      "sheepskin absorbed gold leaf and mineral pigments much more vibrantly than calfskin vellum did in royal monasteries.",
-      "English livestock herders raised virtually no cattle during the thirteenth century due to widespread pasture shortages.",
-      "tax rolls written on sheepskin could be washed clean and reused each fiscal year without damaging the underlying membrane."
+      "its layers peeled when scraped, making alterations obvious.",
+      "it absorbed gold leaf and pigments more vividly than calfskin did.",
+      "few cattle were raised in England during that century.",
+      "it could be washed and reused each year without damage."
     ],
     [
       "<i>Cognitive scientists investigating the 'foreign-language effect' presented bilingual speakers with identical financial risk scenarios in either their native tongue (L1) or a second language learned in adulthood (L2). Participants reading in L1 exhibited strong loss aversion, rejecting bets with positive expected value whenever potential losses were framed vividly; participants reading in L2 evaluated the exact same bets far more symmetrically. Because L2 processing recruits deliberative prefrontal networks with reduced amygdala activation, the researchers infer that ______</i><br><br>Which choice most logically completes the text?",
-      "using a second language dampens emotional bias during risky decision-making.",
-      "bilingual individuals generally possess higher mathematical ability than monolingual speakers when calculating expected financial returns.",
-      "loss aversion is entirely determined by cultural proverbs learned in childhood rather than by neurological processing pathways.",
-      "adults who learn a second language eventually lose their emotional attachment to memories formed in their native language."
+      "reading in a second language reduces emotional bias in risky choices.",
+      "bilingual speakers are generally better at calculating expected returns.",
+      "loss aversion comes entirely from proverbs learned in childhood.",
+      "learning a second language dulls attachment to native-language memories."
     ],
     [
       "<i>When atmospheric carbon dioxide dissolves in surface ocean waters, it forms carbonic acid and reduces the concentration of carbonate ions required by calcifying organisms. While pteropod sea butterflies show severe shell dissolution under projected 2100 pH levels, certain crustacean species such as the American lobster (Homarus americanus) actually increase carapace calcification under moderate acidification by actively pumping bicarbonate ions across their gill epithelia—an energetically costly process. Therefore, marine physiologists caution that ______</i><br><br>Which choice most logically completes the text?",
-      "crustaceans' shell growth under acidification may come at the expense of other vital energy needs.",
-      "ocean acidification will uniformly dissolve the shells and exoskeletons of all marine calcifiers.",
-      "pteropod sea butterflies can easily switch from calcium carbonate to chitin to build their shells.",
-      "american lobsters thrive best in acidic waters when their food supply is severely restricted."
+      "lobsters' stronger shells may be paid for with energy needed elsewhere.",
+      "acidification will dissolve the shells of every marine calcifier equally.",
+      "pteropods can easily switch from calcium carbonate to chitin shells.",
+      "lobsters grow best in acidic water when food is scarce."
     ],
     [
       "<i>In 1928, Soviet agronomist Trofim Lysenko claimed that chilling moistened winter wheat seeds ('vernalization') caused heritable transformations that turned them into spring wheat within a single generation, rejecting Mendelian genetics. Because state authorities suppressed controlled replication trials that failed to confirm heritable vernalization and mandated Lysenko's methods across collective farms, historians of science point to the episode as evidence that ______</i><br><br>Which choice most logically completes the text?",
-      "insulating scientific claims from empirical falsification can lead to widespread agricultural failure.",
-      "chilling winter wheat seeds permanently alters their chromosomal DNA sequence within a single growing season.",
-      "mendelian genetics was completely unknown to Russian biologists prior to the mid-twentieth century.",
-      "state-directed agricultural research always produces higher crop yields than decentralized university experimentation."
+      "shielding claims from empirical testing can cause farming failures.",
+      "chilling seeds permanently rewrites wheat DNA within a single season.",
+      "Russian biologists had never heard of Mendelian genetics.",
+      "state-directed research always outproduces university experimentation."
     ],
     [
       "<i>Astronomers analyzing transit light curves from the Kepler space telescope noticed a striking 'radius valley': exoplanets with radii between 1.5 and 2.0 Earth radii are roughly half as common as either rocky 'super-Earths' (around 1.3 Earth radii) or gaseous 'mini-Neptunes' (around 2.4 Earth radii) orbiting close to their host stars. Because intense X-ray and extreme-ultraviolet irradiation from young stars strips primordial hydrogen-helium envelopes from lower-mass cores while heavier cores retain them, planetary scientists conclude that ______</i><br><br>Which choice most logically completes the text?",
-      "many super-Earths are the stripped rocky cores of former mini-Neptunes.",
-      "exoplanets with radii between 1.5 and 2.0 Earth radii are too dark for the Kepler space telescope's photometers to detect.",
-      "mini-Neptunes form exclusively in the outer reaches of planetary systems and never migrate closer to their host stars.",
-      "young stars emit virtually no X-ray or ultraviolet radiation during the first hundred million years of planetary formation."
+      "many super-Earths are former mini-Neptunes stripped down to their cores.",
+      "planets inside the valley are too dark for Kepler to detect.",
+      "mini-Neptunes form only far out and never migrate inward.",
+      "young stars give off almost no X-ray or ultraviolet light."
     ],
     [
       "<i>During the Harlem Renaissance, photographer James Van Der Zee operated a portrait studio in Manhattan where he combined sharp studio lighting, painted architectural backdrops, and post-exposure darkroom composite printing—superimposing poetic visual motifs or absent loved ones onto negatives. Rather than treating photography as an unmediated documentary record of urban poverty, Van Der Zee's technical interventions suggest that he viewed the studio portrait as ______</i><br><br>Which choice most logically completes the text?",
-      "a collaborative artistic medium for crafting aspirational self-representation.",
-      "an objective journalistic tool for exposing tenements and municipal neglect to city housing reformers.",
-      "a rapid commercial process that required eliminating all retouching in order to maximize daily customer volume.",
-      "a purely experimental abstraction that avoided depicting recognizable human subjects or domestic interiors."
+      "a collaborative art form for shaping an aspirational self-image.",
+      "an objective record for exposing tenement conditions to reformers.",
+      "a quick business that required avoiding all retouching.",
+      "an abstract experiment that avoided showing people at all."
     ],
     [
       "<i>Unlike honeybees, which maintain a perennial colony through winter by clustering around stored honey, bumblebee (Bombus) colonies are annual: only newly mated queens hibernate underground in autumn. When warm late-winter spells trigger premature emergence before spring willow catkins bloom, queens rapidly exhaust their lipid reserves within days. Ecologists monitoring alpine meadows therefore predict that if climate change increases the frequency of false-spring thaws without advancing floral phenology at the same rate, ______</i><br><br>Which choice most logically completes the text?",
-      "fewer bumblebee queens will survive long enough to establish new summer colonies.",
-      "bumblebee workers will begin storing large quantities of liquid honey inside underground burrows over the winter.",
-      "alpine willow trees will evolve to bloom in mid-autumn rather than waiting for spring snowmelt.",
-      "annual bumblebee colonies will immediately transition into perennial hives indistinguishable from those of domestic honeybees."
+      "fewer queens will survive long enough to found summer colonies.",
+      "workers will begin storing honey in underground burrows over winter.",
+      "alpine willows will evolve to bloom in autumn rather than spring.",
+      "annual colonies will turn into perennial hives like honeybees' hives."
     ]
   ],
   [
     [
       "<div style=\"background:#f8fafc;border:1px solid #cbd5e1;border-radius:8px;padding:12px;margin:8px 0;font-family:sans-serif\">\n        <div style=\"font-weight:700;font-size:13px;color:#1e293b;margin-bottom:6px;text-align:center\">Mean Corticosterone Levels in Nestling Songbirds Across Noise Regimes (2021)</div>\n        <svg viewBox=\"0 0 420 175\" style=\"width:100%;max-width:440px;display:block;margin:0 auto\">\n          <line x1=\"50\" y1=\"20\" x2=\"50\" y2=\"135\" stroke=\"#64748b\" stroke-width=\"1.5\"/>\n          <line x1=\"50\" y1=\"135\" x2=\"395\" y2=\"135\" stroke=\"#64748b\" stroke-width=\"1.5\"/>\n          <text x=\"42\" y=\"138\" font-size=\"10\" fill=\"#475569\" text-anchor=\"end\">0</text>\n          <text x=\"42\" y=\"100\" font-size=\"10\" fill=\"#475569\" text-anchor=\"end\">10</text>\n          <text x=\"42\" y=\"62\" font-size=\"10\" fill=\"#475569\" text-anchor=\"end\">20</text>\n          <text x=\"42\" y=\"25\" font-size=\"10\" fill=\"#475569\" text-anchor=\"end\">30</text>\n          <line x1=\"50\" y1=\"100\" x2=\"395\" y2=\"100\" stroke=\"#e2e8f0\" stroke-dasharray=\"3,3\"/>\n          <line x1=\"50\" y1=\"62\" x2=\"395\" y2=\"62\" stroke=\"#e2e8f0\" stroke-dasharray=\"3,3\"/>\n          <line x1=\"50\" y1=\"25\" x2=\"395\" y2=\"25\" stroke=\"#e2e8f0\" stroke-dasharray=\"3,3\"/>\n          <rect x=\"75\" y=\"93\" width=\"26\" height=\"42\" fill=\"#3b82f6\" rx=\"2\"/>\n          <text x=\"88\" y=\"89\" font-size=\"9\" fill=\"#1e293b\" text-anchor=\"middle\" font-weight=\"bold\">11.2</text>\n          <rect x=\"105\" y=\"89\" width=\"26\" height=\"46\" fill=\"#94a3b8\" rx=\"2\"/>\n          <text x=\"118\" y=\"85\" font-size=\"9\" fill=\"#1e293b\" text-anchor=\"middle\">12.1</text>\n          <text x=\"103\" y=\"150\" font-size=\"10\" fill=\"#334155\" text-anchor=\"middle\" font-weight=\"600\">Quiet Control</text>\n          <rect x=\"190\" y=\"39\" width=\"26\" height=\"96\" fill=\"#3b82f6\" rx=\"2\"/>\n          <text x=\"203\" y=\"35\" font-size=\"9\" fill=\"#1e293b\" text-anchor=\"middle\" font-weight=\"bold\">25.4</text>\n          <rect x=\"220\" y=\"70\" width=\"26\" height=\"65\" fill=\"#94a3b8\" rx=\"2\"/>\n          <text x=\"233\" y=\"66\" font-size=\"9\" fill=\"#1e293b\" text-anchor=\"middle\">17.2</text>\n          <text x=\"218\" y=\"150\" font-size=\"10\" fill=\"#334155\" text-anchor=\"middle\" font-weight=\"600\">Steady Compressor</text>\n          <rect x=\"305\" y=\"45\" width=\"26\" height=\"90\" fill=\"#3b82f6\" rx=\"2\"/>\n          <text x=\"318\" y=\"41\" font-size=\"9\" fill=\"#1e293b\" text-anchor=\"middle\" font-weight=\"bold\">23.8</text>\n          <rect x=\"335\" y=\"31\" width=\"26\" height=\"104\" fill=\"#94a3b8\" rx=\"2\"/>\n          <text x=\"348\" y=\"27\" font-size=\"9\" fill=\"#1e293b\" text-anchor=\"middle\">27.6</text>\n          <text x=\"333\" y=\"150\" font-size=\"10\" fill=\"#334155\" text-anchor=\"middle\" font-weight=\"600\">Intermittent Traffic</text>\n          <rect x=\"115\" y=\"162\" width=\"10\" height=\"10\" fill=\"#3b82f6\"/>\n          <text x=\"129\" y=\"171\" font-size=\"10\" fill=\"#334155\">Day 3 Exposure (ng/mL)</text>\n          <rect x=\"245\" y=\"162\" width=\"10\" height=\"10\" fill=\"#94a3b8\"/>\n          <text x=\"259\" y=\"171\" font-size=\"10\" fill=\"#334155\">Day 12 Exposure (ng/mL)</text>\n        </svg>\n      </div><i>Behavioral ecologist Dr. Nathan Kleist measured plasma corticosterone—a primary avian stress hormone—in western bluebird nestlings exposed to either quiet conditions, steady low-frequency gas-compressor noise (70 dB), or intermittent highway traffic bursts (70 dB peak). Kleist hypothesizes that while nestlings can physiologically habituate to loud anthropogenic noise over two weeks when the acoustic stimulus is continuous and predictable, unpredictable intermittent noise prevents habituation and compounds physiological stress over time.</i><br><br>Which choice most effectively uses data from the graph to support Kleist's hypothesis?",
-      "In the steady compressor group, mean corticosterone fell from 25.4 ng/mL on Day 3 to 17.2 ng/mL on Day 12, whereas in the intermittent traffic group it rose from 23.8 to 27.6 ng/mL.",
-      "On Day 3 of exposure, nestlings in both the steady compressor group (25.4 ng/mL) and the intermittent traffic group (23.8 ng/mL) had more than double the hormone levels of the quiet group.",
-      "Nestlings in the quiet control group exhibited a slight increase in mean plasma corticosterone from 11.2 ng/mL on Day 3 to 12.1 ng/mL on Day 12 despite the absence of industrial noise.",
-      "On Day 3, the steady compressor regime produced a slightly higher corticosterone level (25.4 ng/mL) than the intermittent highway traffic regime (23.8 ng/mL) at the same 70 dB peak."
+      "Steady-noise corticosterone fell from 25.4 to 17.2 ng/mL, while intermittent-noise levels rose from 23.8 to 27.6.",
+      "On Day 3, both noise groups (25.4 and 23.8 ng/mL) had more than double the quiet group's level (11.2 ng/mL).",
+      "The quiet control group's level edged up from 11.2 ng/mL on Day 3 to 12.1 ng/mL on Day 12.",
+      "On Day 3, the compressor group (25.4 ng/mL) had a slightly higher level than the traffic group (23.8 ng/mL)."
     ],
     [
       "<div style=\"background:#f8fafc;border:1px solid #cbd5e1;border-radius:8px;padding:12px;margin:8px 0;font-family:sans-serif\">\n        <div style=\"font-weight:700;font-size:13px;color:#1e293b;margin-bottom:6px;text-align:center\">Photosynthetic Carbon Assimilation in Alpine Plants by Elevation and CO₂ (2022)</div>\n        <svg viewBox=\"0 0 420 170\" style=\"width:100%;max-width:440px;display:block;margin:0 auto\">\n          <line x1=\"50\" y1=\"20\" x2=\"50\" y2=\"130\" stroke=\"#64748b\" stroke-width=\"1.5\"/>\n          <line x1=\"50\" y1=\"130\" x2=\"390\" y2=\"130\" stroke=\"#64748b\" stroke-width=\"1.5\"/>\n          <text x=\"42\" y=\"133\" font-size=\"10\" fill=\"#475569\" text-anchor=\"end\">5</text>\n          <text x=\"42\" y=\"96\" font-size=\"10\" fill=\"#475569\" text-anchor=\"end\">10</text>\n          <text x=\"42\" y=\"59\" font-size=\"10\" fill=\"#475569\" text-anchor=\"end\">15</text>\n          <text x=\"42\" y=\"23\" font-size=\"10\" fill=\"#475569\" text-anchor=\"end\">20</text>\n          <line x1=\"50\" y1=\"96\" x2=\"390\" y2=\"96\" stroke=\"#e2e8f0\" stroke-dasharray=\"3,3\"/>\n          <line x1=\"50\" y1=\"59\" x2=\"390\" y2=\"59\" stroke=\"#e2e8f0\" stroke-dasharray=\"3,3\"/>\n          <polyline fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2.5\" points=\"95,30 220,66 345,112\"/>\n          <circle cx=\"95\" cy=\"30\" r=\"4\" fill=\"#2563eb\"/><text x=\"95\" y=\"23\" font-size=\"9\" fill=\"#1e40af\" text-anchor=\"middle\">18.5</text>\n          <circle cx=\"220\" cy=\"66\" r=\"4\" fill=\"#2563eb\"/><text x=\"220\" y=\"59\" font-size=\"9\" fill=\"#1e40af\" text-anchor=\"middle\">13.8</text>\n          <circle cx=\"345\" cy=\"112\" r=\"4\" fill=\"#2563eb\"/><text x=\"345\" y=\"125\" font-size=\"9\" fill=\"#1e40af\" text-anchor=\"middle\">7.4</text>\n          <polyline fill=\"none\" stroke=\"#059669\" stroke-width=\"2.5\" stroke-dasharray=\"5,3\" points=\"95,62 220,55 345,48\"/>\n          <circle cx=\"95\" cy=\"62\" r=\"4\" fill=\"#059669\"/><text x=\"95\" y=\"76\" font-size=\"9\" fill=\"#065f46\" text-anchor=\"middle\">14.2</text>\n          <circle cx=\"220\" cy=\"55\" r=\"4\" fill=\"#059669\"/><text x=\"220\" y=\"47\" font-size=\"9\" fill=\"#065f46\" text-anchor=\"middle\">15.1</text>\n          <circle cx=\"345\" cy=\"48\" r=\"4\" fill=\"#059669\"/><text x=\"345\" y=\"40\" font-size=\"9\" fill=\"#065f46\" text-anchor=\"middle\">16.0</text>\n          <text x=\"95\" y=\"145\" font-size=\"10\" fill=\"#334155\" text-anchor=\"middle\">1,000 m (36 Pa)</text>\n          <text x=\"220\" y=\"145\" font-size=\"10\" fill=\"#334155\" text-anchor=\"middle\">2,500 m (29 Pa)</text>\n          <text x=\"345\" y=\"145\" font-size=\"10\" fill=\"#334155\" text-anchor=\"middle\">4,000 m (22 Pa)</text>\n          <line x1=\"85\" y1=\"160\" x2=\"105\" y2=\"160\" stroke=\"#2563eb\" stroke-width=\"2.5\"/>\n          <text x=\"110\" y=\"163\" font-size=\"10\" fill=\"#334155\">Lowland Ecotype (µmol/m²/s)</text>\n          <line x1=\"250\" y1=\"160\" x2=\"270\" y2=\"160\" stroke=\"#059669\" stroke-width=\"2.5\" stroke-dasharray=\"4,2\"/>\n          <text x=\"275\" y=\"163\" font-size=\"10\" fill=\"#334155\">High-Andean Ecotype (µmol/m²/s)</text>\n        </svg>\n      </div><i>Because atmospheric pressure drops with altitude, the partial pressure of carbon dioxide ($CO_2$) available for photosynthesis at 4,000 meters is nearly forty percent lower than at 1,000 meters. Plant physiologists cultivated both lowland and high-Andean ecotypes of the perennial herb Senecio across three elevations. Based on the results, the researchers claim that the high-Andean ecotype has evolved a carboxylation mechanism that not only compensates for low $CO_2$ partial pressure at extreme altitude, but actually performs slightly worse when transplanted to denser, warmer lowland air.</i><br><br>Which choice most effectively uses data from the graph to support the researchers' claim?",
-      "As elevation rises from 1,000 m to 4,000 m, the high-Andean ecotype's assimilation increases from 14.2 to 16.0 µmol/m²/s, whereas the lowland ecotype's plunges from 18.5 to 7.4 µmol/m²/s.",
-      "At 1,000 m elevation (36 Pa), the lowland ecotype achieves a carbon assimilation rate of 18.5 µmol/m²/s, outperforming the high-Andean ecotype by 4.3 µmol/m²/s under dense air.",
-      "At the intermediate elevation of 2,500 m (29 Pa), both the lowland ecotype and the high-Andean ecotype maintain carbon assimilation rates above 13.0 µmol/m²/s in field trials.",
-      "The lowland ecotype experiences its steepest decline in photosynthetic carbon assimilation between 2,500 m and 4,000 m, dropping by 6.4 µmol/m²/s as CO₂ pressure falls to 22 Pa."
+      "From 1,000 m to 4,000 m, the high-Andean ecotype rose from 14.2 to 16.0, while the lowland ecotype fell from 18.5 to 7.4.",
+      "At 1,000 m, the lowland ecotype's rate of 18.5 µmol/m²/s exceeded the high-Andean ecotype's by 4.3 µmol/m²/s.",
+      "At 2,500 m, both ecotypes kept assimilation rates above 13.0 µmol/m²/s in field trials.",
+      "The lowland ecotype's steepest drop came from 2,500 m to 4,000 m, falling 6.4 µmol/m²/s as CO₂ pressure fell to 22 Pa."
     ],
     [
       "<div style=\"background:#f8fafc;border:1px solid #cbd5e1;border-radius:8px;padding:12px;margin:8px 0;font-family:sans-serif\">\n        <div style=\"font-weight:700;font-size:13px;color:#1e293b;margin-bottom:6px;text-align:center\">Mycorrhizal Phosphorus Transfer to Host Roots Under Shading (Kiers et al., 2023)</div>\n        <svg viewBox=\"0 0 420 165\" style=\"width:100%;max-width:440px;display:block;margin:0 auto\">\n          <line x1=\"55\" y1=\"20\" x2=\"55\" y2=\"130\" stroke=\"#64748b\" stroke-width=\"1.5\"/>\n          <line x1=\"55\" y1=\"130\" x2=\"395\" y2=\"130\" stroke=\"#64748b\" stroke-width=\"1.5\"/>\n          <text x=\"47\" y=\"133\" font-size=\"10\" fill=\"#475569\" text-anchor=\"end\">0%</text>\n          <text x=\"47\" y=\"95\" font-size=\"10\" fill=\"#475569\" text-anchor=\"end\">40%</text>\n          <text x=\"47\" y=\"57\" font-size=\"10\" fill=\"#475569\" text-anchor=\"end\">80%</text>\n          <line x1=\"55\" y1=\"95\" x2=\"395\" y2=\"95\" stroke=\"#e2e8f0\" stroke-dasharray=\"3,3\"/>\n          <line x1=\"55\" y1=\"57\" x2=\"395\" y2=\"57\" stroke=\"#e2e8f0\" stroke-dasharray=\"3,3\"/>\n          <rect x=\"85\" y=\"84\" width=\"38\" height=\"46\" fill=\"#0ea5e9\" rx=\"2\"/>\n          <text x=\"104\" y=\"79\" font-size=\"9\" fill=\"#0f172a\" text-anchor=\"middle\" font-weight=\"bold\">49%</text>\n          <rect x=\"128\" y=\"82\" width=\"38\" height=\"48\" fill=\"#6366f1\" rx=\"2\"/>\n          <text x=\"147\" y=\"77\" font-size=\"9\" fill=\"#0f172a\" text-anchor=\"middle\">51%</text>\n          <text x=\"126\" y=\"145\" font-size=\"10\" fill=\"#334155\" text-anchor=\"middle\" font-weight=\"600\">Both Roots Sunlit</text>\n          <rect x=\"245\" y=\"56\" width=\"38\" height=\"74\" fill=\"#0ea5e9\" rx=\"2\"/>\n          <text x=\"264\" y=\"51\" font-size=\"9\" fill=\"#0f172a\" text-anchor=\"middle\" font-weight=\"bold\">78%</text>\n          <rect x=\"288\" y=\"109\" width=\"38\" height=\"21\" fill=\"#6366f1\" rx=\"2\"/>\n          <text x=\"307\" y=\"104\" font-size=\"9\" fill=\"#0f172a\" text-anchor=\"middle\">22%</text>\n          <text x=\"286\" y=\"145\" font-size=\"10\" fill=\"#334155\" text-anchor=\"middle\" font-weight=\"600\">Root B Shaded (Day 7)</text>\n          <rect x=\"115\" y=\"153\" width=\"10\" height=\"10\" fill=\"#0ea5e9\"/>\n          <text x=\"129\" y=\"162\" font-size=\"10\" fill=\"#334155\">Share to Root A (Sunlit)</text>\n          <rect x=\"255\" y=\"153\" width=\"10\" height=\"10\" fill=\"#6366f1\"/>\n          <text x=\"269\" y=\"162\" font-size=\"10\" fill=\"#334155\">Share to Root B</text>\n        </svg>\n      </div><i>Popular ecology accounts often claim that underground mycorrhizal fungi act as 'socialist redistributors' that transfer extra nutrients toward shaded, struggling seedlings. Evolutionary biologist Toby Kiers tested this claim in 2023 by tracking fluorescently tagged phosphorus across a single fungal network connected to two host roots (Root A and Root B). Based on the findings, Kiers argues that fungi actually operate like market traders, penalizing shaded roots that supply less photosynthetic carbon and routing phosphorus overwhelmingly toward sunlit roots that pay higher carbon rewards.</i><br><br>Which data from the graph most directly support Kiers's argument?",
-      "When Root B was shaded on Day 7, the fungus routed 78% of its phosphorus to sunlit Root A and cut Root B's share from 51% down to 22%.",
-      "When both Root A and Root B were sunlit, the fungal network divided its phosphorus almost evenly between the two roots at 49% and 51%.",
-      "Across both experimental conditions shown in the chart, the combined phosphorus shares allocated to Root A and Root B totaled 100%.",
-      "Root B received a slightly higher share of phosphorus (51%) than Root A (49%) during the initial baseline phase when both roots were sunlit."
+      "With Root B shaded, 78% of the phosphorus went to sunlit Root A and Root B's share fell from 51% to 22%.",
+      "With both roots sunlit, the network split its phosphorus almost evenly, 49% to Root A and 51% to Root B.",
+      "In both conditions shown, the shares going to Root A and Root B added up to 100% of the phosphorus.",
+      "At baseline, Root B received a slightly larger share of phosphorus (51%) than Root A did (49%)."
     ],
     [
       "<div style=\"background:#f8fafc;border:1px solid #cbd5e1;border-radius:8px;padding:12px;margin:8px 0;font-family:sans-serif\">\n        <div style=\"font-weight:700;font-size:13px;color:#1e293b;margin-bottom:6px;text-align:center\">Bumblebee Foraging Visits Per Hour by Flower Color and UV Pattern (2023)</div>\n        <svg viewBox=\"0 0 420 165\" style=\"width:100%;max-width:440px;display:block;margin:0 auto\">\n          <line x1=\"50\" y1=\"20\" x2=\"50\" y2=\"125\" stroke=\"#64748b\" stroke-width=\"1.5\"/>\n          <line x1=\"50\" y1=\"125\" x2=\"395\" y2=\"125\" stroke=\"#64748b\" stroke-width=\"1.5\"/>\n          <text x=\"42\" y=\"128\" font-size=\"10\" fill=\"#475569\" text-anchor=\"end\">0</text>\n          <text x=\"42\" y=\"93\" font-size=\"10\" fill=\"#475569\" text-anchor=\"end\">20</text>\n          <text x=\"42\" y=\"58\" font-size=\"10\" fill=\"#475569\" text-anchor=\"end\">40</text>\n          <text x=\"42\" y=\"23\" font-size=\"10\" fill=\"#475569\" text-anchor=\"end\">60</text>\n          <line x1=\"50\" y1=\"93\" x2=\"395\" y2=\"93\" stroke=\"#e2e8f0\" stroke-dasharray=\"3,3\"/>\n          <line x1=\"50\" y1=\"58\" x2=\"395\" y2=\"58\" stroke=\"#e2e8f0\" stroke-dasharray=\"3,3\"/>\n          <rect x=\"75\" y=\"34\" width=\"28\" height=\"91\" fill=\"#6366f1\" rx=\"2\"/><text x=\"89\" y=\"29\" font-size=\"9\" fill=\"#1e293b\" text-anchor=\"middle\" font-weight=\"bold\">52</text>\n          <rect x=\"108\" y=\"88\" width=\"28\" height=\"37\" fill=\"#cbd5e1\" rx=\"2\"/><text x=\"122\" y=\"83\" font-size=\"9\" fill=\"#1e293b\" text-anchor=\"middle\">21</text>\n          <text x=\"105\" y=\"140\" font-size=\"10\" fill=\"#334155\" text-anchor=\"middle\" font-weight=\"600\">Violet Petals</text>\n          <rect x=\"195\" y=\"45\" width=\"28\" height=\"80\" fill=\"#6366f1\" rx=\"2\"/><text x=\"209\" y=\"40\" font-size=\"9\" fill=\"#1e293b\" text-anchor=\"middle\" font-weight=\"bold\">46</text>\n          <rect x=\"228\" y=\"92\" width=\"28\" height=\"33\" fill=\"#cbd5e1\" rx=\"2\"/><text x=\"242\" y=\"87\" font-size=\"9\" fill=\"#1e293b\" text-anchor=\"middle\">19</text>\n          <text x=\"225\" y=\"140\" font-size=\"10\" fill=\"#334155\" text-anchor=\"middle\" font-weight=\"600\">Yellow Petals</text>\n          <rect x=\"315\" y=\"100\" width=\"28\" height=\"25\" fill=\"#6366f1\" rx=\"2\"/><text x=\"329\" y=\"95\" font-size=\"9\" fill=\"#1e293b\" text-anchor=\"middle\" font-weight=\"bold\">14</text>\n          <rect x=\"348\" y=\"104\" width=\"28\" height=\"21\" fill=\"#cbd5e1\" rx=\"2\"/><text x=\"362\" y=\"99\" font-size=\"9\" fill=\"#1e293b\" text-anchor=\"middle\">12</text>\n          <text x=\"345\" y=\"140\" font-size=\"10\" fill=\"#334155\" text-anchor=\"middle\" font-weight=\"600\">Pure Red Petals</text>\n          <rect x=\"105\" y=\"150\" width=\"10\" height=\"10\" fill=\"#6366f1\"/><text x=\"119\" y=\"159\" font-size=\"10\" fill=\"#334155\">With UV Bullseye Guide</text>\n          <rect x=\"255\" y=\"150\" width=\"10\" height=\"10\" fill=\"#cbd5e1\"/><text x=\"269\" y=\"159\" font-size=\"10\" fill=\"#334155\">UV Guide Blocked</text>\n        </svg>\n      </div><i>Pollination biologists tested how ultraviolet (UV) 'bullseye' nectar guides on artificial flowers affect foraging visits by bumblebees (Bombus terrestris), whose photoreceptors are sensitive to UV, blue, and green wavelengths but insensitive to pure red light. The researchers claim that UV nectar guides dramatically boost bee visitation only when paired with a base petal color that bumblebees can already easily distinguish from green foliage.</i><br><br>Which data from the graph most directly support the researchers' claim?",
-      "Adding a UV bullseye more than doubled visits to violet (21 to 52) and yellow (19 to 46) flowers, but barely changed visits to pure red flowers (12 to 14).",
-      "When the UV bullseye guide was blocked with UV-absorbing sunscreen, violet petals still received 21 visits per hour compared with 19 for yellow petals.",
-      "Pure red petals with an intact UV bullseye received 14 visits per hour, which is 2 visits per hour more than pure red petals with the UV guide blocked.",
-      "Violet petals with a UV bullseye received the highest visitation rate in the study at 52 visits per hour, outperforming yellow petals with a UV bullseye by 6 visits."
+      "A UV bullseye more than doubled visits to violet (21 to 52) and yellow (19 to 46) flowers but barely changed red (12 to 14).",
+      "With the UV guide blocked, violet petals still drew 21 visits per hour, against 19 for yellow petals.",
+      "Red petals with an intact UV bullseye drew 14 visits per hour, 2 more than red petals with it blocked.",
+      "Violet petals with a UV bullseye drew the most visits in the study, 52 per hour, 6 more than yellow."
     ],
     [
       "<div style=\"background:#f8fafc;border:1px solid #cbd5e1;border-radius:8px;padding:12px;margin:8px 0;font-family:sans-serif\">\n        <div style=\"font-weight:700;font-size:13px;color:#1e293b;margin-bottom:6px;text-align:center\">Dissolved Methane Concentration in Subarctic Lakes by Depth and Season</div>\n        <svg viewBox=\"0 0 420 165\" style=\"width:100%;max-width:440px;display:block;margin:0 auto\">\n          <line x1=\"50\" y1=\"20\" x2=\"50\" y2=\"125\" stroke=\"#64748b\" stroke-width=\"1.5\"/>\n          <line x1=\"50\" y1=\"125\" x2=\"390\" y2=\"125\" stroke=\"#64748b\" stroke-width=\"1.5\"/>\n          <text x=\"42\" y=\"128\" font-size=\"10\" fill=\"#475569\" text-anchor=\"end\">0</text>\n          <text x=\"42\" y=\"75\" font-size=\"10\" fill=\"#475569\" text-anchor=\"end\">150</text>\n          <text x=\"42\" y=\"23\" font-size=\"10\" fill=\"#475569\" text-anchor=\"end\">300</text>\n          <line x1=\"50\" y1=\"75\" x2=\"390\" y2=\"75\" stroke=\"#e2e8f0\" stroke-dasharray=\"3,3\"/>\n          <polyline fill=\"none\" stroke=\"#0284c7\" stroke-width=\"2.5\" points=\"95,112 220,88 345,28\"/>\n          <circle cx=\"95\" cy=\"112\" r=\"4\" fill=\"#0284c7\"/><text x=\"95\" y=\"105\" font-size=\"9\" fill=\"#0369a1\" text-anchor=\"middle\">38</text>\n          <circle cx=\"220\" cy=\"88\" r=\"4\" fill=\"#0284c7\"/><text x=\"220\" y=\"80\" font-size=\"9\" fill=\"#0369a1\" text-anchor=\"middle\">105</text>\n          <circle cx=\"345\" cy=\"28\" r=\"4\" fill=\"#0284c7\"/><text x=\"345\" y=\"21\" font-size=\"9\" fill=\"#0369a1\" text-anchor=\"middle\">280</text>\n          <polyline fill=\"none\" stroke=\"#f59e0b\" stroke-width=\"2.5\" stroke-dasharray=\"5,3\" points=\"95,120 220,118 345,94\"/>\n          <circle cx=\"95\" cy=\"120\" r=\"4\" fill=\"#f59e0b\"/><text x=\"95\" y=\"135\" font-size=\"9\" fill=\"#b45309\" text-anchor=\"middle\">12</text>\n          <circle cx=\"220\" cy=\"118\" r=\"4\" fill=\"#f59e0b\"/><text x=\"220\" y=\"133\" font-size=\"9\" fill=\"#b45309\" text-anchor=\"middle\">18</text>\n          <circle cx=\"345\" cy=\"94\" r=\"4\" fill=\"#f59e0b\"/><text x=\"345\" y=\"108\" font-size=\"9\" fill=\"#b45309\" text-anchor=\"middle\">88</text>\n          <text x=\"95\" y=\"145\" font-size=\"10\" fill=\"#334155\" text-anchor=\"middle\">1 m (Surface)</text>\n          <text x=\"220\" y=\"145\" font-size=\"10\" fill=\"#334155\" text-anchor=\"middle\">4 m (Mid-Column)</text>\n          <text x=\"345\" y=\"145\" font-size=\"10\" fill=\"#334155\" text-anchor=\"middle\">8 m (Sediment Interface)</text>\n          <line x1=\"85\" y1=\"157\" x2=\"105\" y2=\"157\" stroke=\"#0284c7\" stroke-width=\"2.5\"/><text x=\"110\" y=\"160\" font-size=\"10\" fill=\"#334155\">Late Winter Under Ice (µmol/L)</text>\n          <line x1=\"255\" y1=\"157\" x2=\"275\" y2=\"157\" stroke=\"#f59e0b\" stroke-width=\"2.5\" stroke-dasharray=\"4,2\"/><text x=\"280\" y=\"160\" font-size=\"10\" fill=\"#334155\">Mid-Summer Open Water (µmol/L)</text>\n        </svg>\n      </div><i>Limnologists monitoring subarctic thermokarst lakes note that anaerobic microbes in bottom sediments (8 m) produce methane year-round. During summer, wind-driven water mixing and oxygen-rich surface layers allow methanotrophic bacteria to oxidize most of the rising gas; in winter, however, thick surface ice seals the lake and depletes oxygen, causing massive quantities of methane to accumulate in the water column before spring ice-out.</i><br><br>Which choice most effectively uses data from the graph to support the limnologists' explanation?",
-      "At every depth measured, dissolved methane is substantially higher under late-winter ice than in mid-summer open water, reaching 280 µmol/L versus 88 µmol/L at 8 m.",
-      "In mid-summer open water, dissolved methane rises from 12 µmol/L at 1 m depth to 18 µmol/L at 4 m depth before reaching 88 µmol/L at the 8 m sediment interface.",
-      "Under late-winter ice, the lowest dissolved methane concentration occurs at the 1 m surface layer (38 µmol/L), which is still more than triple the summer surface concentration.",
-      "In both late winter and mid-summer, the highest concentrations of dissolved methane are recorded at the 8 m sediment interface rather than at the 1 m surface layer."
+      "At every depth, methane was higher under winter ice than in summer; at 8 m it was 280 versus 88 µmol/L.",
+      "In summer, methane rose from 12 µmol/L at 1 m to 18 at 4 m before reaching 88 µmol/L at 8 m.",
+      "Under winter ice, the 1 m layer held the least methane, 38 µmol/L, over triple the summer surface level.",
+      "In both seasons, methane peaked at the 8 m sediment interface rather than at the 1 m surface layer."
     ],
     [
       "<div style=\"background:#f8fafc;border:1px solid #cbd5e1;border-radius:8px;padding:12px;margin:8px 0;font-family:sans-serif\">\n        <div style=\"font-weight:700;font-size:13px;color:#1e293b;margin-bottom:6px;text-align:center\">Oyster Larval Shell Calcification Rate by pH and Seagrass Presence</div>\n        <svg viewBox=\"0 0 420 165\" style=\"width:100%;max-width:440px;display:block;margin:0 auto\">\n          <line x1=\"50\" y1=\"20\" x2=\"50\" y2=\"125\" stroke=\"#64748b\" stroke-width=\"1.5\"/>\n          <line x1=\"50\" y1=\"125\" x2=\"395\" y2=\"125\" stroke=\"#64748b\" stroke-width=\"1.5\"/>\n          <text x=\"42\" y=\"128\" font-size=\"10\" fill=\"#475569\" text-anchor=\"end\">0</text>\n          <text x=\"42\" y=\"75\" font-size=\"10\" fill=\"#475569\" text-anchor=\"end\">15</text>\n          <text x=\"42\" y=\"23\" font-size=\"10\" fill=\"#475569\" text-anchor=\"end\">30</text>\n          <line x1=\"50\" y1=\"75\" x2=\"395\" y2=\"75\" stroke=\"#e2e8f0\" stroke-dasharray=\"3,3\"/>\n          <rect x=\"85\" y=\"34\" width=\"36\" height=\"91\" fill=\"#10b981\" rx=\"2\"/><text x=\"103\" y=\"29\" font-size=\"9\" fill=\"#0f172a\" text-anchor=\"middle\" font-weight=\"bold\">26.0</text>\n          <rect x=\"126\" y=\"39\" width=\"36\" height=\"86\" fill=\"#64748b\" rx=\"2\"/><text x=\"144\" y=\"34\" font-size=\"9\" fill=\"#0f172a\" text-anchor=\"middle\">24.5</text>\n          <text x=\"124\" y=\"140\" font-size=\"10\" fill=\"#334155\" text-anchor=\"middle\" font-weight=\"600\">Ambient Seawater (pH 8.1)</text>\n          <rect x=\"245\" y=\"48\" width=\"36\" height=\"77\" fill=\"#10b981\" rx=\"2\"/><text x=\"263\" y=\"43\" font-size=\"9\" fill=\"#0f172a\" text-anchor=\"middle\" font-weight=\"bold\">22.1</text>\n          <rect x=\"286\" y=\"86\" width=\"36\" height=\"39\" fill=\"#64748b\" rx=\"2\"/><text x=\"304\" y=\"81\" font-size=\"9\" fill=\"#0f172a\" text-anchor=\"middle\">11.2</text>\n          <text x=\"284\" y=\"140\" font-size=\"10\" fill=\"#334155\" text-anchor=\"middle\" font-weight=\"600\">Acidified Seawater (pH 7.6)</text>\n          <rect x=\"95\" y=\"150\" width=\"10\" height=\"10\" fill=\"#10b981\"/><text x=\"109\" y=\"159\" font-size=\"10\" fill=\"#334155\">Co-cultured with Eelgrass (µm/day)</text>\n          <rect x=\"255\" y=\"150\" width=\"10\" height=\"10\" fill=\"#64748b\"/><text x=\"269\" y=\"159\" font-size=\"10\" fill=\"#334155\">Bare Sediment Tank (µm/day)</text>\n        </svg>\n      </div><i>Marine ecologists propose that restoring coastal eelgrass (Zostera marina) meadows near commercial shellfish hatcheries can serve as a local 'chemical refuge' against ocean acidification, because photosynthesizing eelgrass blades draw down dissolved carbon dioxide during daylight hours and buffer the surrounding water's pH.</i><br><br>Which comparison from the graph best supports the ecologists' proposal?",
-      "Under acidified pH 7.6 conditions, oyster larvae co-cultured with eelgrass calcified at 22.1 µm/day, nearly double the 11.2 µm/day rate in bare sediment tanks.",
-      "In ambient pH 8.1 seawater, oyster larvae in bare sediment tanks achieved a shell calcification rate of 24.5 µm/day, compared with 26.0 µm/day with eelgrass.",
-      "Lowering seawater pH from 8.1 to 7.6 reduced the shell calcification rate of oyster larvae in both eelgrass tanks and bare sediment tanks.",
-      "Oyster larvae raised in ambient pH 8.1 seawater with eelgrass exhibited the highest overall calcification rate in the experiment at 26.0 µm/day."
+      "At pH 7.6, larvae with eelgrass calcified at 22.1 µm/day, nearly double the 11.2 in bare tanks.",
+      "At pH 8.1, larvae in bare sediment tanks calcified at 24.5 µm/day, against 26.0 µm/day with eelgrass.",
+      "Lowering the pH from 8.1 to 7.6 reduced calcification in both the eelgrass tanks and the bare tanks.",
+      "Larvae at pH 8.1 with eelgrass calcified fastest of all, at 26.0 µm/day."
     ],
     [
       "<i>Neuroscientists hypothesize that rapid eye movement (REM) sleep plays a critical role in emotional regulation by reprocessing distressing memories while the brain's production of stress-related norepinephrine is suppressed.</i><br><br>Which finding, if true, would most directly support the neuroscientists' hypothesis?",
-      "REM-deprived participants showed much higher amygdala reactivity to negative images the next day.",
-      "Individuals who experienced longer periods of deep non-REM sleep reported feeling more physically rested in the morning.",
-      "Brain scans revealed that norepinephrine levels fluctuate throughout waking hours depending on a person's physical activity.",
-      "Subjects awakened during REM sleep recalled the narrative details of their dreams more vividly than those awakened during non-REM sleep."
+      "REM-deprived participants showed much greater amygdala reactivity to negative images the next day.",
+      "People who had longer deep non-REM sleep reported feeling more physically rested in the morning.",
+      "Norepinephrine levels rise and fall during waking hours depending on a person's physical activity.",
+      "People woken from REM sleep recalled dream details more vividly than those woken from non-REM sleep."
     ],
     [
       "<i>Economists argue that implementing congestion pricing in metropolitan centers not only reduces vehicular traffic volume during peak hours but also shifts commuter preferences toward public transit systems over the long term.</i><br><br>Which finding from a study of a city that introduced congestion pricing five years ago would best support the economists' claim?",
       "Subway ridership rose 28% while peak downtown car traffic stayed 22% lower.",
-      "Municipal revenue generated from the congestion tolls was primarily allocated toward repaving residential streets and expanding bike lanes in suburban neighborhoods outside the toll zone.",
-      "Commercial delivery companies operating within the city adjusted their logistics schedules to conduct the vast majority of their freight transport between midnight and five in the morning.",
-      "Retail businesses located inside the congestion zone reported a temporary decline in foot traffic during the first two months following the initial implementation of the toll."
+      "Toll revenue went mainly to repaving streets and adding bike lanes in suburbs outside the zone.",
+      "Delivery companies shifted most of their freight trips to the hours between midnight and 5 a.m.",
+      "Shops inside the zone saw foot traffic dip for the first two months after the toll began."
     ],
     [
       "<i>Marine biologists studying coral reefs in the Indo-Pacific propose that the presence of damselfish, which aggressively defend their algal garden territories from larger herbivorous fish, inadvertently protects fragile branching corals from being damaged by parrotfish grazing.</i><br><br>Which observation, if true, would most directly support the marine biologists' proposal?",
-      "Branching corals inside damselfish territories have far fewer parrotfish bite scars and higher survival rates.",
-      "Parrotfish populations tend to be significantly denser in reef zones that have experienced recent thermal bleaching events and subsequent increases in turf algae coverage.",
-      "Damselfish spend more metabolic energy chasing away intruding fish of their own species than they do defending their territories against smaller invertebrate grazers.",
-      "Reefs with a high diversity of branching coral species generally support a wider variety of nocturnal predators than reefs dominated by massive boulder corals."
+      "Branching corals in damselfish territories show fewer bite scars and survive better.",
+      "Parrotfish are denser in reef zones with recent bleaching and more turf algae.",
+      "Damselfish spend more energy chasing their own species than invertebrate grazers.",
+      "Reefs rich in branching corals support more nocturnal predators than boulder-coral reefs do."
     ],
     [
       "<i>A literary critic claims that in Edith Wharton's 1920 novel 'The Age of Innocence,' the protagonist Newland Archer is portrayed as someone who intellectually critiques the rigid social conventions of Old New York while remaining psychologically incapable of breaking free from them.</i><br><br>Which quotation from a scholarly analysis of the novel most effectively illustrates the critic's claim?",
       "\"Archer privately mocks his peers' obsession with propriety, yet he sacrifices his love for Ellen to preserve his status.\"",
-      "\"Wharton's meticulous descriptions of opera houses, drawing rooms, and formal dinners serve to reconstruct the opulent material culture of late nineteenth-century Manhattan.\"",
-      "\"Ellen Olenska's return from Europe introduces cosmopolitan ideas that immediately alienate the conservative matriarchs who govern the social calendar of New York's elite families.\"",
-      "\"Throughout the narrative, Archer's legal career is depicted as a gentlemanly pursuit that demands very little actual labor compared to the commercial enterprises of the rising industrial class.\""
+      "\"Wharton's detailed scenes of opera houses and formal dinners reconstruct the material culture of late nineteenth-century Manhattan.\"",
+      "\"Ellen Olenska's return from Europe brings cosmopolitan ideas that alienate the matriarchs who govern New York's social calendar.\"",
+      "\"Archer's legal career is shown as a gentlemanly pursuit that demands little real work compared with commerce.\""
     ],
     [
       "<i>Archaeologists studying the collapse of the Classic Maya civilization in the ninth century CE contend that prolonged severe droughts, rather than foreign military invasions alone, were the primary driver of the abandonment of major lowland cities.</i><br><br>Which evidence from sediment cores taken from lakes near former Maya cities would most directly strengthen the archaeologists' contention?",
-      "Ninth-century sediment layers show a 50% rainfall drop right when monument building stopped.",
-      "Pollen grains preserved in seventh-century sediment layers show that maize, beans, and squash were cultivated extensively across the surrounding deforested valleys for generations.",
-      "Charcoal deposits found in lake beds near highland settlements suggest that localized forest fires occurred periodically throughout the early Preclassic agricultural period.",
-      "Chemical analysis of clay ceramic artifacts recovered from the lake shorelines reveals that trade networks with central Mexican cities persisted well into the tenth century."
+      "Ninth-century sediment layers show a 50% rainfall drop just as monument building stopped.",
+      "Seventh-century pollen shows maize, beans, and squash grown widely across cleared valleys for generations.",
+      "Charcoal in lake beds near highland towns shows periodic forest fires in the Preclassic period.",
+      "Clay ceramics from the shorelines show that trade with central Mexican cities lasted into the tenth century."
     ],
     [
       "<i>Agronomists claim that intercropping—planting leguminous cover crops like clover alongside primary cereal crops such as wheat—can maintain high grain yields while substantially reducing the need for synthetic nitrogen fertilizers.</i><br><br>Which data from a three-year agricultural trial would most directly support the agronomists' claim?",
-      "Unfertilized wheat intercropped with clover yielded just as much grain as fertilized monoculture wheat.",
-      "Clover plants grown in isolated greenhouse pots fixed atmospheric nitrogen at a faster rate than wild pasture grasses.",
-      "Monoculture wheat fields treated with double the recommended amount of synthetic fertilizer suffered from lodging.",
-      "Farmers who rotated wheat and soybeans in alternating years reported lower annual spending on chemical herbicides."
+      "Unfertilized wheat grown with clover yielded as much grain as fertilized monoculture wheat.",
+      "Clover in isolated greenhouse pots fixed atmospheric nitrogen faster than wild pasture grasses did.",
+      "Monoculture wheat given double the recommended fertilizer suffered from lodging.",
+      "Farmers who rotated wheat and soybeans reported lower yearly spending on chemical herbicides."
     ],
     [
       "<i>Psychologists investigating the 'illusion of explanatory depth' argue that people consistently overestimate how well they understand complex mechanical devices until they are explicitly asked to write down a step-by-step explanation of how those devices function.</i><br><br>Which experimental result would most directly support the psychologists' argument?",
       "People rated their understanding of locks much lower after trying to draw how one works.",
-      "Professional locksmiths and mechanical engineers were able to describe the internal function of a zipper much more accurately than participants without technical training.",
-      "Subjects who read an illustrated manual explaining how a sewing machine operates scored higher on a subsequent comprehension quiz than subjects who only saw a photograph.",
-      "Individuals who expressed high confidence in their general historical trivia knowledge were equally confident when estimating their ability to learn a foreign language."
+      "Locksmiths and engineers described how a zipper works more accurately than untrained participants did.",
+      "Readers of an illustrated sewing-machine manual scored higher on a quiz than people shown only a photograph.",
+      "People confident in their history trivia were equally confident about their ability to learn a foreign language."
     ],
     [
       "<i>Paleontologists have long debated whether the Tyrannosaurus rex was strictly an active apex predator or purely an opportunistic scavenger. Recently, a team of researchers argued that fossil evidence definitively proves T. rex engaged in active predation on living dinosaurs.</i><br><br>Which fossil discovery, if true, would provide the most direct evidence for the researchers' argument?",
-      "An Edmontosaurus tail bone with a T. rex tooth mark surrounded by healed, regrown bone.",
-      "Multiple shed T. rex teeth with serrated edges found embedded among the scattered skeletal remains of a Triceratops that died in a prehistoric floodplain.",
-      "Cranial endocasts of T. rex skulls indicating that the dinosaur possessed exceptionally large olfactory bulbs capable of detecting rotting carrion from several miles away.",
-      "Biomechanical computer models of T. rex leg bones that the adult animal could not run faster than twenty miles per hour without risking severe fractures."
+      "An Edmontosaurus tail bone with a T. rex tooth mark surrounded by healed bone.",
+      "Shed T. rex teeth found among the scattered bones of a Triceratops that died on an ancient floodplain.",
+      "Skull casts showing that T. rex had large olfactory bulbs able to detect carrion from miles away.",
+      "Leg-bone models showing that an adult T. rex could not safely run faster than twenty miles per hour."
     ],
     [
       "<i>Historians of technology suggest that the widespread adoption of the mechanical clock in fourteenth-century European towns fundamentally altered urban labor by shifting the measurement of work from task-oriented seasonal rhythms to fixed, standardized hours.</i><br><br>Which historical document from late fourteenth-century guild archives would best support the historians' suggestion?",
-      "A city law requiring weavers to start and end shifts at the strike of the town clock of daylight.",
-      "A diary entry by a rural monastery abbot complaining that novices frequently overslept during the winter months and missed morning prayers.",
-      "A contract between a cathedral chapter and an Italian blacksmith detailing the price of iron gears required to repair the church's astronomical clock.",
-      "A royal decree granting traveling merchants the right to hold open-air markets on the first Saturday of every month between spring and autumn."
+      "A city law requiring weavers to start and end shifts at the strike of the town clock.",
+      "A diary entry by an abbot complaining that novices overslept and missed morning prayers in winter.",
+      "A contract pricing the iron gears a blacksmith would make to repair a cathedral's astronomical clock.",
+      "A royal decree letting traveling merchants hold open-air markets on the first Saturday of each month."
     ],
     [
       "<i>Astrophysicists studying fast radio bursts (FRBs)—millisecond-long flashes of radio waves from distant galaxies—hypothesize that most FRBs originate from magnetars, which are young, highly magnetized neutron stars formed in the aftermath of core-collapse supernovae.</i><br><br>Which astronomical observation would most directly weaken the astrophysicists' hypothesis?",
-      "Repeating FRBs are traced to an ancient galaxy where star formation and supernovae ended billions of years ago.",
-      "Telescopes detect a powerful FRB accompanied by a burst of X-rays coming from a known magnetar located within our own Milky Way galaxy.",
-      "Statistical models indicate that the magnetic fields of magnetars decay rapidly within ten thousand years of their initial formation in supernova remnants.",
-      "Radio interferometers reveal that FRB signals become dispersed as they travel through ionized intergalactic gas clouds on their way to Earth."
+      "Repeating FRBs come from an old galaxy whose supernovae ended billions of years ago.",
+      "A strong FRB is detected together with an X-ray burst from a known Milky Way magnetar.",
+      "Models show that magnetars' magnetic fields decay within ten thousand years of formation.",
+      "FRB signals are dispersed by ionized intergalactic gas on their way to Earth."
     ],
     [
       "<table style=\"margin:8px 0;border-collapse:collapse;width:100%\"><tr><th style=\"text-align:left;padding:4px\">Forest Type</th><th style=\"text-align:left;padding:4px\">Above-Ground Carbon (t/ha)</th><th style=\"text-align:left;padding:4px\">Soil Carbon (t/ha)</th></tr><tr><td style=\"padding:4px\">Tropical Rainforest</td><td>185</td><td>95</td></tr><tr><td style=\"padding:4px\">Temperate Deciduous</td><td>120</td><td>135</td></tr><tr><td style=\"padding:4px\">Boreal Coniferous</td><td>65</td><td>340</td></tr></table><i>Ecologists emphasize that conservation policies focusing solely on visible tree biomass overlook the most critical carbon reservoirs in high-latitude ecosystems.</i><br><br>Which data from the table most effectively support the ecologists' point?",
-      "Boreal forests hold only 65 t/ha of carbon above ground but store 340 t/ha in their soil.",
-      "Tropical rainforests store 185 tons per hectare of above-ground carbon, which is the highest of the three forest types.",
-      "Temperate deciduous forests have a relatively balanced distribution of carbon, with 120 t/ha above ground and 135 t/ha in soil.",
-      "Across all three forest types listed in the study, the lowest recorded soil carbon is 95 t/ha in tropical rainforests."
+      "Boreal forests store only 65 t/ha of carbon above ground but 340 t/ha in their soil.",
+      "Tropical rainforests hold 185 t/ha of carbon above ground, the most of the three forest types.",
+      "Temperate deciduous forests split their carbon fairly evenly: 120 t/ha above ground and 135 t/ha in soil.",
+      "The lowest soil carbon of the three forest types is 95 t/ha, found in tropical rainforests."
     ],
     [
       "<table style=\"margin:8px 0;border-collapse:collapse;width:100%\"><tr><th style=\"text-align:left;padding:4px\">Battery Chemistry</th><th style=\"text-align:left;padding:4px\">Energy Density (Wh/kg)</th><th style=\"text-align:left;padding:4px\">Cycle Life</th><th style=\"text-align:left;padding:4px\">Cobalt Content (%)</th></tr><tr><td style=\"padding:4px\">NMC-811</td><td>265</td><td>1,200</td><td>9%</td></tr><tr><td style=\"padding:4px\">LFP (Lithium Iron)</td><td>160</td><td>3,800</td><td>0%</td></tr><tr><td style=\"padding:4px\">NCA</td><td>250</td><td>1,000</td><td>14%</td></tr></table><i>An automotive engineer argues that for stationary grid storage—where battery weight is irrelevant but longevity and ethical mineral sourcing without cobalt are paramount—LFP chemistry is superior to NMC-811 and NCA.</i><br><br>Which choice best uses data from the table to support the engineer's argument?",
-      "LFP lasts for 3,800 cycles and uses 0% cobalt, outperforming both NMC-811 and NCA.",
-      "NMC-811 provides the highest energy density at 265 Wh/kg while reducing cobalt content to 9%, compared to 14% cobalt in standard NCA batteries.",
-      "NCA batteries achieve an energy density of 250 Wh/kg, which is substantially higher than the 160 Wh/kg achieved by heavier LFP batteries.",
-      "Both NMC-811 and NCA chemistries offer at least 1,000 charge cycles and energy densities exceeding 240 Wh/kg in laboratory testing."
+      "LFP lasts 3,800 cycles with 0% cobalt, beating both NMC-811 and NCA on both.",
+      "NMC-811 has the highest energy density, 265 Wh/kg, and less cobalt (9%) than NCA (14%).",
+      "NCA reaches 250 Wh/kg, well above the 160 Wh/kg of the heavier LFP batteries.",
+      "NMC-811 and NCA both offer at least 1,000 cycles and energy densities above 240 Wh/kg."
     ],
     [
       "<table style=\"margin:8px 0;border-collapse:collapse;width:100%\"><tr><th style=\"text-align:left;padding:4px\">Pollination Method</th><th style=\"text-align:left;padding:4px\">Fruit Set Rate (%)</th><th style=\"text-align:left;padding:4px\">Avg. Berry Weight (g)</th></tr><tr><td style=\"padding:4px\">Wind Only (Netted)</td><td>32%</td><td>1.1</td></tr><tr><td style=\"padding:4px\">Honeybees Only</td><td>58%</td><td>1.6</td></tr><tr><td style=\"padding:4px\">Wild Bumblebees + Honeybees</td><td>84%</td><td>2.3</td></tr></table><i>Agricultural researchers studying blueberry orchards conclude that relying exclusively on managed honeybee hives is insufficient to maximize both yield and fruit quality.</i><br><br>Which data from the table best support the researchers' conclusion?",
-      "Adding wild bumblebees to honeybees raised fruit set from 58% to 84% and berry weight from 1.6g to 2.3g.",
-      "Introducing managed honeybees increased the fruit set rate from 32% in wind-only netted plots to 58% and raised average berry weight from 1.1 grams to 1.6 grams.",
-      "Plots restricted to wind pollination still managed to produce a 32% fruit set rate with berries averaging 1.1 grams in weight across the season.",
-      "The average berry weight in honeybee-pollinated plots was 0.5 grams heavier than the average berry weight recorded in netted wind-pollinated plots."
+      "Adding wild bumblebees to honeybees raised fruit set from 58% to 84% and berry weight from 1.6 g to 2.3 g.",
+      "Adding managed honeybees raised fruit set from 32% to 58% and berry weight from 1.1 g to 1.6 g.",
+      "Wind-only netted plots still reached a 32% fruit set, with berries averaging 1.1 g.",
+      "Berries from honeybee-pollinated plots averaged 0.5 g heavier than berries from wind-only plots."
     ],
     [
       "<table style=\"margin:8px 0;border-collapse:collapse;width:100%\"><tr><th style=\"text-align:left;padding:4px\">City</th><th style=\"text-align:left;padding:4px\">Green Space (%)</th><th style=\"text-align:left;padding:4px\">Summer Surface Temp Diff. (°C)</th></tr><tr><td style=\"padding:4px\">Metropolis A</td><td>11%</td><td>+6.4°C</td></tr><tr><td style=\"padding:4px\">Metropolis B</td><td>24%</td><td>+3.8°C</td></tr><tr><td style=\"padding:4px\">Metropolis C</td><td>39%</td><td>+1.5°C</td></tr></table><i>Urban climatologists measured the difference between downtown surface temperatures and surrounding rural temperatures across three cities, concluding that expanding urban tree canopies and parks directly mitigates the urban heat island effect.</i><br><br>Which observation from the table best supports the climatologists' conclusion?",
-      "As green space rises from 11% in Metropolis A to 39% in Metropolis C, the heat difference drops from +6.4°C to +1.5°C.",
-      "All three metropolitan areas experienced downtown summer surface temperatures that were warmer than their surrounding rural areas.",
-      "Metropolis B has more than double the percentage of green space of Metropolis A, at 24% and 11% respectively.",
-      "The smallest summer surface temperature difference recorded in the study was +1.5°C in Metropolis C."
+      "From 11% green space in Metropolis A to 39% in C, the heat difference fell from +6.4°C to +1.5°C.",
+      "In all three cities, downtown summer surface temperatures were warmer than those of surrounding rural areas.",
+      "Metropolis B has more than double the green space of Metropolis A, 24% versus 11%.",
+      "The smallest summer temperature difference in the study was +1.5°C, found in Metropolis C."
     ],
     [
       "<table style=\"margin:8px 0;border-collapse:collapse;width:100%\"><tr><th style=\"text-align:left;padding:4px\">Treatment Group</th><th style=\"text-align:left;padding:4px\">Initial LDL (mg/dL)</th><th style=\"text-align:left;padding:4px\">12-Week LDL (mg/dL)</th></tr><tr><td style=\"padding:4px\">Placebo</td><td>162</td><td>159</td></tr><tr><td style=\"padding:4px\">Drug X (10 mg)</td><td>165</td><td>118</td></tr><tr><td style=\"padding:4px\">Drug X (20 mg)</td><td>164</td><td>116</td></tr></table><i>Cardiologists evaluating clinical trial data for Drug X noted that while the medication effectively lowers LDL cholesterol, doubling the dosage from 10 mg to 20 mg provides negligible additional benefit.</i><br><br>Which data from the table best support the cardiologists' assessment?",
-      "12-week LDL was 118 mg/dL for the 10 mg dose and 116 mg/dL for the 20 mg dose.",
-      "Patients in the placebo group began the clinical trial with an initial average LDL of 162 mg/dL and ended after 12 weeks with an average of 159 mg/dL.",
-      "Both the 10 mg and 20 mg treatment groups started the clinical trial with baseline average LDL cholesterol levels above 160 mg/dL.",
-      "The 20 mg dose of Drug X reduced LDL cholesterol by 48 mg/dL over the 12-week period, compared to a 3 mg/dL reduction in the placebo group."
+      "12-week LDL was 118 mg/dL on the 10 mg dose and 116 mg/dL on the 20 mg dose.",
+      "The placebo group began the trial at 162 mg/dL and ended 12 weeks later at 159 mg/dL.",
+      "Both Drug X groups began the trial with average LDL levels above 160 mg/dL.",
+      "The 20 mg dose lowered LDL by 48 mg/dL over 12 weeks, against 3 mg/dL for placebo."
     ],
     [
       "<i>Botanists studying the Venus flytrap (Dionaea muscipula) note that snapping its trap shut requires considerable metabolic energy. To avoid wasting energy on non-nutritious triggers like raindrops, the plant's trap only closes when sensory hairs are stimulated twice within twenty seconds, and only begins secreting digestive enzymes after five additional stimulations.</i><br><br>Which experimental finding would most directly support the botanists' explanation of the five-stimulation requirement?",
-      "Traps triggered twice by a nylon bristle closed but reopened later without secreting digestive fluids.",
-      "Traps that were mechanically prevented from closing when live beetles crawled across their sensory hairs produced no enzymes.",
-      "Venus flytraps grown in nitrogen-rich soil produced fewer traps relative to ordinary flat photosynthetic leaves.",
-      "A single electrical impulse applied directly to the midrib of a Venus flytrap leaf caused the lobes to snap shut."
+      "Traps triggered twice with a nylon bristle closed but reopened without releasing digestive fluids.",
+      "Traps held open while live beetles crawled over the hairs produced no enzymes.",
+      "Plants in nitrogen-rich soil grew fewer traps than ordinary flat leaves.",
+      "A single electrical pulse applied to the midrib made the lobes snap shut."
     ],
     [
       "<i>Sociologists studying remote work trends argue that while working from home strengthens communication among close teammates, it weakens 'weak ties'—casual, unplanned interactions with colleagues in other departments that often spark cross-disciplinary innovation.</i><br><br>Which finding from an analysis of corporate communication logs before and after a company transitioned to full-time remote work would best support the sociologists' claim?",
-      "Messages within project teams rose 18%, while messages between different departments fell 42%.",
-      "Employees reported saving an average of seventy minutes per day previously spent commuting.",
-      "Software engineers submitted 12 percent more lines of code per week during the first six months of remote work than they had in the office.",
-      "Managers scheduled more formal weekly status meetings via video conference to monitor project milestones across their respective departments."
+      "Messages within project teams rose 18%, while messages between departments fell 42%.",
+      "Employees reported saving an average of seventy minutes a day that they once spent commuting.",
+      "Engineers submitted 12% more lines of code per week in the first six months of remote work.",
+      "Managers scheduled more formal weekly video meetings to monitor milestones in their departments."
     ],
     [
       "<i>In a study of avian brood parasitism, biologists hypothesized that reed warblers learn to recognize and eject invasive cuckoo eggs not solely through innate instinct, but by observing neighboring warblers mobbing adult cuckoos near their nests.</i><br><br>Which experimental result would most strongly support the biologists' hypothesis?",
-      "First-time nesters that saw a neighbor mob a cuckoo rejected foreign eggs four times more often than others.",
-      "Older reed warblers that had nested in three previous seasons rejected foreign eggs at a higher rate than first-time breeders of cuckoo presence.",
-      "Cuckoo chicks that hatched successfully in reed warbler nests grew faster than the host's own chicks and evicted the warbler eggs within forty-eight hours.",
-      "Reed warblers nesting in dense reed beds with poor visibility toward neighboring territories laid clutches of the same average size as warblers in open habitats."
+      "First-time nesters that saw a neighbor mob a cuckoo rejected foreign eggs four times as often as others.",
+      "Older warblers with three prior nesting seasons rejected foreign eggs more often than first-time breeders did.",
+      "Cuckoo chicks grew faster than the host's own chicks and evicted warbler eggs within forty-eight hours.",
+      "Warblers nesting in dense reed beds laid clutches as large as those of warblers in open habitat."
     ],
     [
       "<i>In her poetry, Emily Dickinson frequently uses unconventional punctuation—most notably the em dash—not merely as a grammatical pause, but to visually and rhythmically represent fractured thought, hesitation, and the limits of language in confronting mortality.</i><br><br>Which quotation from a literary scholar's essay best illustrates this interpretation of Dickinson's style?",
       "\"In 'I heard a Fly buzz,' the dashes create jagged silences that mirror the sputtering of consciousness.\"",
-      "\"When Dickinson's first posthumous volume was published in 1890, editors removed her dashes and altered her capitalization to conform to nineteenth-century printing standards.\"",
-      "\"Many of Dickinson's shortest lyrics adopt the common meter of Protestant hymns, alternating between lines of eight and six syllables with a steady rhythmic pulse.\"",
-      "\"Dickinson composed nearly eighteen hundred poems in relative seclusion in Amherst, sewing the manuscript pages together into small hand-bound booklets called fascicles.\""
+      "\"When Dickinson's first posthumous volume appeared in 1890, editors removed her dashes and altered her capitalization to fit printing standards.\"",
+      "\"Many of Dickinson's shortest lyrics use common meter, alternating eight- and six-syllable lines with a steady rhythmic pulse.\"",
+      "\"Dickinson wrote nearly eighteen hundred poems in seclusion, sewing the pages into small booklets called fascicles.\""
     ],
     [
       "<i>Geologists investigating the Permian-Triassic mass extinction (252 million years ago) propose that massive volcanic eruptions in the Siberian Traps triggered runaway global warming by igniting vast underground coal beds, releasing catastrophic quantities of greenhouse gases.</i><br><br>Which geological discovery in rock layers dating to the exact boundary of the extinction would provide the strongest direct evidence for this mechanism?",
-      "Charred coal ash spheres appear globally in extinction-boundary sediments alongside a spike in light carbon isotopes.",
-      "Extensive basalt lava flows covering millions of square kilometers across northern Russia that cooled over a period of several hundred thousand years.",
-      "Fossilized impressions of cold-adapted glossopteris ferns disappearing from southern hemisphere rock strata at the end of the Permian period.",
-      "Elevated concentrations of iridium and shocked quartz crystals in clay layers, which are typically associated with extraterrestrial asteroid impacts."
+      "Charred coal ash spheres appear worldwide in boundary sediments alongside a spike in light carbon isotopes.",
+      "Basalt lava flows cover millions of square kilometers of northern Russia, cooled over several hundred thousand years.",
+      "Cold-adapted glossopteris ferns vanish from southern hemisphere rocks at the end of the Permian.",
+      "Iridium and shocked quartz in clay layers point to an extraterrestrial asteroid impact."
     ],
     [
       "<i>Linguists studying the acquisition of American Sign Language (ASL) argue that human infants possess an innate sensitivity to the rhythmic and structural patterns of language, regardless of whether that language is spoken or visual-manual.</i><br><br>Which observation of six-month-old hearing infants who have never been exposed to sign language would best support the linguists' argument?",
-      "The infants gaze much longer at videos of fluent ASL signing than at equally complex pantomime gestures.",
-      "When deaf infants are raised by fluent ASL-signing parents, they begin 'babbling' with their hands at six months.",
-      "Adult learners of ASL show activation in the left hemisphere's Broca's area during functional MRI comprehension tasks.",
-      "Hearing infants can distinguish between phonetic contrasts in foreign spoken languages that their parents do not speak."
+      "Hearing infants stare longer at fluent ASL signing than at equally complex pantomime.",
+      "Deaf infants raised by signing parents begin babbling with their hands at six months.",
+      "Adult ASL learners show activation in Broca's area during comprehension tasks.",
+      "Hearing infants can tell apart phonetic contrasts in spoken languages they never hear at home."
     ],
     [
       "<i>Art historians have long debated whether the seventeenth-century Dutch painter Johannes Vermeer used a camera obscura—an optical device that projects an inverted image of a scene onto a wall or canvas—to achieve his remarkably accurate perspective and lighting effects.</i><br><br>Which physical characteristic of Vermeer's paintings, if confirmed by technical analysis, would most strongly support the claim that he traced projected images?",
-      "Foreground objects show unfocused circular highlights that match the optical artifacts of uncorrected glass lenses.",
-      "Microscopic pinholes located at the exact geometric vanishing point of the canvas, where a string was attached to chalk out straight perspective lines.",
-      "Underdrawings executed in brown ink that show Vermeer shifted the position of figures several times to improve the narrative balance of the composition.",
-      "The use of ultramarine blue—an expensive pigment ground from lapis lazuli—in the shadowed folds of white linen tablecloths to create a sense of depth."
+      "Foreground objects show unfocused circular highlights like those made by uncorrected glass lenses.",
+      "Tiny pinholes at the canvas's vanishing point show that a string was used to chalk perspective lines.",
+      "Brown-ink underdrawings show that Vermeer moved figures several times to balance the composition.",
+      "Ultramarine, ground from lapis lazuli, appears in the shadowed folds of white linen tablecloths."
     ],
     [
       "<i>Environmental economists studying municipal recycling programs contend that 'pay-as-you-throw' (PAYT) pricing—charging residents per bag of unsorted trash while keeping recycling collection free—is far more effective at reducing landfill waste than public awareness campaigns alone.</i><br><br>Which comparative finding from two demographically similar towns would best support the economists' contention?",
-      "Town A cut landfill waste by 38% after adopting PAYT, while Town B's ad campaign cut waste by only 2%.",
-      "Residents of Town A reported in a telephone survey that they were already familiar with which plastics could be recycled prior to the municipal policy change.",
-      "The municipal government of Town B expanded its curbside collection schedule from biweekly to weekly pickups to accommodate seasonal yard waste.",
-      "In both towns, contamination of recycling bins with non-recyclable glass remained a persistent operational challenge for material recovery facilities."
+      "Town A cut landfill waste 38% after adopting PAYT, while Town B's ad campaign cut it just 2%.",
+      "Town A residents said in a phone survey that they already knew which plastics were recyclable.",
+      "Town B expanded curbside pickup from biweekly to weekly to handle seasonal yard waste.",
+      "In both towns, glass contamination of recycling bins remained a problem for processing facilities."
     ],
     [
       "<i>Evolutionary biologists studying the naked mole-rat note that it is one of the few eusocial mammals, living in colonies where a single queen breeds and non-breeding workers cooperate to dig tunnels and defend the nest. The biologists hypothesize that this social structure evolved in response to the patchy distribution of underground tubers in arid East Africa.</i><br><br>Which finding from a comparative study of African mole-rat species would best support this hypothesis?",
-      "Solitary mole-rat species live in wet areas with even food distribution, while colonial species live in arid zones with scattered tubers.",
-      "Workers in naked mole-rat colonies are closely related genetically because colonies rarely accept dispersing individuals from neighboring tunnel systems.",
-      "When a naked mole-rat queen dies, several high-ranking female workers undergo rapid hormonal changes and compete violently to become the new reproductive female.",
-      "The tubers consumed by naked mole-rats can weigh up to forty kilograms, providing enough caloric energy to sustain a colony for several months."
+      "Solitary species live in wet areas with evenly spread food; colonial species live in arid zones with scattered tubers.",
+      "Workers in naked mole-rat colonies are closely related because colonies rarely accept outsiders from nearby tunnels.",
+      "After a queen dies, several high-ranking females change hormonally and fight violently to replace her.",
+      "Tubers eaten by naked mole-rats can weigh up to forty kilograms, enough to feed a colony for months."
     ],
     [
       "<table style=\"margin:8px 0;border-collapse:collapse;width:100%\"><tr><th style=\"text-align:left;padding:4px\">Glass Type</th><th style=\"text-align:left;padding:4px\">UV Transmission (%)</th><th style=\"text-align:left;padding:4px\">Bird Collisions (per 100 days)</th></tr><tr><td style=\"padding:4px\">Standard Clear Glass</td><td>75%</td><td>44</td></tr><tr><td style=\"padding:4px\">UV-Reflective Patterned</td><td>18%</td><td>6</td></tr><tr><td style=\"padding:4px\">Tinted Dark Glass</td><td>42%</td><td>39</td></tr></table><i>Ornithologists testing architectural glass designs argue that incorporating ultraviolet (UV) patterns—which are invisible to humans but highly visible to birds—can drastically reduce fatal bird-window collisions without obstructing human views.</i><br><br>Which data from the table most directly support the ornithologists' claim?",
-      "UV-patterned glass had only 6 collisions, compared to 44 for clear glass and 39 for tinted glass.",
-      "Standard clear glass allows 75% UV transmission, whereas tinted dark glass reduces UV transmission to 42% during daylight hours.",
-      "Tinted dark glass recorded 39 bird collisions per 100 days, which is 5 fewer collisions than standard clear glass recorded over the same period.",
-      "UV-reflective patterned glass has the lowest UV transmission percentage among the three architectural glass types tested, at 18%."
+      "UV-patterned glass had 6 collisions, against 44 for clear glass and 39 for tinted glass.",
+      "Standard clear glass lets through 75% of UV, while dark tinted glass lets through 42%.",
+      "Dark tinted glass had 39 bird collisions per 100 days, 5 fewer than standard clear glass.",
+      "UV-reflective patterned glass transmits the least UV of the three glass types, at 18%."
     ],
     [
       "<table style=\"margin:8px 0;border-collapse:collapse;width:100%\"><tr><th style=\"text-align:left;padding:4px\">Epoch</th><th style=\"text-align:left;padding:4px\">Avg. Equid Body Mass (kg)</th><th style=\"text-align:left;padding:4px\">Tooth Crown Height (mm)</th></tr><tr><td style=\"padding:4px\">Eocene (50 MYA)</td><td>12</td><td>8</td></tr><tr><td style=\"padding:4px\">Oligocene (30 MYA)</td><td>45</td><td>16</td></tr><tr><td style=\"padding:4px\">Miocene (15 MYA)</td><td>180</td><td>48</td></tr></table><i>Paleontologists tracking the evolution of horses (equids) in North America note that as open, silica-rich grasslands replaced soft-leaved forests during the Miocene epoch, equids evolved high-crowned teeth capable of withstanding abrasive grazing.</i><br><br>Which data from the table best illustrate this evolutionary transition?",
       "Tooth crown height tripled from 16 mm in the Oligocene to 48 mm in the Miocene.",
-      "During the Eocene epoch 50 million years ago, early forest-dwelling equids had an average body mass of 12 kg.",
-      "Average equid body mass increased from 12 kg in the Eocene to 45 kg in the Oligocene epoch.",
-      "Both average body mass and tooth crown height increased across each successive geological epoch in the table."
+      "Forest-dwelling equids of the Eocene averaged 12 kg in body mass 50 million years ago.",
+      "Average equid body mass rose from 12 kg in the Eocene to 45 kg in the Oligocene.",
+      "Both body mass and crown height increased in each successive epoch listed in the table."
     ],
     [
       "<table style=\"margin:8px 0;border-collapse:collapse;width:100%\"><tr><th style=\"text-align:left;padding:4px\">Lighting Condition</th><th style=\"text-align:left;padding:4px\">Melatonin Delay (min)</th><th style=\"text-align:left;padding:4px\">Time to Fall Asleep (min)</th></tr><tr><td style=\"padding:4px\">Dim Red Light (650 nm)</td><td>4</td><td>14</td></tr><tr><td style=\"padding:4px\">Warm White LED</td><td>48</td><td>36</td></tr><tr><td style=\"padding:4px\">Blue-Enriched Screen (460 nm)</td><td>92</td><td>58</td></tr></table><i>Sleep researchers contend that it is specifically the short-wavelength blue light emitted by digital screens, rather than light exposure in general, that severely disrupts human circadian rhythms in the evening.</i><br><br>Which comparison from the table provides the strongest evidence for the researchers' contention?",
-      "Blue screens delayed melatonin by 92 minutes and sleep by 58 minutes, versus 4 and 14 minutes for red light.",
-      "Participants exposed to warm white LED lighting took an average of 36 minutes to fall asleep after experiencing a 48-minute melatonin onset delay.",
-      "three experimental lighting conditions, a longer delay in melatonin onset consistently corresponded with a longer time required to fall asleep.",
-      "Warm white LED light delayed evening melatonin onset by 44 minutes more than dim red light did in the sleep laboratory."
+      "Blue screens delayed melatonin by 92 minutes and sleep by 58; red light, by 4 and 14.",
+      "Warm white LED light delayed melatonin by 48 minutes, and falling asleep took 36 minutes.",
+      "Across the three conditions, longer melatonin delays went with longer times to fall asleep.",
+      "Warm white LED light delayed melatonin onset 44 minutes more than dim red light did."
     ],
     [
       "<i>Historians studying the Roman Empire's trade with India in the first century CE have debated whether Roman gold and silver coins were used by Indian merchants merely as raw bullion to be melted down, or whether they circulated as recognized currency within local Indian economies.</i><br><br>Which archaeological discovery in southern India would most strongly support the view that Roman coins circulated as local currency?",
-      "Worn Roman coins stamped with local Indian guild marks to certify their marketplace value.",
-      "Roman amphora shards containing dried residue of Mediterranean olive oil and wine found at the ancient port of Muziris.",
-      "Locally minted Indian copper coins that imitate the profile portrait of the Roman Emperor Augustus on one side.",
-      "Writings by the Roman author Pliny the Elder complaining that millions of sesterces flowed out of Rome each year to purchase Indian black pepper."
+      "Worn Roman coins stamped with local guild marks certifying their marketplace value.",
+      "Roman amphora shards with traces of olive oil and wine at the port of Muziris.",
+      "Indian copper coins that copy the portrait of the Emperor Augustus on one side.",
+      "Pliny the Elder's complaint that millions of sesterces flowed to India each year to buy pepper."
     ],
     [
       "<i>Biochemists investigating extremophile bacteria in Yellowstone's hot springs hypothesized that the heat-stability of the bacteria's enzymes is due to a high density of ionic 'salt bridges' between charged amino acids, which prevent the protein chains from unfolding at boiling temperatures.</i><br><br>Which laboratory experiment would provide the most direct test of the biochemists' hypothesis?",
-      "Disrupting the salt bridges via mutation and testing if the enzymes unfold at lower temperatures.",
-      "Culturing the Yellowstone bacteria in water cooled to room temperature to observe whether their rate of cellular division slows down.",
-      "Comparing the total genome length of the hot-spring bacteria to that of closely related soil bacteria living in temperate climates.",
-      "Extracting lipids from the bacteria's cell membranes to determine how they maintain structural fluidity under high hydrostatic pressure."
+      "Mutating the enzymes to disrupt the salt bridges, then testing whether they unfold at lower temperatures.",
+      "Culturing the bacteria in room-temperature water to see whether their cell division slows down.",
+      "Comparing the genome length of the hot-spring bacteria with that of related soil bacteria.",
+      "Extracting membrane lipids to see how fluidity is kept under high hydrostatic pressure."
     ],
     [
       "<i>In a critique of F. Scott Fitzgerald's 'The Great Gatsby,' a scholar argues that the natural world in the novel is never depicted as an untouched pastoral refuge; instead, it is consistently shown as subordinated to and corrupted by modern industrial wealth.</i><br><br>Which quotation from the novel best illustrates the scholar's argument?",
@@ -1474,283 +1474,283 @@ var RQ = [
     ],
     [
       "<i>Cognitive scientists studying bilingualism propose that constantly managing two active language systems enhances the brain's 'executive control' network, which governs non-verbal tasks requiring attention switching and the inhibition of distracting stimuli.</i><br><br>Which finding from a study comparing lifelong bilingual adults and monolingual adults matched for age and education would best support this proposal?",
-      "Bilinguals made fewer errors on a visual sorting task where the sorting rules changed unexpectedly.",
-      "Bilingual adults were able to learn the vocabulary of a third, unfamiliar language more rapidly than monolinguals.",
-      "Monolingual participants scored slightly higher than bilingual participants on a timed test of synonyms in their native language.",
-      "Brain imaging showed that when bilingual individuals spoke their second language, regions of the temporal lobe were active."
+      "Bilinguals made fewer errors on a sorting task whose rules changed without warning.",
+      "Bilinguals learned the vocabulary of a new third language faster than monolinguals did.",
+      "Monolinguals scored slightly higher than bilinguals on a timed synonym test in their native language.",
+      "Brain imaging showed temporal-lobe activity when bilinguals spoke their second language."
     ],
     [
       "<i>Ecologists studying wolf reintroduction in western North America suggested that the mere 'landscape of fear' created by the presence of wolves—causing elk to avoid open river valleys where they are vulnerable to ambush—was sufficient to allow streamside aspen trees to recover, even before wolf predation significantly reduced total elk numbers.</i><br><br>Which field observation would most directly challenge the ecologists' 'landscape of fear' explanation?",
-      "Fenced aspens in open valleys grew rapidly, while unfenced aspens nearby were still heavily eaten by elk despite wolf patrols.",
-      "Aerial surveys conducted ten years after wolf reintroduction showed that the overall elk herd population had stabilized at sixty percent of its pre-wolf peak.",
-      "GPS collars on wolves revealed that packs spent the majority of their winter hunting hours traveling along frozen river corridors.",
-      "Beaver colonies increased in number along streams where willow and aspen stands had reached a height of at least three meters."
+      "Fenced aspens in open valleys thrived, but unfenced ones nearby were still heavily browsed despite wolf patrols.",
+      "Aerial surveys ten years after reintroduction showed that the elk herd had stabilized at sixty percent of its pre-wolf peak.",
+      "GPS collars showed that wolf packs spent most of their winter hunting hours traveling along frozen river corridors.",
+      "Beaver colonies grew in number along streams where willow and aspen stands reached at least three meters."
     ],
     [
       "<i>Musicologists analyzing the transition from the Baroque harpsichord—which plucks strings at a fixed volume—to the eighteenth-century fortepiano note that the new instrument's touch-sensitive hammers allowed composers to write sudden, dramatic contrasts between loud and soft passages within a single phrase.</i><br><br>Which evidence from late eighteenth-century musical scores composed specifically for the fortepiano would best support the musicologists' claim?",
-      "Alternating 'loud' and 'soft' markings on consecutive measures, which never appeared in harpsichord scores.",
-      "Letters from Wolfgang Amadeus Mozart praising the mechanical reliability of Stein fortepianos compared to older keyboard instruments.",
-      "A gradual increase in the total number of keys on the keyboard from five octaves in the 1770s to over six octaves by the 1810s.",
-      "The continued publication of sheet music titled 'For Harpsichord or Fortepiano' by London printing houses to maximize commercial sales."
+      "Consecutive measures marked alternately \"loud\" and \"soft,\" a pattern absent from harpsichord scores.",
+      "Letters from Mozart praising how reliable Stein fortepianos were next to older keyboard instruments.",
+      "Keyboards growing from five octaves in the 1770s to more than six octaves by the 1810s.",
+      "London printers still publishing music titled \"For Harpsichord or Fortepiano\" to boost sales."
     ],
     [
       "<i>Public health researchers investigating the 'Hispanic epidemiological paradox'—the finding that first-generation Latino immigrants in the United States often have better cardiovascular health outcomes than US-born peers despite lower socioeconomic status—hypothesize that strong co-ethnic social networks buffer immigrants against chronic physiological stress.</i><br><br>Which study result would most directly support the researchers' hypothesis?",
       "Immigrants in tight-knit ethnic neighborhoods had much lower stress biomarkers than those in isolated areas.",
-      "Second-generation US-born Latinos reported consuming a diet higher in processed sugars and saturated fats than first-generation immigrants who recently arrived.",
-      "Immigrants who migrated to the United States as young adults were healthier on average at the time of departure than non-migrants who remained in their home countries.",
-      "Access to bilingual preventative healthcare services was higher in major metropolitan areas than in rural agricultural counties."
+      "US-born Latinos reported eating more processed sugar and saturated fat than recently arrived immigrants.",
+      "Immigrants who arrived as young adults were healthier at departure than people who stayed in their home countries.",
+      "Bilingual preventive care was easier to reach in large cities than in rural farming counties."
     ],
     [
       "<i>Planetary geologists examining radar images of Saturn's moon Titan noticed vast fields of longitudinal dunes near the moon's equator. Because Titan's surface temperature is -179°C—where water ice is as hard as rock and silicate sand is buried beneath an icy crust—researchers concluded that the dune grains must be composed of solid organic hydrocarbons precipitated from the atmosphere.</i><br><br>Which spectroscopic measurement from an orbiter analyzing Titan's dune fields would most directly confirm the researchers' conclusion?",
-      "Dune spectra match solid hydrocarbons and show zero water-ice signatures.",
-      "Radar altimetry showing that the dunes reach heights of one hundred meters and stretch for hundreds of kilometers parallel to the equator.",
-      "Atmospheric probe data indicating that methane rainstorms occur seasonally near Titan's north and south polar lakes.",
-      "Gravitational field measurements suggesting that Titan possesses a subsurface ocean of liquid water mixed with ammonia beneath its icy shell."
+      "Dune spectra match solid hydrocarbons and show no sign of water ice.",
+      "Radar altimetry shows dunes up to a hundred meters high running hundreds of kilometers along the equator.",
+      "Probe data show seasonal methane rainstorms near Titan's northern and southern polar lakes.",
+      "Gravity measurements suggest a subsurface ocean of water and ammonia beneath the icy shell."
     ],
     [
       "<table style=\"margin:8px 0;border-collapse:collapse;width:100%\"><tr><th style=\"text-align:left;padding:4px\">Concrete Mix</th><th style=\"text-align:left;padding:4px\">Compressive Strength (MPa)</th><th style=\"text-align:left;padding:4px\">CO2 Footprint (kg/m³)</th></tr><tr><td style=\"padding:4px\">100% Portland Cement</td><td>42</td><td>380</td></tr><tr><td style=\"padding:4px\">30% Fly Ash Blend</td><td>45</td><td>275</td></tr><tr><td style=\"padding:4px\">50% Slag Blend</td><td>44</td><td>210</td></tr></table><i>Civil engineers claim that replacing a portion of traditional Portland cement with industrial byproducts like fly ash or blast-furnace slag can substantially lower concrete's carbon footprint without sacrificing structural strength.</i><br><br>Which data from the table best support the engineers' claim?",
-      "Fly ash and slag blends cut CO2 to 275 and 210 kg/m³ while raising strength to 45 and 44 MPa.",
-      "Traditional 100% Portland cement has a compressive strength of 42 MPa and generates 380 kg/m³ of CO2.",
-      "The 50% slag blend produces 65 kg/m³ less CO2 than the 30% fly ash blend, at 210 kg/m³ versus 275 kg/m³.",
-      "Among the three concrete mixes tested by engineers, the 30% fly ash blend recorded the highest compressive strength at 45 MPa."
+      "Fly ash and slag blends cut CO2 to 275 and 210 kg/m³ while strength rose to 45 and 44 MPa.",
+      "Plain Portland cement reaches a strength of 42 MPa and produces 380 kg/m³ of CO2.",
+      "The 50% slag blend emits 65 kg/m³ less CO2 than the 30% fly ash blend does.",
+      "The 30% fly ash blend had the highest strength of the three mixes, at 45 MPa."
     ],
     [
       "<table style=\"margin:8px 0;border-collapse:collapse;width:100%\"><tr><th style=\"text-align:left;padding:4px\">Translation Model</th><th style=\"text-align:left;padding:4px\">High-Resource BLEU Score</th><th style=\"text-align:left;padding:4px\">Low-Resource BLEU Score</th></tr><tr><td style=\"padding:4px\">Standard Neural (NMT)</td><td>41.2</td><td>14.5</td></tr><tr><td style=\"padding:4px\">Rule-Based Hybrid</td><td>33.8</td><td>26.4</td></tr><tr><td style=\"padding:4px\">Zero-Shot LLM</td><td>42.0</td><td>19.1</td></tr></table><i>Computational linguists use BLEU scores to measure machine translation accuracy (higher is better). A researcher argues that while purely data-driven models (NMT and LLM) excel in high-resource languages like Spanish, incorporating explicit grammatical rules remains advantageous for low-resource languages with scarce training data.</i><br><br>Which data from the table best support the researcher's argument?",
-      "In low-resource languages, Rule-Based Hybrid scores 26.4, beating NMT (14.5) and LLM (19.1).",
-      "Zero-Shot LLM achieves the highest score in high-resource languages at 42.0, slightly ahead of Standard NMT at 41.2.",
-      "All three translation models achieve higher BLEU scores in high-resource languages than they do in low-resource languages.",
-      "Standard NMT experiences a 26.7-point drop in BLEU score when moving from high-resource languages (41.2) to low-resource languages (14.5)."
+      "For low-resource languages, the Rule-Based Hybrid scored 26.4, beating NMT (14.5) and the LLM (19.1).",
+      "The Zero-Shot LLM scored highest on high-resource languages, 42.0, just above NMT's 41.2.",
+      "All three models scored higher on high-resource languages than on low-resource languages.",
+      "Standard NMT fell 26.7 BLEU points in moving from high-resource (41.2) to low-resource languages (14.5)."
     ],
     [
       "<table style=\"margin:8px 0;border-collapse:collapse;width:100%\"><tr><th style=\"text-align:left;padding:4px\">Packaging Material</th><th style=\"text-align:left;padding:4px\">Production Energy (MJ/kg)</th><th style=\"text-align:left;padding:4px\">Municipal Recycling Rate (%)</th></tr><tr><td style=\"padding:4px\">Virgin Aluminum</td><td>210</td><td>68%</td></tr><tr><td style=\"padding:4px\">Recycled Aluminum</td><td>14</td><td>68%</td></tr><tr><td style=\"padding:4px\">PET Plastic</td><td>82</td><td>29%</td></tr></table><i>Sustainability analysts note that evaluating beverage containers solely by the energy required to manufacture virgin material can be misleading, because high recycling rates and low reprocessing energy dramatically alter a material's lifecycle impact.</i><br><br>Which data from the table best illustrate the analysts' point?",
       "Recycled aluminum needs only 14 MJ/kg and is recycled at 68%, versus 82 MJ/kg and 29% for PET.",
-      "Manufacturing virgin aluminum consumes 210 MJ/kg of energy, which is more than double the 82 MJ/kg required to manufacture PET plastic.",
-      "Both virgin aluminum and recycled aluminum share the same municipal recycling rate of 68%.",
-      "PET plastic has a municipal recycling rate of 29%, which is 39 percentage points lower than that of aluminum."
+      "Virgin aluminum takes 210 MJ/kg to make, more than double the 82 MJ/kg needed for PET.",
+      "Virgin aluminum and recycled aluminum share the same municipal recycling rate of 68%.",
+      "PET's recycling rate of 29% is 39 percentage points below the 68% rate for aluminum, a wide gap."
     ],
     [
       "<i>Zoologists studying African elephants noticed that herds led by older matriarchs (aged 55+) were significantly more successful at surviving severe multi-year droughts than herds led by younger matriarchs (aged 35). The zoologists hypothesized that the survival advantage stemmed from the older matriarchs' long-term spatial memory of distant, drought-resistant waterholes last visited decades earlier.</i><br><br>Which tracking data from a severe drought year would most directly support the zoologists' hypothesis?",
-      "Older matriarchs led herds 60 km to a spring last used 30 years ago, while younger ones stayed near dry rivers.",
-      "Older matriarchs spent more hours per day foraging on woody bark and roots than younger females with nursing calves.",
-      "Herds led by older matriarchs consisted of an average of fourteen adult females, compared to an average of eleven adult females in herds led by younger matriarchs.",
-      "When encountering unfamiliar elephant herds at waterholes, older matriarchs displayed fewer aggressive defensive postures than younger matriarchs did."
+      "Older matriarchs led herds 60 km to a spring last used 30 years earlier; younger ones stayed put.",
+      "Older matriarchs spent more hours a day foraging on bark and roots than females with nursing calves did.",
+      "Herds under older matriarchs averaged fourteen adult females, against eleven under younger matriarchs.",
+      "At waterholes, older matriarchs showed fewer aggressive postures toward unfamiliar herds than younger ones."
     ],
     [
       "<i>In a study of consumer psychology, researchers proposed that displaying prices without currency symbols (e.g., '24' instead of '$24.00') on restaurant menus reduces the psychological 'pain of paying,' thereby encouraging diners to spend more money.</i><br><br>Which finding from a field experiment at a restaurant that randomly distributed three menu formats—'$24.00', '24', and 'twenty-four dollars'—would best support the researchers' proposal?",
-      "Diners given the '24' menu spent 12% more per person than those given the other two menus.",
-      "Diners who ordered from the '$24.00' menu rated the perceived quality of the restaurant's entrees just as highly as diners who ordered from the '24' menu.",
-      "Groups of four or more diners spent more per person on appetizers and desserts than solo diners of which menu format they were given.",
-      "The 'twenty-four dollars' menu took diners an average of fifteen seconds longer to read than the '$24.00' numerical menu."
+      "Diners given the \"24\" menu spent 12% more per person than those given the other two menus.",
+      "Diners using the \"$24.00\" menu rated the quality of the entrees as highly as those using the \"24\" menu.",
+      "Parties of four or more spent more per person on appetizers and desserts than solo diners did, whatever the menu.",
+      "The \"twenty-four dollars\" menu took diners an average of fifteen seconds longer to read than the \"$24.00\" menu."
     ],
     [
       "<i>Literary scholars often note that in Mary Shelley's 'Frankenstein,' the sublime Arctic and Alpine landscapes do not merely serve as dramatic backdrops; rather, Victor Frankenstein's fluctuating responses to nature reflect his deteriorating moral and psychological state.</i><br><br>Which quotation from a critical analysis of the novel best supports this claim?",
       "\"While Mont Blanc's glaciers briefly soothe Victor's guilt, the barren Arctic ice at the end mirrors his total isolation.\"",
-      "\"Shelley drew inspiration for her descriptions of the Swiss Alps from the travel journals she kept during her 1816 journey through Geneva.\"",
-      "\"The framing narrative of the novel consists of letters written by Captain Robert Walton to his sister in England as his ship becomes trapped in pack ice.\"",
-      "\"Unlike Gothic novels set in medieval castles, 'Frankenstein' incorporates contemporary nineteenth-century debates surrounding galvanism and anatomy.\""
+      "\"Shelley drew on the travel journals she kept during her 1816 journey through Geneva for her descriptions of the Swiss Alps.\"",
+      "\"The framing narrative consists of letters from Captain Walton to his sister in England as his ship is trapped in pack ice.\"",
+      "\"Unlike Gothic novels set in medieval castles, Frankenstein draws on contemporary debates about galvanism and anatomy.\""
     ],
     [
       "<i>Paleoanthropologists studying Neanderthal skeletal remains observed a high frequency of healed head and neck fractures similar to those seen in modern rodeo riders. Based on this pattern, they hypothesized that Neanderthals hunted large Ice Age mammals via close-range ambush with thrusting spears rather than throwing projectiles from a safe distance.</i><br><br>Which archaeological discovery at a Neanderthal hunting site would most directly weaken this hypothesis?",
-      "Aerodynamically balanced throwing spears found alongside deer bones punctured at ranged impact angles.",
-      "Butchered mammoth bones bearing deep stone-tool cut marks indicating that meat was stripped from the carcass and transported back to a cave.",
-      "Neanderthal arm bones exhibiting pronounced muscle attachment ridges on the right humerus caused by repetitive strenuous thrusting motions.",
-      "Isotopic analysis of Neanderthal tooth enamel showing that meat accounted for over eighty percent of their dietary protein during glacial periods."
+      "Balanced throwing spears found beside deer bones punctured at long-range impact angles.",
+      "Mammoth bones with deep cut marks show that meat was stripped and carried back to a cave.",
+      "Neanderthal right arm bones show strong muscle ridges from repeated thrusting motions.",
+      "Tooth enamel isotopes show that meat supplied over eighty percent of dietary protein in glacial periods."
     ],
     [
       "<i>Plant physiologists studying alpine cushion plants—low, densely packed mats of vegetation growing on windy mountain peaks—claim that these plants act as 'nurse species' that facilitate the survival of other herbaceous plants by ameliorating harsh microclimatic conditions.</i><br><br>Which field measurement would most directly support the physiologists' claim?",
-      "Cushion mats keep soil 8°C warmer and 40% moister, tripling seedling survival for other plants inside them.",
-      "Cushion plants possess deep taproots that anchor them firmly into rocky scree slopes where high winds prevent taller shrubs from establishing.",
-      "The flowers of alpine cushion plants open earlier in the spring than the flowers of herbaceous species growing at lower elevations in the same mountain range.",
-      "When herbaceous plants growing inside cushion mats were experimentally removed, the cushion plants produced 15 percent more seeds the following summer."
+      "Soil inside cushion mats was 8°C warmer and 40% moister, tripling seedling survival.",
+      "Cushion plants have deep taproots that anchor them in rocky scree where wind blocks taller shrubs.",
+      "Cushion plants flower earlier in spring than herbaceous species lower on the same mountain range.",
+      "When herbs inside cushion mats were removed, the cushion plants made 15% more seeds the next summer."
     ],
     [
       "<i>Historians of the American Revolution argue that boycotts of British imported goods in the 1760s and 1770s politicized the domestic sphere, transforming everyday household consumption decisions made by colonial women into public acts of ideological resistance.</i><br><br>Which primary source excerpt from a 1769 Boston newspaper would best illustrate the historians' argument?",
       "\"Three hundred women pledged to shun British tea and wear only homespun wool to defend colonial liberty.\"",
-      "\"A shipping manifest from Boston Harbor listing the arrival of forty barrels of Caribbean molasses and twenty crates of English window glass.\"",
-      "\"A pamphlet authored by a colonial lawyer arguing that Parliament lacked the constitutional authority to levy internal taxes without colonial representation.\"",
-      "\"An advertisement placed by a local silversmith offering cash for broken silver spoons and teapots to be melted down into new tableware.\""
+      "\"A shipping manifest from Boston Harbor lists forty barrels of Caribbean molasses and twenty crates of English window glass.\"",
+      "\"A pamphlet by a colonial lawyer argues that Parliament lacked the authority to levy internal taxes without representation.\"",
+      "\"A local silversmith advertises cash for broken silver spoons and teapots to be melted into new tableware.\""
     ],
     [
       "<i>Behavioral ecologists studying satin bowerbirds—where males build decorative stick structures called bowers and adorn them with blue objects to attract females—hypothesize that a male's ability to accumulate rare blue ornaments signals superior cognitive problem-solving skills to potential mates.</i><br><br>Which finding from a study of wild male satin bowerbirds would most directly support this hypothesis?",
-      "Males that scored highest on puzzle boxes also had the most blue feathers and highest mating success.",
-      "Females visited an average of six different bowers over a two-week period before returning to mate with one of the males they had previously inspected.",
-      "Younger male bowerbirds have greenish-brown plumage identical to females and do not develop the glossy blue-black adult feathers until their seventh year.",
-      "When researchers added extra blue plastic rings to the bowers of low-ranking males, neighboring rival males immediately raided the bowers and destroyed the stick walls."
+      "Males that solved puzzle boxes best also had the most blue ornaments and the highest mating success.",
+      "Females inspected an average of six bowers over two weeks before mating with one of the males.",
+      "Young males have greenish-brown plumage like females until they grow blue-black feathers in their seventh year.",
+      "When extra blue rings were added to low-ranking males' bowers, rivals raided and wrecked the stick walls."
     ],
     [
       "<i>Pharmacologists developing a new migraine medication noted that while the drug was highly effective when injected intravenously, its oral tablet form failed in clinical trials. They hypothesized that the drug was being broken down by digestive enzymes in the stomach before it could be absorbed into the bloodstream.</i><br><br>Which experimental result would most directly falsify the pharmacologists' hypothesis?",
-      "Acid-resistant tablets bypassed the stomach intact, yet blood drug levels stayed zero because the intestines could not absorb the compound.",
-      "Patients who received the intravenous injection reported relief from migraine symptoms within thirty minutes, whereas patients taking the standard tablet reported no relief.",
-      "Chemical analysis of the tablet showed that the active pharmaceutical ingredient remained stable for two years when stored at room temperature.",
-      "Administering a higher dose of the standard oral tablet caused mild gastrointestinal discomfort in twenty percent of trial participants."
+      "Acid-resistant tablets reached the intestines intact, yet blood levels stayed at zero because the drug was not absorbed.",
+      "Patients given the injection reported migraine relief within thirty minutes, whereas patients given tablets reported none.",
+      "Chemical tests showed that the active ingredient in the tablet stayed stable for two years at room temperature.",
+      "A higher dose of the standard oral tablet caused mild gastrointestinal discomfort in twenty percent of participants."
     ],
     [
       "<i>Urban historians studying the growth of nineteenth-century Chicago argue that the invention of the balloon-frame house—built with lightweight, machine-sawed two-by-four studs nailed together rather than heavy hand-carved timber mortise-and-tenon joints—was essential for housing the city's rapidly expanding working-class population.</i><br><br>Which historical comparison from 1850s construction records would best support the historians' argument?",
       "Two unskilled workers could build a balloon-frame house in a week for 40% less than a timber-frame house.",
-      "After the Great Chicago Fire of 1871, the city council passed strict ordinances requiring new commercial buildings in the downtown core to be constructed of brick and stone.",
-      "Lumber mills in Michigan and Wisconsin shipped millions of board feet of white pine across Lake Michigan to Chicago's lumberyards each summer.",
-      "Wealthy industrialists along Prairie Avenue commissioned architects to design elaborate mansions featuring imported Italian marble fireplaces."
+      "After the 1871 fire, Chicago's council required new downtown commercial buildings to be made of brick and stone.",
+      "Mills in Michigan and Wisconsin shipped millions of board feet of white pine to Chicago each summer.",
+      "Prairie Avenue industrialists commissioned mansions with imported Italian marble fireplaces."
     ],
     [
       "<table style=\"margin:8px 0;border-collapse:collapse;width:100%\"><tr><th style=\"text-align:left;padding:4px\">Irrigation Method</th><th style=\"text-align:left;padding:4px\">Water Applied (m³/ha)</th><th style=\"text-align:left;padding:4px\">Cotton Yield (kg/ha)</th><th style=\"text-align:left;padding:4px\">Soil Salinity Increase (%)</th></tr><tr><td style=\"padding:4px\">Flood Irrigation</td><td>9,200</td><td>3,800</td><td>+18%</td></tr><tr><td style=\"padding:4px\">Overhead Sprinkler</td><td>6,400</td><td>4,100</td><td>+11%</td></tr><tr><td style=\"padding:4px\">Subsurface Drip</td><td>4,100</td><td>4,650</td><td>+2%</td></tr></table><i>Agronomists in arid regions contend that transitioning to subsurface drip irrigation not only conserves scarce water resources and boosts crop yields, but also prevents the long-term soil salinization caused by surface evaporation.</i><br><br>Which data from the table comprehensively support the agronomists' contention?",
-      "Subsurface drip used the least water (4,100 m³/ha), yielded the most cotton (4,650 kg/ha), and raised salinity by just 2%.",
-      "Overhead sprinklers reduced water application from 9,200 m³/ha to 6,400 m³/ha and increased cotton yield from 3,800 kg/ha to 4,100 kg/ha.",
-      "Flood irrigation required 9,200 m³/ha of water, which is more than double the 4,100 m³/ha required by subsurface drip irrigation.",
-      "All three irrigation methods resulted in some degree of soil salinity increase over the course of the agricultural growing season."
+      "Subsurface drip used the least water (4,100 m³/ha), gave the top yield (4,650 kg/ha), and raised salinity just 2%.",
+      "Overhead sprinklers cut water use from 9,200 to 6,400 m³/ha and lifted cotton yield from 3,800 to 4,100 kg/ha.",
+      "Flood irrigation needed 9,200 m³/ha of water, more than double the 4,100 m³/ha used by subsurface drip.",
+      "Every irrigation method tested raised soil salinity to some degree over the growing season."
     ],
     [
       "<table style=\"margin:8px 0;border-collapse:collapse;width:100%\"><tr><th style=\"text-align:left;padding:4px\">Ocean Depth Zone</th><th style=\"text-align:left;padding:4px\">Bioluminescent Species (%)</th><th style=\"text-align:left;padding:4px\">Dissolved Oxygen (mg/L)</th></tr><tr><td style=\"padding:4px\">Epipelagic (0–200 m)</td><td>12%</td><td>6.8</td></tr><tr><td style=\"padding:4px\">Mesopelagic (200–1,000 m)</td><td>76%</td><td>2.4</td></tr><tr><td style=\"padding:4px\">Bathypelagic (1,000–4,000 m)</td><td>58%</td><td>4.1</td></tr></table><i>A marine biology student claims that the proportion of marine species capable of bioluminescence increases steadily with ocean depth, while dissolved oxygen decreases steadily with depth.</i><br><br>Which data from the table refute both parts of the student's claim?",
-      "From mesopelagic to bathypelagic, bioluminescence drops from 76% to 58% while oxygen rises from 2.4 to 4.1 mg/L.",
-      "In the epipelagic zone (0–200 m), only 12% of species are bioluminescent and dissolved oxygen is at its highest recorded level of 6.8 mg/L.",
-      "Between the epipelagic and mesopelagic zones, bioluminescent species rise from 12% to 76% while dissolved oxygen drops from 6.8 mg/L to 2.4 mg/L.",
-      "The mesopelagic zone has the highest percentage of bioluminescent species at 76% and the lowest dissolved oxygen at 2.4 mg/L."
+      "From mesopelagic to bathypelagic, bioluminescence falls from 76% to 58% while oxygen rises from 2.4 to 4.1 mg/L.",
+      "In the epipelagic zone, only 12% of species are bioluminescent and oxygen is highest, at 6.8 mg/L.",
+      "From epipelagic to mesopelagic, bioluminescence rises from 12% to 76% while oxygen drops from 6.8 to 2.4 mg/L, a steep fall.",
+      "The mesopelagic zone has the most bioluminescent species, 76%, and the least oxygen, 2.4 mg/L."
     ],
     [
       "<i>In a study of ancient Egyptian mummification, chemists challenged the long-held view that embalmers during the New Kingdom used locally sourced pine and cedar resins exclusively. Instead, the chemists argued that Egyptians participated in a vast trade network that imported specialized aromatic resins from tropical Southeast Asia.</i><br><br>Which chemical finding from New Kingdom mummy wrappings would most directly support the chemists' argument?",
-      "Biomarkers of dammar resin, which comes only from trees native to Indonesian and Malaysian rainforests.",
-      "Traces of bitumen (natural asphalt) originating from the Dead Sea region, which lies several hundred kilometers northeast of the Nile Valley.",
-      "High concentrations of natron—a naturally occurring mixture of sodium carbonate salts harvested from dry lake beds in northern Egypt.",
-      "Pollen grains from olive and cypress trees native to the eastern Mediterranean coast along modern-day Lebanon and Syria."
+      "Biomarkers of dammar resin, which comes only from trees native to Southeast Asian rainforests.",
+      "Traces of bitumen from the Dead Sea region, several hundred kilometers northeast of the Nile Valley.",
+      "High levels of natron, a sodium carbonate salt harvested from dry lake beds in northern Egypt.",
+      "Pollen from olive and cypress trees native to the eastern Mediterranean coast of Lebanon and Syria."
     ],
     [
       "<i>Psychologists studying the 'bystander effect' note that individuals are less likely to help a person in distress when passive onlookers are present. However, a recent study suggests that when an emergency is unambiguously dangerous—such as a violent assault rather than a minor slip—the presence of other bystanders does not inhibit intervention and may even facilitate coordinated help.</i><br><br>Which observation from an analysis of real-world public security camera footage would best support the recent study's suggestion?",
-      "In severe assaults, victims got help in 90% of cases with five or more bystanders versus 70% with just one.",
-      "Pedestrians walking alone on quiet streets were more likely to stop and help someone who dropped a bag of groceries than pedestrians in crowded stations.",
-      "When experimental actors feigned a mild ankle sprain in a park, bystanders looked toward other witnesses' facial expressions before deciding whether to intervene.",
-      "Individuals who had completed formal first-aid training reported feeling greater personal responsibility to intervene in medical emergencies."
+      "In severe assaults, victims got help in 90% of cases with five or more bystanders, against 70% with just one.",
+      "Lone pedestrians on quiet streets helped someone who dropped groceries more often than people in crowded stations did.",
+      "When actors feigned a mild ankle sprain, bystanders glanced at others' faces before deciding whether to step in.",
+      "People who had completed first-aid training said they felt more personal responsibility in medical emergencies."
     ],
     [
       "<i>In her 1925 novel 'Mrs. Dalloway,' Virginia Woolf uses the chiming of Big Ben throughout the day in London to contrast objective, linear clock time with the fluid, subjective 'psychological time' experienced by her characters as their minds drift between present sensations and distant memories.</i><br><br>Which quotation from a literary analysis of the novel best illustrates this contrast?",
       "\"As Big Ben strikes noon, Clarissa's thoughts span thirty years of her youth within a single street crossing.\"",
-      "\"Woolf structured the entire narrative of 'Mrs. Dalloway' to take place on a single Wednesday in June 1923 as Clarissa prepares to host an evening party.\"",
-      "\"The character of Septimus Warren Smith, a traumatized World War I veteran, serves as a thematic double for Clarissa despite the two never meeting face to face.\"",
-      "\"London's parks, omnibuses, and bustling shopping streets are rendered with vivid sensory detail that captures the vitality of the city after the war.\""
+      "\"Woolf set the entire novel on a single Wednesday in June 1923 as Clarissa prepares to host an evening party.\"",
+      "\"Septimus Warren Smith, a traumatized veteran, serves as Clarissa's thematic double though the two never meet.\"",
+      "\"London's parks, omnibuses, and busy shopping streets are rendered in vivid sensory detail after the war.\""
     ],
     [
       "<i>Evolutionary anthropologists hypothesize that the unique whiteness of the human sclera—the outer part of the eye surrounding the iris, which is darkly pigmented in chimpanzees and other great apes—evolved as a 'cooperative eye' adaptation to allow group members to easily follow one another's gaze direction during collaborative foraging.</i><br><br>Which experimental finding comparing humans and chimpanzees would most directly support the 'cooperative eye' hypothesis?",
-      "Toddlers followed eye movements alone to find food, while chimps only followed full head turns.",
-      "Chimpanzees living in dense rainforest canopies have darker sclerae that help camouflage their eyes from both predators and competing primates.",
-      "A few individuals in wild western lowland gorilla populations exhibit patchy depigmentation of the sclera due to benign genetic variations.",
-      "Human infants begin making sustained mutual eye contact with their mothers within the first few weeks of life."
+      "Toddlers found food by following eye movements alone, while chimpanzees followed only full head turns.",
+      "Chimpanzees in dense rainforest canopies have darker sclerae that camouflage their eyes from predators and rivals.",
+      "A few wild western lowland gorillas show patchy depigmentation of the sclera from benign genetic variation.",
+      "Human infants hold sustained mutual eye contact with their mothers within the first few weeks of life."
     ],
     [
       "<i>Materials scientists developing self-healing polymers for smartphone screens incorporated microcapsules filled with liquid linseed oil into the plastic matrix. They claim that when a scratch ruptures the capsules, the oil flows into the crack and oxidizes upon contact with air, solidifying into a transparent film that restores structural integrity.</i><br><br>Which test result would most directly validate the mechanism described by the scientists?",
-      "Scratched samples healed in air within four hours, but stayed liquid and unhealed in oxygen-free nitrogen.",
-      "Uncut polymer sheets containing linseed oil microcapsules transmitted 98 percent of visible light, matching the optical clarity of standard glass screens.",
-      "Microcapsules with thinner polymer shells ruptured under lower mechanical pressure than microcapsules engineered with thicker walls.",
-      "Heating the polymer matrix to eighty degrees Celsius accelerated the evaporation of water vapor from the surface of the material."
+      "Scratched samples healed in air within four hours but stayed liquid and unhealed in oxygen-free nitrogen.",
+      "Intact sheets with oil microcapsules transmitted 98 percent of visible light, matching the clarity of standard glass screens.",
+      "Microcapsules with thinner shells ruptured under lower pressure than microcapsules with thicker walls.",
+      "Heating the polymer matrix to eighty degrees Celsius sped up the evaporation of water vapor from its surface."
     ],
     [
       "<i>Economists studying the impact of minimum wage increases on restaurant employment noted that in several metropolitan areas, raising the minimum wage by 20 percent did not lead to the job losses predicted by classical competitive labor models. They hypothesized that higher wages reduced costly employee turnover, offsetting the increased payroll expenses.</i><br><br>Which data from restaurant payroll and human resources records before and after the wage increase would best support the economists' hypothesis?",
-      "Quit rates fell 35% after the wage hike, saving $1,800 per worker in hiring costs while hours stayed stable.",
-      "Fast-food franchises increased menu prices by an average of 4 percent in the six months following the implementation of the higher minimum wage.",
-      "Independent full-service restaurants employed a higher ratio of tipped waitstaff to kitchen workers than national counter-service chains did.",
-      "Total consumer spending on dining out across the metropolitan area grew by 6 percent due to broader regional economic expansion."
+      "Quit rates fell 35% after the raise, saving $1,800 per worker in hiring costs while hours held steady.",
+      "Fast-food franchises raised menu prices by an average of 4 percent in the six months after the increase.",
+      "Independent sit-down restaurants employed more tipped waitstaff relative to kitchen workers than counter-service chains did.",
+      "Total spending on dining out across the metropolitan area grew 6 percent amid broader economic expansion."
     ],
     [
       "<i>Geochemists studying the origin of Earth's water long assumed that our oceans were delivered by icy comets from the outer solar system after the planet formed. However, measurements of the deuterium-to-hydrogen (D/H) ratio in comets show it is twice as high as in Earth's oceans, leading geochemists to conclude that carbonaceous chondrite asteroids from the inner asteroid belt were the primary source.</i><br><br>Which isotopic finding from meteorites originating from carbonaceous chondrite asteroids would most directly support the geochemists' conclusion?",
-      "Water inside carbonaceous chondrite meteorites has a D/H ratio nearly identical to Earth's oceans.",
-      "Carbonaceous chondrite asteroids contain up to ten percent water by mass, which is lower than the water content of icy comets.",
-      "Computer simulations of the early solar system indicate that Jupiter's gravity scattered many asteroids toward the inner planets.",
-      "Lunar rock samples brought back by the Apollo missions contain trace amounts of water trapped in volcanic glass beads."
+      "Water in carbonaceous chondrites has a D/H ratio nearly identical to that of Earth's oceans.",
+      "Carbonaceous chondrites hold up to ten percent water by mass, less than icy comets contain.",
+      "Computer simulations show that Jupiter's gravity scattered many asteroids toward the inner planets.",
+      "Apollo lunar samples contain trace amounts of water trapped in volcanic glass beads."
     ],
     [
       "<i>In a study of plant acoustics, biologists proposed that evening primrose flowers (Oenothera drummondii) can 'hear' the wingbeat frequencies of approaching pollinator bees—using the bowl-shaped flower petals as sound resonators—and respond by rapidly increasing the sugar concentration of their nectar.</i><br><br>Which experimental observation would provide the strongest direct evidence that the petals themselves act as the acoustic sensor?",
-      "Bee sounds boosted nectar sugar by 20%, unless the petals were trimmed or coated in wax.",
-      "Bees spent forty percent more time feeding on flowers that had been pre-exposed to acoustic vibrations than on flowers kept in silent chambers.",
-      "Flowers exposed to high-frequency ultrasound (100 kHz), far above the range of bee wingbeats, showed no change in nectar volume or sugar concentration.",
-      "Laser vibrometry confirmed that the petals of intact primrose flowers vibrate mechanically when a honeybee hovers within ten centimeters."
+      "Bee sounds raised nectar sugar by 20%, unless the petals were trimmed or coated in wax.",
+      "Bees spent forty percent more time feeding on flowers pre-exposed to vibrations than on flowers kept in silence.",
+      "Flowers exposed to 100 kHz ultrasound, far above the range of bee wingbeats, showed no change in nectar.",
+      "Laser vibrometry showed that intact petals vibrate when a honeybee hovers within ten centimeters."
     ],
     [
       "<table style=\"margin:8px 0;border-collapse:collapse;width:100%\"><tr><th style=\"text-align:left;padding:4px\">Study Strategy</th><th style=\"text-align:left;padding:4px\">Predicted Score (%)</th><th style=\"text-align:left;padding:4px\">Actual Exam Score (%)</th></tr><tr><td style=\"padding:4px\">Massed Rereading</td><td>82%</td><td>61%</td></tr><tr><td style=\"padding:4px\">Highlighting Text</td><td>78%</td><td>59%</td></tr><tr><td style=\"padding:4px\">Spaced Self-Testing</td><td>66%</td><td>88%</td></tr></table><i>Educational psychologists point out that students frequently choose ineffective study habits because passive review creates a deceptive feeling of fluency, whereas effortful retrieval feels harder in the moment despite producing superior mastery.</i><br><br>Which data from the table best illustrate this metacognitive mismatch?",
-      "Students using spaced self-testing predicted the lowest score (66%) but achieved the highest actual score (88%), whereas massed rereading yielded the highest predicted score (82%) but only 61% on the exam.",
-      "Students who highlighted text predicted they would score 78% on the exam and actually scored 59%, a difference of 19 percentage points.",
-      "Massed rereading resulted in an actual exam score of 61%, which was 2 percentage points higher than the 59% achieved by highlighting text.",
-      "Across the three strategies, predicted exam scores ranged from a low of 66% to a high of 82%."
+      "Self-testing was predicted lowest (66%) yet scored highest (88%), while rereading was predicted highest (82%) yet scored 61%.",
+      "Students who highlighted text predicted they would score 78% on the exam but actually scored only 59%, a gap of 19 points.",
+      "Massed rereading yielded an actual exam score of 61%, which was 2 points higher than the 59% for highlighting.",
+      "Across the three strategies, students' predicted exam scores ranged from a low of 66% to a high of 82%."
     ],
     [
       "<i>Historians of ancient Greece note that while Athenian democracy in the fifth century BCE granted radical political equality to all adult male citizens regardless of wealth, the leisure time required for poorer citizens to attend the Assembly and serve on juries was only made possible by state stipends funded by tributes from Athens's maritime empire.</i><br><br>Which historical evidence from fifth-century Athens would most directly support the historians' analysis?",
-      "Inscriptions showing that Pericles introduced daily jury pay (misthophoria) directly from the Delian League treasury, which immediately doubled participation by landless laborers in the courts.",
-      "Speeches by the orator Demosthenes praising the courage of Athenian rowers who manned the trireme warships during the Peloponnesian War.",
-      "Archaeological excavations of the Pnyx hill in Athens indicating that the stone auditorium could seat approximately six thousand citizens at one time.",
-      "Philosophical dialogues by Plato criticizing the Athenian Assembly for being easily swayed by persuasive rhetoric rather than expert knowledge."
+      "Inscriptions show Pericles introduced daily jury pay from the Delian League treasury, drawing in landless laborers.",
+      "Demosthenes' speeches praise the courage of the rowers who manned Athenian triremes during the Peloponnesian War.",
+      "Excavations of the Pnyx show that its stone auditorium could seat about six thousand citizens at once.",
+      "Plato's dialogues criticize the Assembly for being swayed by persuasive rhetoric rather than expert knowledge."
     ],
     [
       "<i>Entomologists studying monarch butterflies (Danaus plexippus) observed that females infected with the protozoan parasite Ophryocystis elektroscirrha preferentially lay their eggs on tropical milkweed (Asclepias curassavica), which contains high levels of toxic cardenolides, rather than on less toxic swamp milkweed. The entomologists claim this is a form of transgenerational 'medication' to protect their offspring.</i><br><br>Which experimental finding would most directly support the entomologists' claim?",
-      "Infected caterpillars reared on high-cardenolide tropical milkweed had 60 percent lower parasite loads and lived twice as long as infected caterpillars reared on swamp milkweed, whereas uninfected females showed no plant preference.",
-      "Uninfected monarch caterpillars grew at the same rate on both tropical milkweed and swamp milkweed when raised in predator-free laboratory cages.",
-      "Birds that attempted to eat adult monarch butterflies reared on tropical milkweed immediately regurgitated the insects due to the bitter taste of the cardenolides.",
-      "Tropical milkweed planted in gardens in the southern United States remains green year-round, sometimes disrupting the monarchs' autumn migration to Mexico."
+      "Infected caterpillars on tropical milkweed carried 60% fewer parasites and lived twice as long.",
+      "Uninfected caterpillars grew at the same rate on tropical and swamp milkweed in predator-free laboratory cages.",
+      "Birds that tried to eat monarchs reared on tropical milkweed regurgitated them at once because of the bitter taste.",
+      "Tropical milkweed in southern gardens stays green all year, which can disrupt the monarchs' autumn migration."
     ],
     [
       "<i>Neuroscientist Dr. Kenji Sato hypothesizes that slow-wave sleep spindles do not merely consolidate all daytime experiences equally; rather, they selectively strengthen memories tagged as having high future utility while allowing incidental details to fade.</i><br><br>Which finding from Sato's experiment, if true, would most directly support his hypothesis?",
-      "Participants who slept after learning two word lists—one they were told would be tested for a cash reward and one they were told would not be retested—showed spindle-correlated recall gains only for the reward-tagged list.",
-      "Participants who were deprived of slow-wave sleep for an entire night performed worse on morning reaction-time tasks than participants who slept for eight uninterrupted hours.",
-      "Electroencephalogram recordings showed that sleep spindle frequency varied slightly depending on the age of the participant but remained stable across consecutive nights in the lab.",
-      "Subjects who studied word lists in the morning recalled roughly the same number of words after a twelve-hour waking interval as subjects who studied them in the afternoon."
+      "After learning two word lists, only the list tagged for a cash-rewarded test showed spindle-linked recall gains.",
+      "Participants deprived of slow-wave sleep for a night did worse on morning reaction-time tasks than full sleepers.",
+      "EEG recordings showed that spindle frequency varied with participants' age but stayed stable across nights in the lab.",
+      "People who studied word lists in the morning recalled about as many after twelve waking hours as afternoon studiers."
     ],
     [
       "<i>Archaeobotanists long debated whether Polynesian voyagers reached the Pacific coast of South America prior to European contact. Proponents of pre-Columbian contact point to the sweet potato (Ipomoea batatas), a native Andean crop that was cultivated across Polynesia by 1100 CE—centuries before Spanish ships crossed the Pacific—and whose Quechua name, kumar, closely matches the pan-Polynesian word kumara.</i><br><br>Which additional genetic finding, if true, would most strongly reinforce the proponents' argument?",
-      "Ancient DNA extracted from pre-1200 CE Polynesian sweet potato specimens shares unique mutations exclusively with coastal Ecuadorian and Peruvian landraces rather than Caribbean varieties.",
-      "Sweet potato seeds possess tough outer coats that allow them to remain viable after floating in saltwater currents for several weeks under laboratory tank conditions.",
-      "Spanish galleons sailing from Acapulco to Manila in the late sixteenth century carried several distinct varieties of Central American sweet potatoes to the Philippines.",
-      "Polynesian agricultural terraces on Rapa Nui and Hawaii were irrigated using stone channel designs that differ markedly from Inca highland terraces in Peru."
+      "Ancient DNA from pre-1200 CE Polynesian sweet potatoes shares unique mutations only with coastal Ecuadorian and Peruvian landraces.",
+      "Sweet potato seeds have tough coats that keep them viable after weeks afloat in saltwater tanks.",
+      "Spanish galleons sailing from Acapulco to Manila carried several Central American sweet potato varieties to the Philippines.",
+      "Polynesian terraces on Rapa Nui and Hawaii used stone channels unlike those of Inca highland terraces in Peru."
     ],
     [
       "<i>In a study of urban heat islands, environmental engineer Dr. Layla Hassan argues that replacing dark asphalt roofs with high-albedo white elastomeric coatings reduces not only building air-conditioning loads but also ambient street-level ozone formation on sunny summer afternoons, because photochemical smog reactions accelerate exponentially above 32°C.</i><br><br>Which data from a multi-neighborhood field trial would most directly support Hassan's claim about street-level air quality?",
-      "Districts that retrofitted 60% of roofs with high-albedo coatings recorded a 2.4°C drop in afternoon air temperature and an 18% reduction in peak ground-level ozone districts.",
-      "Buildings with white elastomeric roof coatings consumed 22% less electricity for third-floor air conditioning during July heatwaves than identical buildings with black bitumen roofs.",
-      "High-albedo elastomeric coatings retained 85% of their solar reflectance after three years of exposure to urban soot and seasonal rainfall when washed annually.",
-      "Pedestrians walking along tree-lined avenues reported higher thermal comfort scores than pedestrians walking along unshaded commercial boulevards at midday."
+      "Districts that retrofitted 60% of roofs saw afternoon air cool by 2.4°C and peak ground-level ozone fall by 18%.",
+      "Buildings with white elastomeric coatings used 22% less electricity for third-floor air conditioning than identical black-roofed buildings.",
+      "The coatings kept 85% of their solar reflectance after three years of soot and rain when washed annually.",
+      "Pedestrians on tree-lined avenues reported higher thermal comfort than those on unshaded boulevards at midday."
     ],
     [
       "<i>In her critique of Jane Austen's Mansfield Park (1814), literary scholar Clara Tuite argues that protagonist Fanny Price's physical frailty and quiet passivity are not signs of moral weakness; instead, Austen uses Fanny's stillness as a strategic foil that exposes the restless vanity and ethical superficiality of the charming Bertram family and their London guests.</i><br><br>Which quotation from Mansfield Park most effectively illustrates Tuite's claim?",
-      "\"While the others eagerly rehearsed their parts for the forbidden play with noisy self-importance, Fanny sat apart by the work-table, the only observer who perceived how each actor's vanity was wounding the rest.\"",
-      "\"Fanny had never been strong enough to walk beyond the shrubbery without feeling fatigued, so her aunt Norris frequently complained that the girl was of very little use in the household.\"",
-      "\"Sir Thomas Bertram returned from his estates in Antigua in November, bringing a grave silence that immediately ended the young people's evening amusements in the drawing-room.\"",
+      "\"While the others rehearsed the forbidden play with noisy self-importance, Fanny sat apart and alone perceived how each actor's vanity wounded the rest.\"",
+      "\"Fanny had never been strong enough to walk beyond the shrubbery without fatigue, so her aunt Norris complained that the girl was of very little use.\"",
+      "\"Sir Thomas Bertram returned from his estates in Antigua in November, and a grave silence ended the young people's evening amusements in the drawing-room.\"",
       "\"When Fanny first arrived at Mansfield Park from Portsmouth at the age of ten, she was overwhelmed by the size of the rooms and the grandeur of the staircase.\""
     ],
     [
       "<i>Economists studying 'algorithmic pricing' in retail markets warn that even when competing pricing algorithms are never explicitly programmed to collude, reinforcement-learning agents optimizing long-term profit in the same market can autonomously learn to maintain supracompetitive prices by punishing any rival's price cut with an immediate temporary price war.</i><br><br>Which simulation result would most directly support the economists' warning?",
-      "When two independent Q-learning algorithms competed across 10,000 simulated market periods without communication, prices converged 28% above marginal cost and any forced price dip triggered an immediate retaliatory cut.",
-      "Retailers that used rule-based inventory software updated their online catalog prices four times more frequently than brick-and-mortar grocery stores that printed paper shelf tags.",
-      "Consumers who used price-comparison browser extensions saved an average of 9% on electronics purchases compared with consumers who bought directly from a single retailer.",
-      "When a single monopoly firm used a reinforcement-learning algorithm to set prices across seasonal demand cycles, its quarterly revenue increased by 6% over human managers."
+      "Two non-communicating Q-learning algorithms settled at prices 28% above marginal cost and answered any forced price dip with a retaliatory cut.",
+      "Retailers using rule-based inventory software updated online prices four times as often as grocery stores that printed paper shelf tags.",
+      "Shoppers using price-comparison browser extensions saved an average of 9% on electronics compared with those buying from a single retailer.",
+      "A single monopoly firm using a reinforcement-learning algorithm raised its quarterly revenue 6% over human managers across seasonal cycles."
     ],
     [
       "<i>Paleontologists examining the theropod dinosaur Spinosaurus aegyptiacus have debated whether it was a pursuit predator that swam underwater like an otter or a shoreline wader that ambushed fish from the shallows like a heron. Biomechanist Matteo Fabbri and colleagues measured femoral bone wall thickness (compactness) across 250 extinct and extant amniote species, noting that habitual subaqueous divers evolve dense, pachyostotic leg bones to counteract buoyancy.</i><br><br>Which finding from Fabbri's analysis would most strongly support the subaqueous diving hypothesis for Spinosaurus?",
-      "Spinosaurus femora exhibit a bone compactness index of 0.96—matching penguins, hippos, and extinct marine mosasaurs, and far exceeding the hollow-boned 0.55 index of terrestrial theropods and wading birds.",
-      "Fossilized Spinosaurus teeth recovered from Kem Kem riverbeds in Morocco feature conical, non-serrated crowns similar to those of modern fish-eating crocodilians.",
-      "The neural spines along the dorsal vertebrae of Spinosaurus reached heights of 1.65 meters, forming a prominent sail structure that would have experienced drag if fully submerged.",
-      "Isotope ratios in Spinosaurus tooth enamel indicate that the animal spent a larger proportion of its life near freshwater river deltas than Tyrannosaurus rex did."
+      "Spinosaurus femora have a compactness index of 0.96, like penguins, hippos, and mosasaurs, versus 0.55 for land theropods.",
+      "Spinosaurus teeth from Moroccan riverbeds have conical, non-serrated crowns like those of fish-eating crocodilians.",
+      "Spinosaurus dorsal spines reached 1.65 meters, forming a sail that would have dragged if fully submerged.",
+      "Tooth enamel isotopes show that Spinosaurus spent more of its life near freshwater deltas than Tyrannosaurus did."
     ],
     [
       "<i>Sociologist Dr. Aris Thorne contends that remote-work policies implemented by knowledge-economy firms since 2020 have paradoxical effects on professional communication: while synchronous video meetings within immediate project teams increase, weak-tie interactions across different departments decline sharply, potentially slowing cross-disciplinary innovation.</i><br><br>Which finding from an analysis of anonymized corporate communication metadata would best support Thorne's contention?",
-      "After transitioning to full-time remote work, engineers spent 19% more hours in scheduled team video calls but exchanged 38% fewer messages with colleagues outside their reporting division.",
-      "Employees working remotely reported saving an average of 72 minutes per daypreviously spent commuting on metropolitan highways and commuter rail networks.",
-      "Software developers who worked from home submitted 8% more lines of code per week during the first six months of remote work than they had in the office.",
-      "Managers in human-resources departments sent more company-wide email announcements on Monday mornings than on Friday afternoons across both remote and in-person offices."
+      "Once remote, engineers spent 19% more hours in team video calls but sent 38% fewer messages outside their division.",
+      "Remote employees reported saving an average of 72 minutes a day once spent commuting on highways and commuter trains.",
+      "Software developers working from home submitted 8% more lines of code each week during the first six months.",
+      "Human-resources managers sent more company-wide emails on Monday mornings than on Friday afternoons in all offices."
     ],
     [
       "<i>Biochemist Dr. Elena Rostova proposes that alpine cushion plants surviving above 4,200 meters in the Andes protect their photosynthetic machinery from freezing night temperatures not by accumulating simple sugars alone, but by rapidly remodeling thylakoid membrane lipids to increase the ratio of unsaturated fatty acids whenever dusk temperatures drop below 2°C.</i><br><br>Which experimental observation would most directly validate Rostova's proposal?",
-      "Mutant cushion plants lacking the enzyme that desaturates thylakoid lipids at dusk suffered irreversible photosystem II damage after a −4°C night despite having normal sucrose levels.",
-      "Alpine cushion plants grown in low-altitude greenhouses at a constant 20°C produced larger leaves and longer stems than cushion plants growing on exposed Andean ridges.",
-      "Wild cushion plants sampled at midday contained higher concentrations of protective anthocyanin pigments in their outer epidermal cells than valley grasses did.",
-      "Soil temperatures two centimeters beneath dense cushion-plant mats remained 3.5°C warmer overnight than bare mineral scree adjacent to the plants."
+      "Mutant plants lacking the desaturating enzyme suffered lasting photosystem damage on a −4°C night despite normal sugar.",
+      "Cushion plants grown in 20°C greenhouses produced larger leaves and longer stems than those growing on exposed Andean ridges.",
+      "Midday samples of wild cushion plants held more anthocyanin pigment in their epidermal cells than valley grasses did.",
+      "Soil two centimeters beneath dense cushion mats stayed 3.5°C warmer overnight than adjacent bare mineral scree."
     ],
     [
       "<i>Historian Dr. Marcus Vance argues that the rapid spread of coffeehouses in late seventeenth-century London transformed financial markets not merely by providing shelter from the weather, but by creating specialized reputational hubs where merchants, ship captains, and underwriters could verify maritime intelligence before pricing insurance risks.</i><br><br>Which historical evidence from 1690s London would most directly support Vance's argument?",
-      "Edward Lloyd's coffeehouse published a thrice-weekly shipping register compiled from captains' firsthand reports on the premises, and underwriters sitting there quoted 30% narrower risk spreads than brokers elsewhere.",
-      "Parliament debated imposing an excise tax on imported Mocha coffee beans in 1695 in order to protect domestic ale brewers from declining tavern attendance.",
-      "London coffeehouses charged a uniform admission fee of one penny, which entitled any patron to read the London Gazette and join political discussions at long wooden tables.",
-      "East India Company ships returning from Mocha and Java carried porcelain tea services alongside sacks of green coffee beans for auction at the Royal Exchange."
+      "Lloyd's coffeehouse published a captains' shipping register, and underwriters there quoted 30% narrower risk spreads.",
+      "Parliament debated an excise tax on imported Mocha coffee in 1695 to protect ale brewers from falling tavern attendance.",
+      "London coffeehouses charged a penny at the door, which let any patron read the London Gazette and join political talk.",
+      "East India Company ships from Mocha and Java carried porcelain tea services alongside green coffee beans for auction."
     ],
     [
       "<i>Astrophysicists modeling fast radio bursts (FRBs)—millisecond-long pulses of radio emission originating from distant galaxies—hypothesize that repeating FRBs are powered by young magnetars (neutron stars with extreme magnetic fields) embedded in dense, magnetized supernova remnants, whereas non-repeating FRBs arise from cataclysmic compact-object mergers in older, sparse stellar environments.</i><br><br>Which observational result from radio interferometry would most directly support this dual-origin hypothesis?",
-      "Repeating FRBs consistently exhibit extreme Faraday rotation measures and lie within active star-forming knots, while non-repeating FRBs show minimal Faraday rotation and often occur in quiescent galaxy halos.",
-      "Radio telescopes with larger collecting dishes detect both repeating and non-repeating FRBs at greater cosmological redshifts than smaller interferometer arrays do.",
-      "The duration of individual radio pulses from repeating FRBs averages 2.3 milliseconds, which is nearly identical to the 2.1-millisecond average of non-repeating bursts.",
-      "Magnetars within the Milky Way occasionally emit X-ray flares that can be detected by orbiting space observatories for several minutes after a crustquake."
+      "Repeating FRBs show extreme Faraday rotation in star-forming knots; non-repeating ones show little in quiescent halos.",
+      "Telescopes with larger dishes detect both kinds of FRB at higher redshifts than smaller interferometer arrays do.",
+      "Pulses from repeating FRBs last an average of 2.3 milliseconds, nearly the same as the 2.1 of non-repeating bursts.",
+      "Milky Way magnetars sometimes give off X-ray flares that orbiting observatories can detect for minutes after a crustquake."
     ]
   ],
   [
@@ -1806,7 +1806,7 @@ var RQ = [
     [
       "<i>While studying the foraging behavior of New Caledonian crows in 2002, zoologist Alex Kacelnik observed a captive bird named Betty bend a straight piece of wire into a hook to retrieve food from a tube. This spontaneous modification provided ______ evidence that non-human animals can invent tools without prior training.</i><br><br>Which choice completes the text with the most logical and precise word or phrase?",
       "compelling",
-      "ambiguous",
+      "inconclusive",
       "tenuous",
       "spurious"
     ],
@@ -1820,7 +1820,7 @@ var RQ = [
     [
       "<i>Although the 1815 eruption of Mount Tambora occurred in Indonesia, its climatic repercussions were global: volcanic sulfate aerosols injected into the stratosphere reflected incoming solar radiation, producing the 'Year Without a Summer' in 1816 and causing widespread crop failures across New England and Europe.</i><br><br>As used in the text, what does the word \"repercussions\" most nearly mean?",
       "consequences",
-      "echoes",
+      "reverberations",
       "intentions",
       "vibrations"
     ],
@@ -1828,7 +1828,7 @@ var RQ = [
       "<i>Paleoclimatologists reconstructing ancient temperatures rely on proxy data such as tree rings and ice cores. Because tree growth is influenced simultaneously by temperature, precipitation, and soil nutrients, isolating the thermal signal from these ______ variables requires sophisticated statistical calibration.</i><br><br>Which choice completes the text with the most logical and precise word or phrase?",
       "confounding",
       "negligible",
-      "uniform",
+      "insignificant",
       "redundant"
     ],
     [
